@@ -15,7 +15,7 @@
 
     <div class="win talk">
       <span class="talk-name">Narrator</span>
-      <p id="talk" data-text="He learned Japanese from manga and passed the top exam at sixteen. Someone noticed him on Discord and hired him. Since then: {{gh_merged}} merged pull requests, and {{lean_merged}} proofs that a machine has checked line by line. Don't take the narrator's word for it. The receipts are below.">He learned Japanese from manga and passed the top exam at sixteen. Someone noticed him on Discord and hired him. Since then: {{gh_merged}} merged pull requests, and {{lean_merged}} proofs that a machine has checked line by line. Don't take the narrator's word for it. The receipts are below.</p>
+      <p id="talk" data-text="He learned Japanese from manga and passed the top exam at sixteen. Someone noticed him on Discord and hired him. Since then: {{gh_merged}} merged pull requests, and {{lean_merged}} proofs that a machine has checked line by line. The links are below.">He learned Japanese from manga and passed the top exam at sixteen. Someone noticed him on Discord and hired him. Since then: {{gh_merged}} merged pull requests, and {{lean_merged}} proofs that a machine has checked line by line. The links are below.</p>
       <a class="talk-next" href="#ledger" aria-label="Continue to the ledger">▼</a>
     </div>
   </div>
@@ -44,7 +44,7 @@
 <section class="sec" id="ledger">
   <header class="sec-head">
     <h2>The ledger <span class="jp" aria-hidden="true">台帳</span></h2>
-    <p>Don't trust, verify. The numbers, and where to check them.</p>
+    <p>Don't trust, verify. Each number links to the work behind it.</p>
   </header>
 
   <table class="ledger">
@@ -89,14 +89,14 @@
 <section class="sec" id="exhibits">
   <header class="sec-head">
     <h2>Three things worth three minutes <span class="jp" aria-hidden="true">三選</span></h2>
-    <p>If you only look at three pieces of work, look at these.</p>
+    <p>Start with these.</p>
   </header>
 
   <article class="exhibit">
     <div class="ex-text">
       <h3>Bob, the assistant that asks first</h3>
       <p>Bob is an AI assistant inside WyvernChat that can act on your account. It cannot change anything until you have seen the exact diff and said yes. Kaisar shipped the tool calling, the approval step, and the tools Bob uses to read the wiki and the Explore page.</p>
-      <p class="why">Why it matters: an agent that can write should have to show its work first. This is that idea in production.</p>
+      <p class="why">An agent with write access shows its work before it acts.</p>
       <p class="more"><a href="work.html#bob">Read the case</a> <span class="rc private">Private repo</span> <a href="https://app.wyvern.chat/">Live product</a></p>
     </div>
     <div class="ex-show">
@@ -118,7 +118,6 @@
     <div class="ex-text">
       <h3>A proof the kernel accepted</h3>
       <p>In 1992 Simon Plouffe conjectured a generating function for the number of Twopins positions. Kaisar directed an AI agent to a proof in Lean 4, reviewed the argument, and the Lean kernel accepted all 859 lines. It was merged on Dec 2, 2026 and credited to him.</p>
-      <p class="why">Why it matters: a conjecture from 1992 now has a proof that no human has to take on trust.</p>
       <p class="more"><a href="proofs.html">All seven proofs</a> <span class="rc public">Public</span> <a href="https://lefttosolve.com/p/oeis-a005685">Problem page</a></p>
     </div>
     <div class="ex-show">
@@ -140,7 +139,7 @@
     <div class="ex-text">
       <h3>Billing that counts exactly once</h3>
       <p>Pay-as-you-go usage on WyvernChat is captured in three places: Cloudflare Workers, the server and the browser. Networks retry. A retried request must still be charged a single time, and 44 tests in one pull request make sure it is.</p>
-      <p class="why">Why it matters: metering bugs either overcharge people or leak money. Both are worse than they sound.</p>
+      <p class="why">A metering bug either overcharges people or loses money, so this one is tested hard.</p>
       <p class="more"><a href="work.html#metering">Read the case</a> <span class="rc private">Private repo</span></p>
     </div>
     <div class="ex-show">
@@ -165,15 +164,15 @@
   <dl class="ways">
     <div>
       <dt>Teaches himself, then ships</dt>
-      <dd>Japanese at fifteen, from manga and anime, to the top certificate a year later. Engineering the same way. Someone noticed him on Discord, and he went from contractor to full time.</dd>
+      <dd>He learned Japanese at fifteen from manga and anime and passed N1 a year later. He learned engineering the same way. Someone noticed him on Discord and he was hired, first as a contractor and then full time.</dd>
     </div>
     <div>
-      <dt>Show the source and the date</dt>
-      <dd>His own rule: don't claim credit, novelty or a result before it's checked. That is why this site has a ledger with links.</dd>
+      <dt>Checks before he claims</dt>
+      <dd>He doesn't claim credit, novelty or a result before it has been checked, which is why the numbers on this site come with links.</dd>
     </div>
     <div>
-      <dt>A small true result over a grand claim</dt>
-      <dd>Three of the seven proofs are counterexamples: a statement looked plausible, and two fair coin flips broke it. He likes doing something hard and seeing it credited accurately under his name.</dd>
+      <dt>Likes a hard problem with his name on it</dt>
+      <dd>Three of his seven merged proofs are counterexamples. One of them takes a bound from a MathOverflow answer and breaks it with two fair coin flips.</dd>
     </div>
     <div>
       <dt>Rebuilds until it's right</dt>
@@ -181,11 +180,11 @@
     </div>
     <div>
       <dt>Agents do the tedious part</dt>
-      <dd>He directs AI agents and keeps the judgement: architect and reviewer on a game, the human who approves the diff in Bob, and a proof checker as the final referee in Lean.</dd>
+      <dd>He directs AI agents and reviews what they produce. On Stickwake he was architect and reviewer. In Bob the user approves every diff. In Lean the proof checker has the final say.</dd>
     </div>
     <div>
       <dt>Heading toward AI safety</dt>
-      <dd>He is excited by capable agents and wants to work on the question of who decides what they do: model behaviour, agent evaluations, alignment.</dd>
+      <dd>He is excited by capable agents and wants to work on who decides what they do. For him that means model behaviour, agent evaluations and alignment.</dd>
     </div>
   </dl>
 </section>
