@@ -1,0 +1,113 @@
+<section class="hero" id="status">
+  <div class="sky" aria-hidden="true">
+    <svg class="skyline" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice"></svg>
+    <canvas id="rain"></canvas>
+  </div>
+
+  <div class="hero-inner">
+    <div class="name">
+      <h1>Kaisar</h1>
+      <span class="name-kana" aria-hidden="true">カイサル</span>
+    </div>
+
+    <div class="hero-row">
+      <div class="who">
+        <p class="fullname">Prama Kaisar Suryadana</p>
+        <p class="role">AI infrastructure developer on WyvernChat and Featherless (Recursal). Based in South Jakarta, working remote.</p>
+      </div>
+
+      <div class="win status" aria-label="Status">
+        <div class="gauge">
+          <div class="gauge-head"><span>GitHub pull requests merged</span><span class="num">{{gh_merged}}<i>/{{gh_authored}}</i></span></div>
+          <div class="track"><div class="fill" style="--v:{{gh_ratio}}"></div></div>
+        </div>
+        <div class="gauge alt">
+          <div class="gauge-head"><span>GitLab merge requests merged</span><span class="num">{{gl_merged}}<i>/{{gl_authored}}</i></span></div>
+          <div class="track"><div class="fill" style="--v:{{gl_ratio}}"></div></div>
+        </div>
+        <dl class="tongues">
+          <div><dt>Indonesian</dt><dd>native</dd></div>
+          <div><dt>English</dt><dd>TOEIC 945, IELTS 7.0</dd></div>
+          <div><dt>Japanese</dt><dd>JLPT N1</dd></div>
+        </dl>
+      </div>
+    </div>
+
+    <div class="win talk">
+      <span class="talk-name">Narrator</span>
+      <p id="talk" data-text="He reached the top level of Japanese at sixteen, after one year of teaching himself. Then he merged {{gh_merged}} pull requests, most of them into a live AI platform. Then two of his Lean 4 proofs were merged in a single day.">He reached the top level of Japanese at sixteen, after one year of teaching himself. Then he merged {{gh_merged}} pull requests, most of them into a live AI platform. Then two of his Lean 4 proofs were merged in a single day.</p>
+      <a class="talk-next" href="#titles" aria-label="Continue">▼</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="titles">
+  <header class="sec-head">
+    <span class="ghost" aria-hidden="true">称号</span>
+    <h2>Titles earned</h2>
+    <p>Each one is a fact with a receipt on the page it links to.</p>
+  </header>
+
+  <ul class="titles">
+    <li><a href="work.html">
+      <strong>Second on both boards</strong>
+      <span>Number two author by merged pull requests on both of WyvernChat's main repos, frontend and backend.</span>
+    </a></li>
+    <li><a href="work.html#metering">
+      <strong>Counts exactly once</strong>
+      <span>Built usage billing that charges a retried request one time, never twice. 44 tests guard it.</span>
+    </a></li>
+    <li><a href="work.html#bob">
+      <strong>Taught the assistant manners</strong>
+      <span>Shipped Bob, an AI assistant that shows you the exact diff and waits for a yes before it changes anything.</span>
+    </a></li>
+    <li><a href="proofs.html">
+      <strong>Two proofs, one day</strong>
+      <span>Two OEIS conjectures formally proved in Lean 4 and merged on Dec 2, 2026.</span>
+    </a></li>
+    <li><a href="lab.html#stickwake">
+      <strong>Nine-day director</strong>
+      <span>Directed AI coding agents to build a whole mobile game in nine days, as its architect and reviewer.</span>
+    </a></li>
+    <li><a href="story.html">
+      <strong>N1 at sixteen</strong>
+      <span>Passed the hardest Japanese exam there is after about a year of self-study, then taught a community of 1,000.</span>
+    </a></li>
+  </ul>
+</section>
+
+<section class="sec" id="routes">
+  <header class="sec-head">
+    <span class="ghost" aria-hidden="true">ルート</span>
+    <h2>Choose a route</h2>
+    <p>Five pages, each written for a different reader.</p>
+  </header>
+
+  <nav class="routes" aria-label="Routes">
+    <a class="win route" href="work.html">
+      <span class="route-for">For engineering teams</span>
+      <strong>Shipped</strong>
+      <span>Production features on WyvernChat and Featherless, with links to the live product and public pull requests.</span>
+    </a>
+    <a class="win route" href="lab.html">
+      <span class="route-for">For people who build with models</span>
+      <strong>AI lab</strong>
+      <span>Agents, retrieval, an LLM proxy, a memory service, and a game built by directing agents.</span>
+    </a>
+    <a class="win route" href="proofs.html">
+      <span class="route-for">For mathematicians</span>
+      <strong>Proofs</strong>
+      <span>Kernel-checked Lean 4 proofs with their pull requests, and a paper draft.</span>
+    </a>
+    <a class="win route" href="skills.html">
+      <span class="route-for">For recruiters in a hurry</span>
+      <strong>Skills</strong>
+      <span>Twelve skills, each tied to the work that proves it.</span>
+    </a>
+    <a class="win route" href="story.html">
+      <span class="route-for">For everyone else</span>
+      <strong>Story</strong>
+      <span>Three languages, a company founded as a teenager, scouts, and the whole timeline.</span>
+    </a>
+  </nav>
+</section>

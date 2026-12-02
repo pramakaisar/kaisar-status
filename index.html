@@ -4,34 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Prama Kaisar Suryadana, AI infrastructure developer</title>
-<meta name="description" content="Kaisar builds the infrastructure under AI chat at WyvernChat and Featherless: metering, auth, email, migrations and tool-calling agents. 392 merged pull requests, a merged Lean 4 proof, JLPT N1.">
-<meta property="og:title" content="Kaisar, AI infrastructure developer">
-<meta property="og:description" content="Status, feats, skill tree and quest log of Prama Kaisar Suryadana.">
+<meta name="description" content="Kaisar builds the infrastructure under AI chat at WyvernChat and Featherless. 392 merged pull requests, two merged Lean 4 proofs, JLPT N1 at sixteen.">
+<meta property="og:title" content="Prama Kaisar Suryadana, AI infrastructure developer">
+<meta property="og:description" content="Kaisar builds the infrastructure under AI chat at WyvernChat and Featherless. 392 merged pull requests, two merged Lean 4 proofs, JLPT N1 at sixteen.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0e0824">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0824'/%3E%3Cpath d='M9 6v20M9 16l12-10M12 14l10 12' stroke='%23ffb627' stroke-width='4' fill='none'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-<a class="skip" href="#feats">Skip to content</a>
-
+<body class="page-index">
+<a class="skip" href="#main">Skip to content</a>
 <header class="bar">
-  <a class="bar-mark" href="#status" aria-label="Kaisar, back to top">カイサル</a>
-  <nav aria-label="Sections">
-    <a href="#status" data-nav>Status</a>
-    <a href="#feats" data-nav>Feats</a>
-    <a href="#skills" data-nav>Skills</a>
-    <a href="#quests" data-nav>Quests</a>
-    <a href="#contact" data-nav>Contact</a>
+  <a class="bar-mark" href="./" aria-label="Kaisar, home">カイサル</a>
+  <nav aria-label="Pages">
+    <a href="./" class="on" aria-current="page">Status</a>
+    <a href="work.html">Shipped</a>
+    <a href="lab.html">AI lab</a>
+    <a href="proofs.html">Proofs</a>
+    <a href="skills.html">Skills</a>
+    <a href="story.html">Story</a>
   </nav>
 </header>
-
-<main>
-
+<main id="main">
 <section class="hero" id="status">
   <div class="sky" aria-hidden="true">
-    <svg id="skyline" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice"></svg>
+    <svg class="skyline" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice"></svg>
     <canvas id="rain"></canvas>
   </div>
 
@@ -50,11 +48,11 @@
       <div class="win status" aria-label="Status">
         <div class="gauge">
           <div class="gauge-head"><span>GitHub pull requests merged</span><span class="num">392<i>/463</i></span></div>
-          <div class="track"><div class="fill" style="--v:.8467"></div></div>
+          <div class="track"><div class="fill" style="--v:0.8467"></div></div>
         </div>
         <div class="gauge alt">
           <div class="gauge-head"><span>GitLab merge requests merged</span><span class="num">120<i>/157</i></span></div>
-          <div class="track"><div class="fill" style="--v:.7643"></div></div>
+          <div class="track"><div class="fill" style="--v:0.7643"></div></div>
         </div>
         <dl class="tongues">
           <div><dt>Indonesian</dt><dd>native</dd></div>
@@ -65,177 +63,82 @@
     </div>
 
     <div class="win talk">
-      <span class="talk-name">Kaisar</span>
-      <p id="talk" data-text="I work on the parts of AI chat people only notice when they break: metering, auth, email, migrations. Lately also an assistant that asks before it writes.">I work on the parts of AI chat people only notice when they break: metering, auth, email, migrations. Lately also an assistant that asks before it writes.</p>
-      <a class="talk-next" href="#feats" aria-label="Continue to feats">▼</a>
+      <span class="talk-name">Narrator</span>
+      <p id="talk" data-text="He reached the top level of Japanese at sixteen, after one year of teaching himself. Then he merged 392 pull requests, most of them into a live AI platform. Then two of his Lean 4 proofs were merged in a single day.">He reached the top level of Japanese at sixteen, after one year of teaching himself. Then he merged 392 pull requests, most of them into a live AI platform. Then two of his Lean 4 proofs were merged in a single day.</p>
+      <a class="talk-next" href="#titles" aria-label="Continue">▼</a>
     </div>
   </div>
 </section>
 
-<section class="sec" id="feats">
+<section class="sec" id="titles">
   <header class="sec-head">
-    <span class="ghost" aria-hidden="true">実績</span>
-    <h2>Feats</h2>
-    <p>What shipped, what got proved, and what came before the job.</p>
+    <span class="ghost" aria-hidden="true">称号</span>
+    <h2>Titles earned</h2>
+    <p>Each one is a fact with a receipt on the page it links to.</p>
   </header>
 
-  <div class="feats">
-    <article class="win feat feat-bob">
-      <span class="tag ship">出荷 shipped</span>
-      <h3>Bob, an assistant that asks first</h3>
-      <p>An in-app tool-calling LLM assistant for WyvernChat. Every write waits for a human to approve it, and the approval screen shows the real diff. Also built its wiki and Explore tools and fixed its context budget.</p>
-      <div class="diff" id="diff">
-        <div class="diff-file">Bob wants to edit a wiki entry</div>
-        <pre><span class="del">- Ilsa commands the airship Gale.</span>
-<span class="add">+ Ilsa commands the airship Gale and owes the guild a debt.</span></pre>
-        <div class="diff-act">
-          <button type="button" data-verdict="approve">Approve write</button>
-          <button type="button" data-verdict="reject">Reject</button>
-          <span class="diff-out" role="status"></span>
-        </div>
-      </div>
-      <p class="fine">A sketch of the flow, not the production screen.</p>
-    </article>
-
-    <article class="win feat feat-meter">
-      <span class="tag ship">出荷 shipped</span>
-      <h3>Metering that counts exactly once</h3>
-      <p>Pay-as-you-go inference metering across Workers, the server and the browser. A retried request is still billed once. 44 tests hold it in place.</p>
-      <p>Plan tiers now read from the source of truth instead of Stripe product IDs.</p>
-      <div class="bignum" aria-hidden="true">44<small>tests</small></div>
-    </article>
-
-    <article class="win feat feat-prs">
-      <span class="tag ship">出荷 shipped</span>
-      <h3>392 merged pull requests</h3>
-      <p>463 authored on GitHub, mostly WyvernChat's production frontend and backend, where he is the number two author by merged PRs on both main repos and helped scale the product. Another 157 GitLab merge requests, 120 merged, on the Featherless platform.</p>
-    </article>
-
-    <article class="win feat feat-move">
-      <span class="tag ship">出荷 shipped</span>
-      <h3>Two quiet migrations</h3>
-      <p>Moved every user image from Firebase to Cloudflare. Moved transactional email to AWS SES and fixed the sends that were failing silently.</p>
-    </article>
-
-    <article class="win feat feat-growth">
-      <span class="tag ship">出荷 shipped</span>
-      <h3>Growth analytics</h3>
-      <p>Weekly cohort conversion with a per-plan breakdown, a server-side PostHog KPI, onboarding tracking, and an SEO overhaul that includes /llms.txt.</p>
-    </article>
-
-    <article class="win feat feat-math">
-      <span class="tag math">数学 math</span>
-      <h3>A merged Lean 4 proof</h3>
-      <p>First merged proof on Left to Solve: OEIS A036820, on Dec 2, 2026. Most of his other Lean pull requests are still open.</p>
-      <p>Also a sole-author paper on Kimberling's dispersion conjectures, by way of Pell units. It is a draft and has not been submitted.</p>
-    </article>
-
-    <article class="win feat feat-venia">
-      <span class="tag past">創業 founder</span>
-      <h3>Founded VeniaAI</h3>
-      <p>2022 to 2024. An AI writing platform with retrieval over Cohere embeddings and fine-tuned Llama 3.1 models.</p>
-    </article>
-
-    <article class="win feat feat-n1">
-      <span class="tag past">言語 language</span>
-      <h3>JLPT N1 at sixteen</h3>
-      <p>The highest level of the Japanese proficiency test, after about a year of self-study.</p>
-    </article>
-
-    <article class="win feat feat-league">
-      <span class="tag past">競技 contest</span>
-      <h3>Top-20 selection, Programming League National 2024</h3>
-      <p>Open Category, with Team Llama 3, at Universiti Malaya.</p>
-    </article>
-
-    <article class="win feat feat-scout">
-      <span class="tag past">統率 leadership</span>
-      <h3>Head Scout</h3>
-      <p>Led a scout organization of more than 500 students, 2021 to 2023.</p>
-    </article>
-  </div>
+  <ul class="titles">
+    <li><a href="work.html">
+      <strong>Second on both boards</strong>
+      <span>Number two author by merged pull requests on both of WyvernChat's main repos, frontend and backend.</span>
+    </a></li>
+    <li><a href="work.html#metering">
+      <strong>Counts exactly once</strong>
+      <span>Built usage billing that charges a retried request one time, never twice. 44 tests guard it.</span>
+    </a></li>
+    <li><a href="work.html#bob">
+      <strong>Taught the assistant manners</strong>
+      <span>Shipped Bob, an AI assistant that shows you the exact diff and waits for a yes before it changes anything.</span>
+    </a></li>
+    <li><a href="proofs.html">
+      <strong>Two proofs, one day</strong>
+      <span>Two OEIS conjectures formally proved in Lean 4 and merged on Dec 2, 2026.</span>
+    </a></li>
+    <li><a href="lab.html#stickwake">
+      <strong>Nine-day director</strong>
+      <span>Directed AI coding agents to build a whole mobile game in nine days, as its architect and reviewer.</span>
+    </a></li>
+    <li><a href="story.html">
+      <strong>N1 at sixteen</strong>
+      <span>Passed the hardest Japanese exam there is after about a year of self-study, then taught a community of 1,000.</span>
+    </a></li>
+  </ul>
 </section>
 
-<section class="sec" id="skills">
+<section class="sec" id="routes">
   <header class="sec-head">
-    <span class="ghost" aria-hidden="true">スキル</span>
-    <h2>Skill tree</h2>
-    <p>Each skill is listed with the work that proves it. Pick one.</p>
+    <span class="ghost" aria-hidden="true">ルート</span>
+    <h2>Choose a route</h2>
+    <p>Five pages, each written for a different reader.</p>
   </header>
 
-  <div class="tree">
-    <div class="tree-list" id="tree">
-      <div class="branch">
-        <h3>Build</h3>
-        <ul>
-          <li><button type="button" class="node">Backend and full-stack TypeScript</button>
-            <p class="proof">Next.js on WyvernChat: admin, presets, story mode and social features.</p></li>
-          <li><button type="button" class="node">Auth, email and security</button>
-            <p class="proof">Email verification codes, the SES migration, enumeration-attack prevention and ban handling.</p></li>
-          <li><button type="button" class="node">Billing and metering</button>
-            <p class="proof">Plan tiers and pay-as-you-go spend capture.</p></li>
-          <li><button type="button" class="node">Analytics and growth</button>
-            <p class="proof">Cohort conversion, PostHog and SEO.</p></li>
-          <li><button type="button" class="node">Testing and reliability</button>
-            <p class="proof">A 44-test Workers pull request, a BDD suite of 31 features, and golden-replay tests for a game.</p></li>
-        </ul>
-      </div>
-      <div class="branch">
-        <h3>Models</h3>
-        <ul>
-          <li><button type="button" class="node">LLM agents and tool calling</button>
-            <p class="proof">The Bob assistant, a library of agent skills, and patches to an OpenCode fork.</p></li>
-          <li><button type="button" class="node">RAG, embeddings and memory</button>
-            <p class="proof">VeniaAI's retrieval, the Leviathan memory service, semantic search in writing-desktop, Matryoshka RAG, and multi-character lore retrieval.</p></li>
-          <li><button type="button" class="node">LLM infrastructure</button>
-            <p class="proof">Leviathan Core, a LiteLLM-based OpenAI-compatible proxy. Provider integrations for Claude, Gemini, OpenRouter, Together and Featherless.</p></li>
-          <li><button type="button" class="node">Directing AI coding agents</button>
-            <p class="proof">Stickwake, a mobile game built with AI agents in 9 days, with Kaisar as architect and reviewer. Plus the agent skills library.</p></li>
-        </ul>
-      </div>
-      <div class="branch">
-        <h3>Beyond code</h3>
-        <ul>
-          <li><button type="button" class="node">Trust and safety</button>
-            <p class="proof">Wrote WyvernChat's content policy and built moderation and review tooling.</p></li>
-          <li><button type="button" class="node">Formal math</button>
-            <p class="proof">Lean 4 proofs and the Pell-unit paper draft.</p></li>
-          <li><button type="button" class="node">Leadership and teaching</button>
-            <p class="proof">Head Scout. Taught Japanese to a course community of more than 1,000 members.</p></li>
-        </ul>
-      </div>
-    </div>
-
-    <aside class="win pane" id="pane" aria-live="polite">
-      <span class="pane-branch" id="pane-branch"></span>
-      <h3 id="pane-name"></h3>
-      <p class="pane-label">Proof</p>
-      <p id="pane-proof"></p>
-      <p class="pane-hint">Arrow keys move the cursor.</p>
-    </aside>
-  </div>
-</section>
-
-<section class="sec" id="quests">
-  <header class="sec-head">
-    <span class="ghost" aria-hidden="true">クエスト</span>
-    <h2>Quest log</h2>
-    <p>In order, from the first Japanese textbook to today.</p>
-  </header>
-
-  <ol class="log">
-    <li><time>2021</time><div><h3>Japanese from zero</h3><p>Starts at 15. Passes JLPT N1 in December 2021.</p></div></li>
-    <li><time>2021 to 2023</time><div><h3>Head Scout</h3><p>Leads a scout organization of more than 500 students.</p></div></li>
-    <li><time>2021 to 2022</time><div><h3>Japanese teacher</h3><p>Teaches a course community of more than 1,000 members.</p></div></li>
-    <li><time>2022 to 2024</time><div><h3>Founds VeniaAI</h3><p>AI writing platform with RAG and fine-tuned Llama 3.1 models.</p></div></li>
-    <li><time>2023 to 2025</time><div><h3>Monash University Malaysia</h3><p>Coursework in data science units.</p></div></li>
-    <li><time>May 2024</time><div><h3>Programming League National</h3><p>Top-20 selection in the Open Category. Builds H.AI, a multi-character RAG chat.</p></div></li>
-    <li><time>Jul 2024</time><div><h3>First upstream merge</h3><p>First pull request merged into an open-source project he doesn't own.</p></div></li>
-    <li><time>Nov 2024 to Sep 2025</time><div><h3>WyvernChat engineer</h3><p>Admin and quota system, providers, story mode, the Cloudflare migration, the content policy.</p></div></li>
-    <li><time>2025</time><div><h3>Leviathan</h3><p>A memory chat service and Leviathan Core, the proxy.</p></div></li>
-    <li><time>Oct 2025 to Nov 2026</time><div><h3>Featherless platform</h3><p>Stripe billing, OAuth rotation, the admin panel, model summaries.</p></div></li>
-    <li class="now"><time>2026</time><div><h3>Back on Wyvern, and everything else</h3><p>Bob, SES, pay-as-you-go, analytics and SEO at work. On the side: writing-desktop, the KaisarMonolith life OS, an OpenCode fork, Stickwake in 9 days, and the first merged Lean proof on Dec 2.</p></div></li>
-  </ol>
+  <nav class="routes" aria-label="Routes">
+    <a class="win route" href="work.html">
+      <span class="route-for">For engineering teams</span>
+      <strong>Shipped</strong>
+      <span>Production features on WyvernChat and Featherless, with links to the live product and public pull requests.</span>
+    </a>
+    <a class="win route" href="lab.html">
+      <span class="route-for">For people who build with models</span>
+      <strong>AI lab</strong>
+      <span>Agents, retrieval, an LLM proxy, a memory service, and a game built by directing agents.</span>
+    </a>
+    <a class="win route" href="proofs.html">
+      <span class="route-for">For mathematicians</span>
+      <strong>Proofs</strong>
+      <span>Kernel-checked Lean 4 proofs with their pull requests, and a paper draft.</span>
+    </a>
+    <a class="win route" href="skills.html">
+      <span class="route-for">For recruiters in a hurry</span>
+      <strong>Skills</strong>
+      <span>Twelve skills, each tied to the work that proves it.</span>
+    </a>
+    <a class="win route" href="story.html">
+      <span class="route-for">For everyone else</span>
+      <strong>Story</strong>
+      <span>Three languages, a company founded as a teenager, scouts, and the whole timeline.</span>
+    </a>
+  </nav>
 </section>
 
 <section class="sec contact" id="contact">
@@ -248,9 +151,9 @@
       <a href="https://www.linkedin.com/in/kaisar-tech" rel="me noopener">LinkedIn<span>kaisar-tech</span></a>
     </div>
   </div>
-  <p class="foot">Last saved Dec 2, 2026, South Jakarta.</p>
+  <p class="foot">Last saved Dec 2, 2026, South Jakarta. Counts refresh weekly.</p>
 </section>
-
+<div class="city" aria-hidden="true"><svg class="skyline" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice"></svg></div>
 </main>
 <script src="main.js" defer></script>
 </body>

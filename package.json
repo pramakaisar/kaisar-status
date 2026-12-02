@@ -4,7 +4,8 @@
   "description": "Portfolio of Prama Kaisar Suryadana",
   "scripts": {
     "fonts": "node tools/build-fonts.mjs",
-    "dev": "python3 -m http.server 4173"
+    "dev": "python3 -m http.server 4173",
+    "build": "node build.mjs && node tools/build-fonts.mjs"
   },
   "keywords": [],
   "author": "",

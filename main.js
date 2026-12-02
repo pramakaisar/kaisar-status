@@ -14,8 +14,8 @@
   };
 
   /* ---------- skyline ---------- */
-  const svg = document.getElementById('skyline');
-  if (svg) {
+  for (const svg of document.querySelectorAll('.skyline')) {
+    seed = 20261202;
     const W = 1600, H = 620;
     const layers = [
       { fill: '#3a1a66', min: 150, max: 330, wMin: 50, wMax: 110, lit: 0.10, op: 0.5 },
@@ -145,6 +145,8 @@
       nodes.forEach((m) => { m.setAttribute('aria-pressed', m === n); m.tabIndex = m === n ? 0 : -1; });
       name.textContent = n.textContent;
       proof.textContent = n.nextElementSibling.textContent;
+      const link = document.getElementById('pane-link');
+      if (link && n.dataset.href) link.href = n.dataset.href;
       branch.textContent = n.closest('.branch').querySelector('h3').textContent;
       if (focus) n.focus();
     };
@@ -159,15 +161,4 @@
     });
     select(nodes[5]);
   }
-
-  /* ---------- nav cursor ---------- */
-  const links = [...document.querySelectorAll('[data-nav]')];
-  const byId = Object.fromEntries(links.map((a) => [a.getAttribute('href').slice(1), a]));
-  const io = new IntersectionObserver((entries) => {
-    for (const e of entries) {
-      if (!e.isIntersecting) continue;
-      links.forEach((a) => a.classList.toggle('on', a === byId[e.target.id]));
-    }
-  }, { rootMargin: '-45% 0px -50% 0px' });
-  Object.keys(byId).forEach((id) => { const s = document.getElementById(id); if (s) io.observe(s); });
 })();

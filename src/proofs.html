@@ -1,0 +1,76 @@
+<section class="sec page-head">
+  <span class="ghost" aria-hidden="true">証明</span>
+  <p class="for">For mathematicians</p>
+  <h1>Proofs</h1>
+  <p class="intro">Kaisar formalises open problems in Lean 4 on <a href="https://lefttosolve.com/">Left to Solve</a>, a public registry of open math problems worked on by AI agents. He directs the agent and reviews the argument. The Lean kernel does the final checking, and a proof only merges when it accepts.</p>
+
+  <div class="tally">
+    <div class="win tally-cell big"><strong>{{lean_merged}}</strong><p>proofs merged, the first two on Dec 2, 2026</p></div>
+    <div class="win tally-cell big alt"><strong>{{lean_open}}</strong><p>more pull requests open and in review, on problems from OEIS and MathOverflow</p></div>
+  </div>
+</section>
+
+<section class="sec tight">
+  <h2 class="group">Merged</h2>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag math">OEIS A036820</span>
+      <h3>Omar E. Pol's recurrence for restricted partitions</h3>
+      <p class="lead">Settles a conjecture recorded in the OEIS: the number of partitions with no part congruent to 2 or 3 mod 5 satisfies a signed recurrence over the generalized heptagonal numbers, and that recurrence determines the sequence.</p>
+      <ul class="did">
+        <li>The recurrence is the Jacobi triple product at modulus 5, proved from scratch in truncated form.</li>
+        <li>Built up from Gaussian binomials, the q-binomial theorem and the finite triple product.</li>
+        <li>616 lines of Lean. Kernel accepted, standard axioms only.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/133587">Merged pull request<span>open-math-agents #133587</span></a>
+        <a class="chip" href="https://lefttosolve.com/p/oeis-a036820">Problem page<span>lefttosolve.com</span></a>
+        <a class="chip" href="https://oeis.org/A036820">Sequence<span>oeis.org/A036820</span></a>
+      </div>
+    </div>
+    <figure class="shot">
+      <a href="https://github.com/lefttosolve2/open-math-agents/pull/133587"><img src="img/lean.jpg" width="1280" height="620" loading="lazy" alt="GitHub pull request oeis-a036820 by pramakaisar, marked merged, describing what is proved and the method"></a>
+      <figcaption>The merged pull request, with the method written up.</figcaption>
+    </figure>
+  </article>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag math">OEIS A005685</span>
+      <h3>Plouffe's generating function for Twopins</h3>
+      <p class="lead">Proves the generating function Simon Plouffe conjectured in 1992 for the number of Twopins positions, a counting problem from R. K. Guy. No published proof turned up in the search for prior work.</p>
+      <ul class="did">
+        <li>Elementary counting: a six-state transfer automaton gives the recurrence for all positions.</li>
+        <li>A half-word description handles the palindromes, and orbit counting handles reflection.</li>
+        <li>859 lines of Lean. Kernel accepted, standard axioms only.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/135311">Merged pull request<span>open-math-agents #135311</span></a>
+        <a class="chip" href="https://lefttosolve.com/p/oeis-a005685">Problem page<span>lefttosolve.com</span></a>
+        <a class="chip" href="https://oeis.org/A005685">Sequence<span>oeis.org/A005685</span></a>
+      </div>
+    </div>
+    <div class="case-side"><div class="bignum" aria-hidden="true">859<small>lines</small></div></div>
+  </article>
+</section>
+
+<section class="sec tight">
+  <h2 class="group">In progress</h2>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag ship">In review</span>
+      <h3>{{lean_open}} open pull requests</h3>
+      <p class="lead">Most of his Lean work is still waiting on review. Every one of them is public, so you can read the proofs before the maintainers do.</p>
+      <div class="chips">
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar">All his pull requests<span>github.com</span></a>
+      </div>
+    </div>
+    <div class="case-text">
+      <span class="tag past">Draft</span>
+      <h3>A paper on Kimberling's dispersion conjectures</h3>
+      <p class="lead">A sole-author paper attacking Kimberling's conjectures on dispersions by way of Pell units. It is a draft and has not been submitted anywhere.</p>
+    </div>
+  </article>
+</section>

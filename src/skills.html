@@ -1,0 +1,61 @@
+<section class="sec page-head">
+  <span class="ghost" aria-hidden="true">スキル</span>
+  <p class="for">For recruiters in a hurry</p>
+  <h1>Skill tree</h1>
+  <p class="intro">Twelve skills. None is listed without the work that proves it. Pick one.</p>
+</section>
+
+<section class="sec tight">
+  <div class="tree">
+    <div class="tree-list" id="tree">
+      <div class="branch">
+        <h3>Build</h3>
+        <ul>
+          <li><button type="button" class="node" data-href="work.html">Backend and full-stack TypeScript</button>
+            <p class="proof">Next.js on WyvernChat: admin, presets, story mode and social features. {{gh_merged}} merged pull requests.</p></li>
+          <li><button type="button" class="node" data-href="work.html#plumbing">Auth, email and security</button>
+            <p class="proof">Email verification codes, the SES migration, enumeration-attack prevention and ban handling.</p></li>
+          <li><button type="button" class="node" data-href="work.html#metering">Billing and metering</button>
+            <p class="proof">Plan tiers and pay-as-you-go spend capture that charges exactly once under retries. Stripe billing on Featherless.</p></li>
+          <li><button type="button" class="node" data-href="work.html#growth">Analytics and growth</button>
+            <p class="proof">Weekly cohort conversion, a server-side PostHog KPI, and an SEO overhaul with a live /llms.txt.</p></li>
+          <li><button type="button" class="node" data-href="work.html#metering">Testing and reliability</button>
+            <p class="proof">A 44-test Workers pull request, a BDD suite of 31 features, and golden-replay tests for a game.</p></li>
+        </ul>
+      </div>
+      <div class="branch">
+        <h3>Models</h3>
+        <ul>
+          <li><button type="button" class="node" data-href="work.html#bob">LLM agents and tool calling</button>
+            <p class="proof">The Bob assistant with human-approved writes, a library of agent skills, and patches to an OpenCode fork.</p></li>
+          <li><button type="button" class="node" data-href="lab.html">RAG, embeddings and memory</button>
+            <p class="proof">VeniaAI's retrieval, the Leviathan memory service, semantic search in writing-desktop, Matryoshka RAG, and multi-character lore retrieval.</p></li>
+          <li><button type="button" class="node" data-href="lab.html">LLM infrastructure</button>
+            <p class="proof">Leviathan Core, a LiteLLM-based OpenAI-compatible proxy. Provider integrations for Claude, Gemini, OpenRouter, Together and Featherless.</p></li>
+          <li><button type="button" class="node" data-href="lab.html#stickwake">Directing AI coding agents</button>
+            <p class="proof">Stickwake, a mobile game built with AI agents in 9 days, with Kaisar as architect and reviewer. Plus the agent skills library.</p></li>
+        </ul>
+      </div>
+      <div class="branch">
+        <h3>Beyond code</h3>
+        <ul>
+          <li><button type="button" class="node" data-href="work.html">Trust and safety</button>
+            <p class="proof">Wrote WyvernChat's content policy, merged into the public wiki, and built moderation and review tooling.</p></li>
+          <li><button type="button" class="node" data-href="proofs.html">Formal math</button>
+            <p class="proof">{{lean_merged}} merged Lean 4 proofs of OEIS conjectures, {{lean_open}} more in review, and a paper draft on Pell units.</p></li>
+          <li><button type="button" class="node" data-href="story.html">Leadership and teaching</button>
+            <p class="proof">Head Scout of more than 500 students. Taught Japanese to a course community of more than 1,000 members.</p></li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="win pane" id="pane" aria-live="polite">
+      <span class="pane-branch" id="pane-branch"></span>
+      <h3 id="pane-name"></h3>
+      <p class="pane-label">Proof</p>
+      <p id="pane-proof"></p>
+      <a class="chip" id="pane-link" href="work.html">See the work<span>with links</span></a>
+      <p class="pane-hint">Arrow keys move the cursor.</p>
+    </aside>
+  </div>
+</section>

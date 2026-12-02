@@ -1,6 +1,6 @@
 // Copies only the font slices the site's text actually needs into fonts/.
 // Run `npm run fonts` after adding new characters (especially kanji).
-import { readFileSync, writeFileSync, mkdirSync, copyFileSync, rmSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, copyFileSync, rmSync, readdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -12,7 +12,8 @@ const faces = [
   ['zen-kaku-gothic-new', [400, 700]],
 ];
 
-const text = ['index.html', 'main.js', 'styles.css'].map((f) => readFileSync(join(root, f), 'utf8')).join('');
+const files = [...readdirSync(root).filter((f) => f.endsWith('.html')), 'main.js', 'styles.css'];
+const text = files.map((f) => readFileSync(join(root, f), 'utf8')).join('');
 const used = new Set([...text].map((c) => c.codePointAt(0)));
 
 const hits = (range) => range.split(',').some((part) => {

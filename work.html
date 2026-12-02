@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shipped work, Kaisar</title>
+<meta name="description" content="Production work on WyvernChat and Featherless: a tool-calling assistant, exactly-once metering, migrations, analytics, auth and the content policy.">
+<meta property="og:title" content="Shipped work, Kaisar">
+<meta property="og:description" content="Production work on WyvernChat and Featherless: a tool-calling assistant, exactly-once metering, migrations, analytics, auth and the content policy.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e0824">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0824'/%3E%3Cpath d='M9 6v20M9 16l12-10M12 14l10 12' stroke='%23ffb627' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-work">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="bar-mark" href="./" aria-label="Kaisar, home">カイサル</a>
+  <nav aria-label="Pages">
+    <a href="./">Status</a>
+    <a href="work.html" class="on" aria-current="page">Shipped</a>
+    <a href="lab.html">AI lab</a>
+    <a href="proofs.html">Proofs</a>
+    <a href="skills.html">Skills</a>
+    <a href="story.html">Story</a>
+  </nav>
+</header>
+<main id="main">
+<section class="sec page-head">
+  <span class="ghost" aria-hidden="true">出荷</span>
+  <p class="for">For engineering teams</p>
+  <h1>Shipped</h1>
+  <p class="intro">Two years of production work on <a href="https://app.wyvern.chat/">WyvernChat</a>, an AI roleplay platform, and <a href="https://featherless.ai/">Featherless</a>, the serverless model host behind it. Kaisar helped scale WyvernChat, and he is the number two author by merged pull requests on both of its main repos.</p>
+
+  <div class="tally">
+    <div class="win tally-cell">
+      <div class="gauge">
+        <div class="gauge-head"><span>GitHub pull requests merged</span><span class="num">392<i>/463</i></span></div>
+        <div class="track"><div class="fill" style="--v:0.8467"></div></div>
+      </div>
+      <p>Mostly WyvernChat's production frontend and backend.</p>
+    </div>
+    <div class="win tally-cell">
+      <div class="gauge alt">
+        <div class="gauge-head"><span>GitLab merge requests merged</span><span class="num">120<i>/157</i></span></div>
+        <div class="track"><div class="fill" style="--v:0.7643"></div></div>
+      </div>
+      <p>The Featherless platform.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec tight">
+  <h2 class="group">WyvernChat, 2026</h2>
+
+  <article class="win case" id="bob">
+    <div class="case-text">
+      <span class="tag ship">Agents</span>
+      <h3>Bob, the assistant that asks first</h3>
+      <p class="lead">An LLM assistant inside the app that can act on your account, and cannot change a thing until you approve the exact diff.</p>
+      <ul class="did">
+        <li>Tool calling with a human approval step on every write.</li>
+        <li>The approval screen shows the real diff of what will change, not a summary.</li>
+        <li>Wiki and Explore tools for Bob to call.</li>
+        <li>Context-budget fixes.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://app.wyvern.chat/">Live product<span>app.wyvern.chat</span></a>
+        <span class="chip locked">Source<span>private repo</span></span>
+      </div>
+    </div>
+    <div class="case-side">
+      <div class="diff" id="diff">
+        <div class="diff-file">Bob wants to edit a wiki entry</div>
+        <pre><span class="del">- Ilsa commands the airship Gale.</span>
+<span class="add">+ Ilsa commands the airship Gale and owes the guild a debt.</span></pre>
+        <div class="diff-act">
+          <button type="button" data-verdict="approve">Approve write</button>
+          <button type="button" data-verdict="reject">Reject</button>
+          <span class="diff-out" role="status"></span>
+        </div>
+      </div>
+      <p class="fine">Try it. A sketch of the flow, not the production screen.</p>
+    </div>
+  </article>
+
+  <article class="win case" id="metering">
+    <div class="case-text">
+      <span class="tag ship">Billing</span>
+      <h3>Pay-as-you-go metering that counts exactly once</h3>
+      <p class="lead">Usage billing where a retried request is still charged a single time. The hard part of metering, done properly.</p>
+      <ul class="did">
+        <li>Spend is captured across three runtimes: Cloudflare Workers, the server and the browser.</li>
+        <li>Exactly-once under retries, held in place by 44 tests in one pull request.</li>
+        <li>Plan tiers now read from the source of truth instead of Stripe product IDs.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://app.wyvern.chat/plans">Plans page<span>app.wyvern.chat/plans</span></a>
+        <span class="chip locked">Source<span>private repo</span></span>
+      </div>
+    </div>
+    <div class="case-side"><div class="bignum" aria-hidden="true">44<small>tests</small></div></div>
+  </article>
+
+  <article class="win case" id="growth">
+    <div class="case-text">
+      <span class="tag ship">Growth</span>
+      <h3>Analytics and an SEO overhaul</h3>
+      <p class="lead">Gave the team numbers it could steer by, and made the site legible to search engines and to language models.</p>
+      <ul class="did">
+        <li>Weekly cohort conversion with a per-plan breakdown.</li>
+        <li>A server-side PostHog KPI.</li>
+        <li>Onboarding tracking.</li>
+        <li>SEO overhaul, including the <code>/llms.txt</code> that describes WyvernChat to AI crawlers.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://app.wyvern.chat/llms.txt">Read it live<span>app.wyvern.chat/llms.txt</span></a>
+      </div>
+    </div>
+    <figure class="shot">
+      <a href="https://app.wyvern.chat/llms.txt"><img src="img/llms.jpg" width="1280" height="720" loading="lazy" alt="The llms.txt file served by WyvernChat, listing its features for AI crawlers"></a>
+      <figcaption>The live /llms.txt on app.wyvern.chat.</figcaption>
+    </figure>
+  </article>
+
+  <article class="win case" id="plumbing">
+    <div class="case-text">
+      <span class="tag ship">Infrastructure</span>
+      <h3>Two migrations under a live product</h3>
+      <p class="lead">Moved the image storage and the mail system out from under a product people were using.</p>
+      <ul class="did">
+        <li>Every user image moved from Firebase to Cloudflare.</li>
+        <li>Transactional email moved to AWS SES.</li>
+        <li>Found and fixed the sends that had been failing silently.</li>
+      </ul>
+    </div>
+    <div class="case-text">
+      <span class="tag ship">Security</span>
+      <h3>Auth that doesn't leak</h3>
+      <p class="lead">Sign-up and sign-in hardened against the boring, real attacks.</p>
+      <ul class="did">
+        <li>Email verification codes.</li>
+        <li>Enumeration-attack prevention, so the login form can't be used to test which emails have accounts.</li>
+        <li>Ban handling.</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<section class="sec tight">
+  <h2 class="group">WyvernChat, Nov 2024 to Sep 2025</h2>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag past">Trust and safety</span>
+      <h3>Wrote the content policy</h3>
+      <p class="lead">The rules for what may be posted on the platform are his text, merged into the public wiki, with moderation and review tooling to enforce them.</p>
+      <div class="chips">
+        <a class="chip" href="https://github.com/WyChatTeam/WyvernChatWiki/pull/1">Merged pull request<span>WyvernChatWiki #1</span></a>
+        <a class="chip" href="https://github.com/WyChatTeam/wyvern-wiki/pull/3">Wiki glossary<span>wyvern-wiki #3</span></a>
+      </div>
+    </div>
+    <figure class="shot">
+      <a href="https://github.com/WyChatTeam/WyvernChatWiki/pull/1"><img src="img/policy.jpg" width="1280" height="560" loading="lazy" alt="GitHub pull request 'add content policy' by pramakaisar, marked merged"></a>
+      <figcaption>The content policy pull request, merged Mar 19, 2025.</figcaption>
+    </figure>
+  </article>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag past">Full stack</span>
+      <h3>The first tour: admin, quotas, providers, story mode</h3>
+      <p class="lead">Ten months across the whole TypeScript and Next.js stack.</p>
+      <ul class="did">
+        <li>The admin panel and the quota system.</li>
+        <li>Model provider integrations.</li>
+        <li>Story mode, presets and social features.</li>
+        <li>The Cloudflare migration.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://app.wyvern.chat/">Live product<span>app.wyvern.chat</span></a>
+        <a class="chip" href="https://wiki.wyvern.chat/">Feature wiki<span>wiki.wyvern.chat</span></a>
+      </div>
+    </div>
+    <figure class="shot">
+      <a href="https://app.wyvern.chat/"><img src="img/wyvern.jpg" width="1280" height="650" loading="lazy" alt="WyvernChat landing page"></a>
+      <figcaption>WyvernChat's public landing page.</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section class="sec tight">
+  <h2 class="group">Featherless, Oct 2025 to Nov 2026</h2>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag math">Platform</span>
+      <h3>120 merge requests into a model-hosting platform</h3>
+      <p class="lead">More than a year on the platform team of a serverless host for open models.</p>
+      <ul class="did">
+        <li>Stripe billing.</li>
+        <li>OAuth rotation.</li>
+        <li>The admin panel.</li>
+        <li>Model summaries.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://featherless.ai/">Live product<span>featherless.ai</span></a>
+        <span class="chip locked">Source<span>private GitLab</span></span>
+      </div>
+    </div>
+    <figure class="shot">
+      <a href="https://featherless.ai/"><img src="img/featherless.jpg" width="1280" height="720" loading="lazy" alt="Featherless landing page: open models for everyone, one API key"></a>
+      <figcaption>Featherless's public landing page.</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section class="sec contact" id="contact">
+  <div class="win save">
+    <span class="ghost" aria-hidden="true">連絡</span>
+    <h2>Find Kaisar</h2>
+    <p>The code is on GitHub. Messages go through LinkedIn. Indonesian, English or Japanese all work.</p>
+    <div class="links">
+      <a href="https://github.com/pramakaisar" rel="me noopener">GitHub<span>pramakaisar</span></a>
+      <a href="https://www.linkedin.com/in/kaisar-tech" rel="me noopener">LinkedIn<span>kaisar-tech</span></a>
+    </div>
+  </div>
+  <p class="foot">Last saved Dec 2, 2026, South Jakarta. Counts refresh weekly.</p>
+</section>
+<div class="city" aria-hidden="true"><svg class="skyline" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice"></svg></div>
+</main>
+<script src="main.js" defer></script>
+</body>
+</html>
