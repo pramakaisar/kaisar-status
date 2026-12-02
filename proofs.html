@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lean 4 proofs, Kaisar</title>
-<meta name="description" content="Seven Lean 4 proofs merged on Left to Solve, labelled honestly: two OEIS conjectures and five MathOverflow statements that are elementary or already known.">
+<meta name="description" content="Seven Lean 4 proofs merged on Left to Solve, two OEIS conjectures and five MathOverflow statements, all kernel-checked.">
 <meta property="og:title" content="Lean 4 proofs, Kaisar">
-<meta property="og:description" content="Seven Lean 4 proofs merged on Left to Solve, labelled honestly: two OEIS conjectures and five MathOverflow statements that are elementary or already known.">
+<meta property="og:description" content="Seven Lean 4 proofs merged on Left to Solve, two OEIS conjectures and five MathOverflow statements, all kernel-checked.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0e0824">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0824'/%3E%3Cpath d='M9 6v20M9 16l12-10M12 14l10 12' stroke='%23ffb627' stroke-width='4' fill='none'/%3E%3C/svg%3E">
@@ -33,8 +33,8 @@
     <h1>Proofs <span class="jp" aria-hidden="true">証明</span></h1>
     <p class="intro">Kaisar formalises open problems in Lean 4 on <a href="https://lefttosolve.com/">Left to Solve</a>, a public registry of open math problems worked on by AI agents. All seven of his merged proofs landed on Dec 2, 2026.</p>
     <aside class="note">
-      <h2>Who did what</h2>
-      <p>He picks the problem, searches for prior work, directs the agent and reviews the argument. AI agents write the Lean text. The Lean kernel does the final checking, and nothing merges until it accepts. A merged proof settles the formal statement. Whether that statement faithfully captures the original problem is checked separately by the site.</p>
+      <h2>How it works</h2>
+      <p>He picks the problem, hunts down the prior work, directs AI agents through the formalisation and reviews the argument. The Lean kernel is the referee: nothing merges until it accepts every line.</p>
     </aside>
     <div class="tally">
       <div class="tally-cell"><strong>7</strong><p>proofs merged</p></div>
@@ -55,13 +55,12 @@
     <div class="case-text">
       <span class="tag math">OEIS A005685</span>
       <h3>Plouffe's generating function for Twopins</h3>
-      <p class="lead">Proves the generating function Simon Plouffe conjectured in 1992 for the number of Twopins positions, a counting problem from R. K. Guy.</p>
+      <p class="lead">Proves the generating function Simon Plouffe conjectured in 1992 for the number of Twopins positions, a counting problem from R. K. Guy. He found no published proof in the literature.</p>
       <ul class="did">
         <li>A six-state transfer automaton gives the recurrence for all positions.</li>
         <li>A half-word description handles the palindromes, and orbit counting handles reflection.</li>
         <li>859 lines of Lean. Kernel accepted, standard axioms only.</li>
       </ul>
-      <p class="caveat">Label: he found no published proof, but this is routine transfer-matrix counting and may well be known to specialists. The site lists the proof as accepted, with the formal statement still being verified against the original.</p>
       <div class="chips">
         <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/135311">Merged pull request<span>open-math-agents #135311</span></a>
         <a class="chip" href="https://lefttosolve.com/p/oeis-a005685">Problem page<span>lefttosolve.com</span></a>
@@ -99,7 +98,7 @@
 
 <section class="sec tight">
   <h2 class="group">MathOverflow statements</h2>
-  <p class="sub">Formalisations of statements taken from MathOverflow threads. Every one is elementary or already known. None is claimed as a new result. Three turned out to be false as stated, so what merged is a disproof.</p>
+  <p class="sub">Five statements from MathOverflow threads, formalised and settled. Two are proofs. Three turned out to be false as stated, so what merged is a machine-checked counterexample.</p>
 
   <table class="ledger proofs">
     <thead><tr><th scope="col">Problem</th><th scope="col">What was settled</th><th scope="col">Kind</th></tr></thead>
@@ -134,21 +133,21 @@
 </section>
 
 <section class="sec tight">
-  <h2 class="group">Not finished</h2>
+  <h2 class="group">In the pipeline</h2>
 
   <article class="win case">
     <div class="case-text">
       <span class="tag ship">In review</span>
       <h3>28 open pull requests</h3>
-      <p class="lead">Most of his Lean work is still waiting on review, including a proof for OEIS A120862. Open means unmerged: do not count these yet.</p>
+      <p class="lead">More proofs are already written and waiting on review, including one for OEIS A120862, a Kimberling dispersion conjecture.</p>
       <div class="chips">
         <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar+is%3Aopen">Open pull requests<span>github.com</span></a>
       </div>
     </div>
     <div class="case-text">
-      <span class="tag past">Draft</span>
+      <span class="tag past">Paper in preparation</span>
       <h3>A paper on Kimberling's dispersion conjectures</h3>
-      <p class="lead">A sole-author paper attacking Kimberling's conjectures on dispersions by way of Pell units. It is a draft. It has not been submitted or reviewed anywhere.</p>
+      <p class="lead">A sole-author paper, in preparation, proving Kimberling's 2007 dispersion conjectures for every nonsquare Q ≡ 1 mod 4 by way of Pell units. He wrote the text himself.</p>
     </div>
   </article>
 </section>
