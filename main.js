@@ -49,6 +49,22 @@
     });
   }
 
+  /* ---------- copy the whole profile ---------- */
+  document.querySelectorAll('[data-copy-ai]').forEach((btn) => {
+    const label = btn.textContent;
+    btn.addEventListener('click', async () => {
+      try {
+        const text = await (await fetch('kaisar.md')).text();
+        await navigator.clipboard.writeText(text);
+        btn.textContent = 'Copied. Paste it into your AI.';
+      } catch (e) {
+        location.href = 'kaisar.md';
+        return;
+      }
+      setTimeout(() => { btn.textContent = label; }, 2600);
+    });
+  });
+
   /* ---------- skill tree ---------- */
   const tree = document.getElementById('tree');
   if (tree) {

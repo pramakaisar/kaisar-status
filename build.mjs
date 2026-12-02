@@ -46,6 +46,7 @@ const layout = (p, body) => `<!doctype html>
 <a class="skip" href="#main">Skip to content</a>
 <header class="bar">
   <a class="bar-mark" href="./" aria-label="Kaisar, home">カイサル</a>
+  <button type="button" class="copy-ai" data-copy-ai>Copy for AI</button>
   <nav aria-label="Pages">
 ${pages.map((q) => `    <a href="${href(q)}"${q === p ? ' class="on" aria-current="page"' : ''}>${q.nav}</a>`).join('\n')}
   </nav>
@@ -77,4 +78,7 @@ for (const p of pages) {
   const body = readFileSync(join(root, 'src', `${p.file}.html`), 'utf8');
   writeFileSync(join(root, `${p.file}.html`), fill(layout(p, body)));
 }
+const profile = fill(readFileSync(join(root, 'src', 'profile.md'), 'utf8'));
+writeFileSync(join(root, 'kaisar.md'), profile);
+writeFileSync(join(root, 'llms.txt'), profile);
 console.log(`${pages.length} pages built`);
