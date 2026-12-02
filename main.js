@@ -50,20 +50,32 @@
   }
 
   /* ---------- copy the whole profile ---------- */
-  document.querySelectorAll('[data-copy-ai]').forEach((btn) => {
-    const label = btn.textContent;
-    btn.addEventListener('click', async () => {
-      try {
-        const text = await (await fetch('kaisar.md')).text();
-        await navigator.clipboard.writeText(text);
+  const copyBtns = document.querySelectorAll('[data-copy-ai]');
+  if (copyBtns.length) {
+    // Fetched up front so the click can copy straight away (Safari needs that).
+    let profile = '';
+    fetch('kaisar.md').then((r) => r.text()).then((t) => { profile = t; }).catch(() => {});
+    const legacyCopy = (text) => {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0';
+      document.body.appendChild(ta); ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) {}
+      ta.remove();
+      return ok;
+    };
+    copyBtns.forEach((btn) => {
+      const label = btn.textContent;
+      btn.addEventListener('click', async () => {
+        if (!profile) { location.href = 'kaisar.md'; return; }
+        let ok = false;
+        try { await navigator.clipboard.writeText(profile); ok = true; } catch (e) { ok = legacyCopy(profile); }
+        if (!ok) { location.href = 'kaisar.md'; return; }
         btn.textContent = 'Copied. Paste it into your AI.';
-      } catch (e) {
-        location.href = 'kaisar.md';
-        return;
-      }
-      setTimeout(() => { btn.textContent = label; }, 2600);
+        setTimeout(() => { btn.textContent = label; }, 2600);
+      });
     });
-  });
+  }
 
   /* ---------- skill tree ---------- */
   const tree = document.getElementById('tree');
