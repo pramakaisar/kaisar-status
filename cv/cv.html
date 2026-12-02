@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Prama Kaisar Suryadana, CV</title>
+<style>
+  @page { size: A4; margin: 14mm 16mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 9.6pt/1.38 "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; color: #111; }
+  h1 { font-size: 20pt; margin: 0; letter-spacing: -.01em; }
+  .sub { margin: 2pt 0 0; font-size: 10.5pt; color: #333; }
+  .contact { margin: 4pt 0 0; font-size: 9pt; color: #333; }
+  a { color: inherit; text-decoration: none; }
+  h2 { font-size: 9.6pt; text-transform: uppercase; letter-spacing: .08em; margin: 11pt 0 4pt; padding-bottom: 2pt; border-bottom: .75pt solid #111; }
+  .row { display: flex; justify-content: space-between; gap: 12pt; align-items: baseline; margin-top: 6pt; break-after: avoid; }
+  .row b { font-size: 10pt; }
+  .row span { white-space: nowrap; color: #333; font-size: 9pt; }
+  .role { margin: 0; font-style: italic; color: #333; }
+  ul { margin: 2pt 0 0; padding-left: 12pt; }
+  li { margin: 1.2pt 0; }
+  p { margin: 2pt 0 0; }
+  .kv { display: grid; grid-template-columns: 82pt 1fr; gap: 2pt 8pt; margin-top: 3pt; }
+  .kv dt { font-weight: 700; } .kv dd { margin: 0; }
+  section { break-inside: avoid-page; }
+</style>
+</head>
+<body>
+<h1>Prama Kaisar Suryadana</h1>
+<p class="sub">AI Infrastructure Developer</p>
+<p class="contact">South Jakarta, Indonesia (UTC+7), remote &nbsp;|&nbsp; <a href="https://github.com/pramakaisar">github.com/pramakaisar</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/kaisar-tech">linkedin.com/in/kaisar-tech</a> &nbsp;|&nbsp; <a href="https://pramakaisar.github.io/kaisar-status/">pramakaisar.github.io/kaisar-status</a></p>
+
+<h2>Summary</h2>
+<p>Full-stack and AI infrastructure engineer with two years of production work on an AI chat platform and a serverless model host. 392 merged GitHub pull requests and 120 merged GitLab merge requests. Ships LLM agents with human-approved tool use, usage metering, billing and auth. Seven machine-checked Lean 4 proofs merged on a public open-problems registry. Trilingual: Indonesian, English, Japanese (JLPT N1).</p>
+
+<h2>Experience</h2>
+
+<div class="row"><b>Recursal AI (Featherless AI, WyvernChat)</b><span>Oct 2025 to present</span></div>
+<p class="role">AI Infrastructure Developer, remote</p>
+<ul>
+  <li>Second-highest author by merged pull requests on both main WyvernChat repositories (206 frontend, 99 backend).</li>
+  <li>Built "Bob", an in-app tool-calling LLM assistant: every write goes through an approve or reject card showing the real diff; added wiki and search tools and fixed context-budget and truncation bugs.</li>
+  <li>Built pay-as-you-go inference cost tracking across Cloudflare Workers, server and browser: settled cost captured from streaming and non-streaming responses on four proxy routes, exactly-once under retries, 44 tests.</li>
+  <li>Moved plan entitlement to the upstream source of truth after tracing a paid-account bug to an outdated mapping.</li>
+  <li>Migrated transactional email to AWS SES and fixed silently failing sends; added verification codes and guided onboarding.</li>
+  <li>Built weekly cohort conversion analytics with per-plan breakdown, server-side PostHog KPI capture, and an SEO overhaul including <code>/llms.txt</code>.</li>
+  <li>Featherless platform (157 merge requests, 120 merged): Stripe billing with trials, coupons and plan changes; atomic OAuth refresh-token rotation with replay detection; admin panel with user impersonation; LLM-generated model summaries; monorepo-wide TypeScript type-safety cleanup.</li>
+</ul>
+
+<div class="row"><b>WyvernChat (Wayward Wyverns Softworks)</b><span>Nov 2024 to Sep 2025</span></div>
+<p class="role">AI Engineer, remote</p>
+<ul>
+  <li>Helped scale the product as a full-stack engineer on TypeScript, Next.js, Node, MongoDB and Firebase.</li>
+  <li>Built the admin console and quota system, the presets and instruct-template system, and custom provider support for Claude, Gemini, OpenRouter, Together and DeepSeek.</li>
+  <li>Migrated all user images from Firebase Storage to Cloudflare, with a batch migration service and direct upload on about 12 screens.</li>
+  <li>Built email auth with rate limits and email-enumeration attack prevention.</li>
+  <li>Wrote the platform's content policy and built the moderation review tooling behind it.</li>
+  <li>Built StoryMode and its novel editor, AI-assisted character generation, and social and discovery features.</li>
+</ul>
+
+<div class="row"><b>VeniaAI</b><span>2022 to 2024</span></div>
+<p class="role">Founder and full-stack AI engineer, Kuala Lumpur</p>
+<ul>
+  <li>Founded and ran a live AI writing platform for about two years: web app, API and backend.</li>
+  <li>Built a RAG pipeline on a vector database with Cohere embeddings and deployed fine-tuned Llama 3.1 models for writing tasks.</li>
+</ul>
+
+<h2>Selected projects</h2>
+<ul>
+  <li><b>Lean 4 proofs, Left to Solve (2026).</b> Seven proofs merged, including two OEIS conjectures: A005685 (Plouffe's 1992 generating function for Twopins, 859 lines) and A036820 (Pol's recurrence, via the Jacobi triple product, 616 lines). Further proofs in review.</li>
+  <li><b>Paper in preparation.</b> "Pell Units and Kimberling's Fixed-j and Fixed-k Dispersions", sole author: proves Kimberling's 2007 conjectures for every nonsquare Q ≡ 1 (mod 4).</li>
+  <li><b>Leviathan and Leviathan Core (2025).</b> AI chat with long-term memory (Next.js, FastAPI, mem0 vector memory service) and an OpenAI-compatible multi-provider LLM proxy on LiteLLM with an MCP server.</li>
+  <li><b>writing-desktop (2026).</b> Tauri and Next.js desktop writing app with embedding-based semantic search, tool-calling chat and 31 BDD feature files.</li>
+  <li><b>Stickwake (2026).</b> Architect and reviewer of a 1,000+-file TypeScript mobile game built with AI coding agents in nine days, with golden-replay regression tests, Playwright E2E and an Android release pipeline.</li>
+  <li><b>OpenCode fork (2026).</b> Reliability patch with tests for stream and timeout retries in an open-source coding agent.</li>
+</ul>
+
+<h2>Education</h2>
+<div class="row"><b>Monash University Malaysia</b><span>2023 to 2025</span></div>
+<p>Computer Science, Data Science focus. 12 units completed: 7 High Distinctions, 4 Distinctions, 1 Credit. Completing the degree by credit transfer.</p>
+<div class="row"><b>Labschool Kebayoran, Jakarta</b><span>2020 to 2023</span></div>
+<p>Science stream. Head Scout (Pradana) of a 500+ student scout organization, 2021 to 2023.</p>
+
+<h2>Skills</h2>
+<dl class="kv">
+  <dt>Languages</dt><dd>TypeScript, JavaScript, Python, Lean 4</dd>
+  <dt>Web and backend</dt><dd>Next.js, React, Node, Nuxt/Vue, FastAPI, MongoDB, Firebase, Cloudflare Workers, AWS SES, Stripe</dd>
+  <dt>AI</dt><dd>LLM agents and tool calling, RAG and embeddings, vector memory, LiteLLM, provider integrations, MCP, directing AI coding agents</dd>
+  <dt>Practice</dt><dd>Testing (unit, BDD, E2E), analytics (PostHog), auth and security, billing and metering, SEO</dd>
+</dl>
+
+<h2>Languages and other</h2>
+<dl class="kv">
+  <dt>Indonesian</dt><dd>Native</dd>
+  <dt>English</dt><dd>Fluent. TOEIC 945/990, IELTS Academic 7.0</dd>
+  <dt>Japanese</dt><dd>JLPT N1, passed at 16 after about a year of self-study</dd>
+  <dt>Teaching</dt><dd>Japanese tutor and volunteer teacher, 2021 to 2022; ran a 1,000+ member course community</dd>
+  <dt>Competition</dt><dd>Top 20 team, Open Category, Programming League National 2024 (Universiti Malaya)</dd>
+</dl>
+</body>
+</html>
