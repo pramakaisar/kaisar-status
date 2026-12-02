@@ -1,7 +1,8 @@
 // Builds the site: src/<page>.html + data.json -> <page>.html at the repo root.
 // Edit the pages in src/, the numbers in data.json, then run `npm run build`.
-import { readFileSync, writeFileSync } from 'node:fs';
+import { readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { join, dirname } from 'node:path';
+import { createHash } from 'node:crypto';
 import { fileURLToPath } from 'node:url';
 
 const root = dirname(fileURLToPath(import.meta.url));
@@ -24,6 +25,9 @@ const pages = [
     desc: 'Self-taught, hired off Discord, Japanese from manga, and the whole timeline.' },
 ];
 
+// Content hashes in asset URLs, so browsers never pair new pages with an old cached stylesheet.
+const ver = (f) => createHash('sha1').update(readFileSync(join(root, f))).digest('hex').slice(0, 8);
+const v = { css: ver('styles.css'), js: ver('main.js'), fonts: existsSync(join(root, 'fonts/fonts.css')) ? ver('fonts/fonts.css') : '0' };
 const href = (p) => (p.file === 'index' ? './' : `${p.file}.html`);
 const fill = (s) => s.replace(/\{\{(\w+)\}\}/g, (m, k) => (k in data ? data[k] : m));
 
@@ -39,8 +43,8 @@ const layout = (p, body) => `<!doctype html>
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0e0824">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0824'/%3E%3Cpath d='M9 6v20M9 16l12-10M12 14l10 12' stroke='%23ffb627' stroke-width='4' fill='none'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="fonts/fonts.css">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="fonts/fonts.css?v=${v.fonts}">
+<link rel="stylesheet" href="styles.css?v=${v.css}">
 </head>
 <body class="page-${p.file}">
 <a class="skip" href="#main">Skip to content</a>
@@ -69,7 +73,7 @@ ${body}
   </div>
 </footer>
 </main>
-<script src="main.js" defer></script>
+<script src="main.js?v=${v.js}" defer></script>
 </body>
 </html>
 `;

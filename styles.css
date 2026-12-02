@@ -329,7 +329,8 @@ a.chip:hover span, a.chip:focus-visible span { color: #1a1040; }
 @media (max-width: 640px) {
   body { font-size: 1.0625rem; }
   .bar-mark { display: none; }
-  .bar .copy-ai { order: 2; margin-left: 0; }
+  .bar .copy-ai { order: 2; margin-left: 0; flex: none; }
+  .bar nav { flex: 1; min-width: 0; }
   .bar { justify-content: flex-start; }
   .hero-inner { grid-template-columns: 1fr; }
   .cartouche { display: none; }
