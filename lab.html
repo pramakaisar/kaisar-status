@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI lab, Kaisar</title>
-<meta name="description" content="Agents, retrieval, an LLM proxy, a memory service and a game directed in nine days.">
-<meta property="og:title" content="AI lab, Kaisar">
-<meta property="og:description" content="Agents, retrieval, an LLM proxy, a memory service and a game directed in nine days.">
+<title>Lab and side projects, Kaisar</title>
+<meta name="description" content="An LLM proxy, a memory service, retrieval, a game directed in nine days, and worldbuilding treated as systems design.">
+<meta property="og:title" content="Lab and side projects, Kaisar">
+<meta property="og:description" content="An LLM proxy, a memory service, retrieval, a game directed in nine days, and worldbuilding treated as systems design.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0e0824">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0824'/%3E%3Cpath d='M9 6v20M9 16l12-10M12 14l10 12' stroke='%23ffb627' stroke-width='4' fill='none'/%3E%3C/svg%3E">
@@ -20,18 +20,27 @@
   <nav aria-label="Pages">
     <a href="./">Status</a>
     <a href="work.html">Shipped</a>
-    <a href="lab.html" class="on" aria-current="page">AI lab</a>
     <a href="proofs.html">Proofs</a>
+    <a href="lab.html" class="on" aria-current="page">Lab</a>
     <a href="skills.html">Skills</a>
     <a href="story.html">Story</a>
   </nav>
 </header>
 <main id="main">
 <section class="sec page-head">
-  <span class="ghost" aria-hidden="true">研究</span>
-  <p class="for">For people who build with models</p>
-  <h1>AI lab</h1>
-  <p class="intro">What Kaisar builds when nobody assigns it: proxies, memory, retrieval, agents, and tools for directing other agents. He has been building LLM products since 2022.</p>
+  <div class="ph-text">
+    <p class="for">For people who build with models</p>
+    <h1>Lab <span class="jp" aria-hidden="true">研究</span></h1>
+    <p class="intro">What Kaisar builds when nobody assigns it: proxies, memory, retrieval, agents, and tools for directing other agents. He has been building LLM products since 2022, and he keeps rebuilding the same two: a chat with real memory, and a writing tool that knows your world.</p>
+    <aside class="note">
+      <h2>How far to trust this page</h2>
+      <p>Almost all of this lives in private repos, so you are reading descriptions, not receipts. The one public link is his first upstream pull request. Where AI agents wrote the code, he is credited as architect and reviewer, not as author.</p>
+    </aside>
+  </div>
+  <figure class="plate">
+    <img src="img/art/foxfire.jpg" width="900" height="1398" alt="Glowing foxes gather under a bare tree at night, a Hiroshige woodblock print recoloured in violet and amber">
+    <figcaption>Utagawa Hiroshige, New Year's Eve Foxfires at the Changing Tree, Ōji, around 1857. The Met, public domain, recoloured.</figcaption>
+  </figure>
 </section>
 
 <section class="sec tight">
@@ -39,13 +48,15 @@
 
   <article class="win case" id="stickwake">
     <div class="case-text">
-      <span class="tag ship">2026</span>
+      <span class="tag ship">Oct 2026</span>
       <h3>Stickwake, a mobile game in nine days</h3>
-      <p class="lead">A mobile game built by AI coding agents in nine days, with Kaisar as architect and reviewer.</p>
+      <p class="lead">A stick-army battler of more than 1,000 TypeScript files, built by AI coding agents in nine days with Kaisar as architect and reviewer.</p>
       <ul class="did">
-        <li>He directs and reviews. The agents write the code.</li>
-        <li>Alongside it, a reusable library of agent skills.</li>
+        <li>A deterministic simulation, held in place by golden-replay regression tests.</li>
+        <li>Playwright end-to-end tests and an Android build and release pipeline.</li>
+        <li>Accessibility options: left-hand mode, colour-blind teams, calm motion.</li>
       </ul>
+      <p class="caveat">Label: the agents wrote the code. He wrote the specs, set the architecture and reviewed. Not yet verified as published on Google Play.</p>
       <div class="chips"><span class="chip locked">Source<span>private repo</span></span></div>
     </div>
     <div class="case-side"><div class="bignum" aria-hidden="true">9<small>days</small></div></div>
@@ -53,100 +64,164 @@
 
   <article class="win case">
     <div class="case-text">
-      <span class="tag ship">2026</span>
-      <h3>An OpenCode fork and a life OS</h3>
-      <p class="lead">His own patches to a fork of the OpenCode coding agent, and KaisarMonolith, his personal life OS.</p>
+      <span class="tag ship">Apr to Jul 2026</span>
+      <h3>A fork of the OpenCode coding agent</h3>
+      <p class="lead">His own patches on top of the open-source agent he works in.</p>
+      <ul class="did">
+        <li>A reliability patch with tests: stream and timeout errors are retried, and provider chunk timeouts are handled.</li>
+        <li>Project-local agent storage that resolves nested git submodules to the parent project.</li>
+      </ul>
       <div class="chips">
         <a class="chip" href="https://opencode.ai/">Upstream project<span>opencode.ai</span></a>
         <span class="chip locked">Fork<span>private repo</span></span>
       </div>
     </div>
     <div class="case-text">
-      <span class="tag ship">2026</span>
-      <h3>writing-desktop</h3>
-      <p class="lead">A desktop writing tool with semantic search.</p>
+      <span class="tag ship">Apr to Nov 2026</span>
+      <h3>An agent workspace for the day job</h3>
+      <p class="lead">A multi-repo workspace that lets agents work across his team's codebases under written rules.</p>
+      <ul class="did">
+        <li>Custom work and QA agent roles.</li>
+        <li>About ten team skills, from merge-request workflow to test-data seeding and SEO audits.</li>
+        <li>KaisarMonolith, a life OS: his projects as one monorepo with per-domain agent launchers.</li>
+      </ul>
       <div class="chips"><span class="chip locked">Source<span>private repo</span></span></div>
     </div>
   </article>
 </section>
 
 <section class="sec tight">
-  <h2 class="group">Infrastructure and memory</h2>
+  <h2 class="group">Memory and infrastructure</h2>
 
   <article class="win case">
     <div class="case-text">
-      <span class="tag math">2025</span>
-      <h3>Leviathan Core</h3>
-      <p class="lead">One OpenAI-compatible endpoint in front of every model provider he uses.</p>
+      <span class="tag math">May to Jun 2025</span>
+      <h3>Leviathan, a chat that remembers</h3>
+      <p class="lead">A personal AI chat with long-term memory, split into three services.</p>
       <ul class="did">
-        <li>Built on LiteLLM.</li>
-        <li>Integrations for Claude, Gemini, OpenRouter, Together and Featherless.</li>
-        <li>Any client that speaks the OpenAI API works without changes.</li>
+        <li>A Next.js frontend and a FastAPI backend that owns the chat history.</li>
+        <li>A separate GPU-side memory service on mem0, doing embeddings and vector search, with a memory viewer.</li>
+        <li>Prompt templates, slash commands, multi-user auth, and a generated TypeScript client.</li>
       </ul>
       <div class="chips"><span class="chip locked">Source<span>private repo</span></span></div>
     </div>
     <div class="case-text">
-      <span class="tag math">2025</span>
-      <h3>Leviathan memory</h3>
-      <p class="lead">A chat with long-term memory, built as its own memory service.</p>
+      <span class="tag math">Jun to Jul 2025</span>
+      <h3>Leviathan Core, the proxy</h3>
+      <p class="lead">One OpenAI-compatible endpoint in front of the model providers he uses.</p>
+      <ul class="did">
+        <li>Built on LiteLLM, in front of Featherless and Gemini.</li>
+        <li>Request processors for system-prompt injection and prefill.</li>
+        <li>Persona agents with memory, and a Dockerized MCP server.</li>
+      </ul>
       <div class="chips"><span class="chip locked">Source<span>private repo</span></span></div>
+    </div>
+  </article>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag math">Jul 2025</span>
+      <h3>Vexis, iteration seven</h3>
+      <p class="lead">A single-user AI companion on Next.js and a real-time database. Its own design document calls it the seventh iteration of his chat app.</p>
+    </div>
+    <div class="case-text">
+      <span class="tag math">Experiments</span>
+      <h3>Embeddings on his own GPU</h3>
+      <p class="lead">Local embedding models, native vector search in MongoDB for the life OS, Matryoshka embeddings under a token budget, and hybrid graph and vector retrieval for lore.</p>
     </div>
   </article>
 </section>
 
 <section class="sec tight">
-  <h2 class="group">Retrieval, since 2022</h2>
+  <h2 class="group">Writing tools, since 2022</h2>
 
   <article class="win case">
+    <div class="case-text">
+      <span class="tag past">Jan to Feb 2026</span>
+      <h3>writing-desktop, a Cursor for writers</h3>
+      <p class="lead">A desktop writing app on Tauri and Next.js that can search your manuscript by meaning.</p>
+      <ul class="did">
+        <li>Embedding-based semantic search with chunking and re-indexing.</li>
+        <li>AI chat with tool calls, and a lore graph view.</li>
+        <li>31 behaviour-driven feature files with a step linter.</li>
+      </ul>
+      <div class="chips"><span class="chip locked">Source<span>private repo</span></span></div>
+    </div>
     <div class="case-text">
       <span class="tag past">2022 to 2024</span>
       <h3>VeniaAI, founder</h3>
-      <p class="lead">He founded an AI writing platform as a teenager and built its model stack.</p>
+      <p class="lead">He founded and ran a live AI writing platform in Kuala Lumpur for about two years, as a teenager. It led to his job at WyvernChat.</p>
       <ul class="did">
-        <li>Retrieval-augmented generation over Cohere embeddings.</li>
-        <li>Fine-tuned Llama 3.1 models for writing.</li>
-      </ul>
-    </div>
-    <div class="case-text">
-      <span class="tag past">May 2024</span>
-      <h3>H.AI</h3>
-      <p class="lead">A multi-character RAG chat, with lore retrieval that works across several characters at once.</p>
-      <ul class="did">
-        <li>Multi-character lore retrieval.</li>
-        <li>Also explored: Matryoshka RAG.</li>
+        <li>Retrieval-augmented generation with a vector database and Cohere embeddings.</li>
+        <li>Fine-tuned Llama 3.1 models deployed for writing tasks.</li>
       </ul>
     </div>
   </article>
 
   <article class="win case">
     <div class="case-text">
+      <span class="tag past">2024 to 2025</span>
+      <h3>The rebuilds in between</h3>
+      <p class="lead">He kept rebuilding the writing product, a different stack each time.</p>
+      <ul class="did">
+        <li>H.AI: a multi-character chat with world-lore retrieval on sentence-transformers.</li>
+        <li>A story-writing web app with a collaborator: he built the LLM backend, with streaming, per-model presets and Matryoshka RAG. The collaborator built the editor.</li>
+        <li>gradiopad, VelonisAI and FishWrite: story writers with lorebooks, cancellable generations and full auth.</li>
+        <li>inferpad: the initial streaming notebook app for a community open-source project.</li>
+      </ul>
+    </div>
+    <div class="case-text">
       <span class="tag past">Jul 2024</span>
       <h3>First upstream merge: memory and lorebooks</h3>
-      <p class="lead">His first pull request into someone else's open-source project added memory, author's notes and lorebooks to an AI writing notebook, with saved sessions working correctly.</p>
+      <p class="lead">His first pull request into someone else's open-source project added memory, author's notes and lorebooks to an AI writing notebook.</p>
       <div class="chips">
         <a class="chip" href="https://github.com/3750gustavo/AI-Writing-Notebook-UI/pull/3">Merged pull request<span>AI-Writing-Notebook-UI #3</span></a>
       </div>
     </div>
-    <figure class="shot">
-      <a href="https://github.com/3750gustavo/AI-Writing-Notebook-UI/pull/3"><img src="img/upstream.jpg" width="1280" height="620" loading="lazy" alt="GitHub pull request 'Memory an lorebook' by pramakaisar, marked merged"></a>
-      <figcaption>Merged Jul 12, 2024.</figcaption>
-    </figure>
   </article>
 </section>
 
-<section class="sec contact" id="contact">
-  <div class="win save">
-    <span class="ghost" aria-hidden="true">連絡</span>
+<section class="sec tight">
+  <h2 class="group">Worlds and other tinkering</h2>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag past">Hobby</span>
+      <h3>Worldbuilding as systems design</h3>
+      <p class="lead">He builds fictional worlds as interconnected systems of factions, histories and rules, for the joy of the architecture more than a finished novel. Most of the tools above exist to serve this.</p>
+      <ul class="did">
+        <li>Lore kept as Markdown and wiki-style notes, with a compile script.</li>
+        <li>Corporate-World: a Ren'Py visual novel with his own tile-based RPG layer and A* pathfinding for followers.</li>
+        <li>Game character pipelines in Blender, and AI art matched to a reference style.</li>
+      </ul>
+    </div>
+    <div class="case-text">
+      <span class="tag past">Hobby</span>
+      <h3>Hardware and home lab</h3>
+      <p class="lead">The same instinct, pointed at machines.</p>
+      <ul class="did">
+        <li>A self-hosted life OS on Linux, reachable over Tailscale behind Caddy.</li>
+        <li>Quiet PC build ideas, and an interest in AR and VR.</li>
+        <li>A Discord bot with an away-mailbox that forwards mentions to his DMs.</li>
+      </ul>
+    </div>
+  </article>
+</section>
+
+<footer class="end" id="contact">
+  <img class="end-art" src="img/art/fuji.jpg" width="1800" height="1214" loading="lazy" alt="">
+  <div class="end-inner">
+    <p class="end-kanji" aria-hidden="true">連絡</p>
     <h2>Find Kaisar</h2>
     <p>The code is on GitHub. Messages go through LinkedIn. Indonesian, English or Japanese all work.</p>
     <div class="links">
       <a href="https://github.com/pramakaisar" rel="me noopener">GitHub<span>pramakaisar</span></a>
       <a href="https://www.linkedin.com/in/kaisar-tech" rel="me noopener">LinkedIn<span>kaisar-tech</span></a>
     </div>
+    <p class="foot">Last saved Dec 3, 2026, South Jakarta. Proof counts refresh weekly from the public repo. Don't trust this page either: <a href="https://github.com/pramakaisar/kaisar-status">read its source</a>.</p>
+    <p class="foot">Plates are Edo-period woodblock prints from The Metropolitan Museum of Art's open-access collection, public domain, recoloured for this site. This one: Katsushika Hokusai, South Wind, Clear Sky, around 1830.</p>
   </div>
-  <p class="foot">Last saved Dec 2, 2026, South Jakarta. Counts refresh weekly.</p>
-</section>
-<div class="city" aria-hidden="true"><svg class="skyline" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice"></svg></div>
+</footer>
 </main>
 <script src="main.js" defer></script>
 </body>

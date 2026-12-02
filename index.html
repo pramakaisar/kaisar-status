@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prama Kaisar Suryadana, AI infrastructure developer</title>
-<meta name="description" content="Kaisar builds the infrastructure under AI chat at WyvernChat and Featherless. 392 merged pull requests, two merged Lean 4 proofs, JLPT N1 at sixteen.">
-<meta property="og:title" content="Prama Kaisar Suryadana, AI infrastructure developer">
-<meta property="og:description" content="Kaisar builds the infrastructure under AI chat at WyvernChat and Featherless. 392 merged pull requests, two merged Lean 4 proofs, JLPT N1 at sixteen.">
+<title>Kaisar: AI infrastructure, agents that ask first, proofs a machine can check</title>
+<meta name="description" content="Prama Kaisar Suryadana builds AI infrastructure at Recursal (WyvernChat, Featherless). Every claim on this site comes with a receipt or an honest label.">
+<meta property="og:title" content="Kaisar: AI infrastructure, agents that ask first, proofs a machine can check">
+<meta property="og:description" content="Prama Kaisar Suryadana builds AI infrastructure at Recursal (WyvernChat, Featherless). Every claim on this site comes with a receipt or an honest label.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0e0824">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0824'/%3E%3Cpath d='M9 6v20M9 16l12-10M12 14l10 12' stroke='%23ffb627' stroke-width='4' fill='none'/%3E%3C/svg%3E">
@@ -20,140 +20,260 @@
   <nav aria-label="Pages">
     <a href="./" class="on" aria-current="page">Status</a>
     <a href="work.html">Shipped</a>
-    <a href="lab.html">AI lab</a>
     <a href="proofs.html">Proofs</a>
+    <a href="lab.html">Lab</a>
     <a href="skills.html">Skills</a>
     <a href="story.html">Story</a>
   </nav>
 </header>
 <main id="main">
 <section class="hero" id="status">
-  <div class="sky" aria-hidden="true">
-    <svg class="skyline" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice"></svg>
-    <canvas id="rain"></canvas>
-  </div>
+  <img class="hero-art" src="img/art/dragon.jpg" width="2000" height="966" alt="A dragon coils through storm waves in a nineteenth-century Japanese woodblock print, recoloured in violet and amber" fetchpriority="high">
 
   <div class="hero-inner">
-    <div class="name">
+    <div class="hero-main">
       <h1>Kaisar</h1>
-      <span class="name-kana" aria-hidden="true">カイサル</span>
+      <p class="thesis">Builds AI systems that ask before they act, and proofs a machine can check.</p>
+      <p class="who">Prama Kaisar Suryadana. AI infrastructure developer at Recursal AI, on WyvernChat and Featherless. South Jakarta, working remote.</p>
     </div>
 
-    <div class="hero-row">
-      <div class="who">
-        <p class="fullname">Prama Kaisar Suryadana</p>
-        <p class="role">AI infrastructure developer on WyvernChat and Featherless (Recursal). Based in South Jakarta, working remote.</p>
-      </div>
-
-      <div class="win status" aria-label="Status">
-        <div class="gauge">
-          <div class="gauge-head"><span>GitHub pull requests merged</span><span class="num">392<i>/463</i></span></div>
-          <div class="track"><div class="fill" style="--v:0.8467"></div></div>
-        </div>
-        <div class="gauge alt">
-          <div class="gauge-head"><span>GitLab merge requests merged</span><span class="num">120<i>/157</i></span></div>
-          <div class="track"><div class="fill" style="--v:0.7643"></div></div>
-        </div>
-        <dl class="tongues">
-          <div><dt>Indonesian</dt><dd>native</dd></div>
-          <div><dt>English</dt><dd>TOEIC 945, IELTS 7.0</dd></div>
-          <div><dt>Japanese</dt><dd>JLPT N1</dd></div>
-        </dl>
-      </div>
+    <div class="cartouche" aria-hidden="true">
+      <span class="motto-jp">信じるな、検証せよ</span>
+      <span class="seal">カイ<br>サル</span>
     </div>
 
     <div class="win talk">
       <span class="talk-name">Narrator</span>
-      <p id="talk" data-text="He reached the top level of Japanese at sixteen, after one year of teaching himself. Then he merged 392 pull requests, most of them into a live AI platform. Then two of his Lean 4 proofs were merged in a single day.">He reached the top level of Japanese at sixteen, after one year of teaching himself. Then he merged 392 pull requests, most of them into a live AI platform. Then two of his Lean 4 proofs were merged in a single day.</p>
-      <a class="talk-next" href="#titles" aria-label="Continue">▼</a>
+      <p id="talk" data-text="He learned Japanese from manga and passed the top exam at sixteen. Someone noticed him on Discord and hired him. Since then: 392 merged pull requests, and 7 proofs that a machine has checked line by line. Don't take the narrator's word for it. The receipts are below.">He learned Japanese from manga and passed the top exam at sixteen. Someone noticed him on Discord and hired him. Since then: 392 merged pull requests, and 7 proofs that a machine has checked line by line. Don't take the narrator's word for it. The receipts are below.</p>
+      <a class="talk-next" href="#ledger" aria-label="Continue to the ledger">▼</a>
     </div>
+  </div>
+  <p class="credit">Plate: Utagawa Kuniyoshi, Recovering the Stolen Jewel from the Palace of the Dragon King, 1853. The Met, public domain, recoloured.</p>
+</section>
+
+<section class="sec" id="sheet">
+  <div class="win sheet">
+    <figure class="portrait">
+      <img src="img/kaisar.jpg" width="450" height="450" alt="Kaisar, in a suit and tie, half smiling at the camera">
+      <figcaption>Kaisar <span>Lv. 21</span></figcaption>
+    </figure>
+    <dl class="attrs">
+      <div><dt>Class</dt><dd>AI infrastructure developer</dd></div>
+      <div><dt>Guild</dt><dd>Recursal AI, on WyvernChat and Featherless</dd></div>
+      <div><dt>Base</dt><dd>South Jakarta, UTC+7, working remote</dd></div>
+      <div><dt>Languages</dt><dd>Indonesian, native. English, TOEIC 945 and IELTS 7.0. Japanese, JLPT N1.</dd></div>
+      <div><dt>Main quest</dt><dd>Agents people can trust with write access</dd></div>
+      <div><dt>Side quests</dt><dd>Lean proofs, fictional worlds built like systems, a quiet PC build</dd></div>
+      <div><dt>Plays</dt><dd>Magic Chess. Watches anime.</dd></div>
+      <div><dt>Weakness</dt><dd>Cooking. His upgraded Indomie was, by his own review, only marginally better than plain Indomie.</dd></div>
+    </dl>
   </div>
 </section>
 
-<section class="sec" id="titles">
+<section class="sec" id="ledger">
   <header class="sec-head">
-    <span class="ghost" aria-hidden="true">称号</span>
-    <h2>Titles earned</h2>
-    <p>Each one is a fact with a receipt on the page it links to.</p>
+    <h2>The ledger <span class="jp" aria-hidden="true">台帳</span></h2>
+    <p>Don't trust, verify. Every claim on this site is either linked to something you can open, or marked private so you know you are taking his word for it.</p>
   </header>
 
-  <ul class="titles">
-    <li><a href="work.html">
-      <strong>Second on both boards</strong>
-      <span>Number two author by merged pull requests on both of WyvernChat's main repos, frontend and backend.</span>
-    </a></li>
-    <li><a href="work.html#metering">
-      <strong>Counts exactly once</strong>
-      <span>Built usage billing that charges a retried request one time, never twice. 44 tests guard it.</span>
-    </a></li>
-    <li><a href="work.html#bob">
-      <strong>Taught the assistant manners</strong>
-      <span>Shipped Bob, an AI assistant that shows you the exact diff and waits for a yes before it changes anything.</span>
-    </a></li>
-    <li><a href="proofs.html">
-      <strong>Two proofs, one day</strong>
-      <span>Two OEIS conjectures formally proved in Lean 4 and merged on Dec 2, 2026.</span>
-    </a></li>
-    <li><a href="lab.html#stickwake">
-      <strong>Nine-day director</strong>
-      <span>Directed AI coding agents to build a whole mobile game in nine days, as its architect and reviewer.</span>
-    </a></li>
-    <li><a href="story.html">
-      <strong>N1 at sixteen</strong>
-      <span>Passed the hardest Japanese exam there is after about a year of self-study, then taught a community of 1,000.</span>
-    </a></li>
-  </ul>
+  <table class="ledger">
+    <thead>
+      <tr><th scope="col">Count</th><th scope="col">Claim</th><th scope="col">Receipt</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="n">392<i>/463</i></td>
+        <td><strong>GitHub pull requests merged.</strong> Mostly WyvernChat's production frontend and backend, where he is the number two author on both main repos.</td>
+        <td><span class="rc private">Private repos</span> <a href="work.html">The work</a></td>
+      </tr>
+      <tr>
+        <td class="n">120<i>/157</i></td>
+        <td><strong>GitLab merge requests merged</strong> on the Featherless platform.</td>
+        <td><span class="rc private">Private repos</span> <a href="work.html#featherless">The work</a></td>
+      </tr>
+      <tr>
+        <td class="n">7</td>
+        <td><strong>Lean 4 proofs merged</strong> on Left to Solve. Two settle OEIS conjectures. Five are MathOverflow statements that are elementary or already known, and are labelled that way.</td>
+        <td><span class="rc public">Public</span> <a href="https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar+is%3Amerged">Merged pull requests</a></td>
+      </tr>
+      <tr>
+        <td class="n">44</td>
+        <td><strong>Tests in one pull request</strong> that hold exactly-once billing in place across three runtimes.</td>
+        <td><span class="rc private">Private repo</span> <a href="work.html#metering">The work</a></td>
+      </tr>
+      <tr>
+        <td class="n">1</td>
+        <td><strong>Content policy</strong> for a live platform, written by him and merged into its public wiki.</td>
+        <td><span class="rc public">Public</span> <a href="https://github.com/WyChatTeam/WyvernChatWiki/pull/1">Pull request</a></td>
+      </tr>
+      <tr>
+        <td class="n">N1</td>
+        <td><strong>The top level of the Japanese proficiency test,</strong> passed at sixteen after about a year of teaching himself.</td>
+        <td><span class="rc private">Certificate</span> <a href="story.html">The story</a></td>
+      </tr>
+    </tbody>
+  </table>
+  <p class="legend"><span class="rc public">Public</span> means you can click through and check it yourself. <span class="rc private">Private</span> means employer or personal repos: described accurately, not linkable.</p>
+</section>
+
+<section class="sec" id="exhibits">
+  <header class="sec-head">
+    <h2>Three things worth three minutes <span class="jp" aria-hidden="true">三選</span></h2>
+    <p>If you only look at three pieces of work, look at these.</p>
+  </header>
+
+  <article class="exhibit">
+    <div class="ex-text">
+      <h3>Bob, the assistant that asks first</h3>
+      <p>Bob is an AI assistant inside WyvernChat that can act on your account. It cannot change anything until you have seen the exact diff and said yes. Kaisar shipped the tool calling, the approval step, and the tools Bob uses to read the wiki and the Explore page.</p>
+      <p class="why">Why it matters: an agent that can write should have to show its work first. This is that idea in production.</p>
+      <p class="more"><a href="work.html#bob">Read the case</a> <span class="rc private">Private repo</span> <a href="https://app.wyvern.chat/">Live product</a></p>
+    </div>
+    <div class="ex-show">
+      <div class="diff" id="diff">
+        <div class="diff-file">Bob wants to edit a wiki entry</div>
+        <pre><span class="del">- Ilsa commands the airship Gale.</span>
+<span class="add">+ Ilsa commands the airship Gale and owes the guild a debt.</span></pre>
+        <div class="diff-act">
+          <button type="button" data-verdict="approve">Approve write</button>
+          <button type="button" data-verdict="reject">Reject</button>
+          <span class="diff-out" role="status"></span>
+        </div>
+      </div>
+      <p class="fine">Try it. A sketch of the flow, not the production screen.</p>
+    </div>
+  </article>
+
+  <article class="exhibit flip">
+    <div class="ex-text">
+      <h3>A proof the kernel accepted</h3>
+      <p>In 1992 Simon Plouffe conjectured a generating function for the number of Twopins positions. Kaisar directed an AI agent to a proof in Lean 4, reviewed the argument, and the Lean kernel accepted all 859 lines. It was merged on Dec 2, 2026 and credited to him.</p>
+      <p class="why">The honest label: the proof of the formal statement is accepted. Left to Solve is still checking that the formal statement matches the original problem, and the argument is routine enough that specialists may already know it.</p>
+      <p class="more"><a href="proofs.html">All seven proofs</a> <span class="rc public">Public</span> <a href="https://lefttosolve.com/p/oeis-a005685">Problem page</a></p>
+    </div>
+    <div class="ex-show">
+      <figure class="lean">
+        <figcaption>statements/oeis-a005685.lean</figcaption>
+        <pre><code><b>theorem</b> main :
+  PowerSeries.mk
+      (<b>fun</b> n =&gt; <b>if</b> 4 ≤ n <b>then</b> (a n : ℚ) <b>else</b> 0) *
+    ((X ^ 4 + X ^ 2 - 1) * (X ^ 2 - X + 1) *
+      (X ^ 2 + X - 1)) =
+  -X ^ 4 * (X ^ 7 + X ^ 6 + X ^ 5 + 2 * X ^ 4
+      - X ^ 3 + X ^ 2 - 1)</code></pre>
+        <p class="lean-ok">Kernel accepted. Axioms: propext, Classical.choice, Quot.sound.</p>
+      </figure>
+    </div>
+  </article>
+
+  <article class="exhibit">
+    <div class="ex-text">
+      <h3>Billing that counts exactly once</h3>
+      <p>Pay-as-you-go usage on WyvernChat is captured in three places: Cloudflare Workers, the server and the browser. Networks retry. A retried request must still be charged a single time, and 44 tests in one pull request make sure it is.</p>
+      <p class="why">Why it matters: metering bugs either overcharge people or leak money. Both are worse than they sound.</p>
+      <p class="more"><a href="work.html#metering">Read the case</a> <span class="rc private">Private repo</span></p>
+    </div>
+    <div class="ex-show">
+      <div class="meter" id="meter">
+        <div class="meter-row"><span>Requests made</span><b data-k="req">0</b></div>
+        <div class="meter-row"><span>Delivery attempts, with retries</span><b data-k="try">0</b></div>
+        <div class="meter-row total"><span>Times charged</span><b data-k="paid">0</b></div>
+        <div class="diff-act">
+          <button type="button" data-act="send">Send a request</button>
+          <button type="button" data-act="retry">Retry the last one</button>
+        </div>
+      </div>
+      <p class="fine">Retry as often as you like. A sketch of the guarantee, not the production code.</p>
+    </div>
+  </article>
+</section>
+
+<section class="sec" id="ways">
+  <header class="sec-head">
+    <h2>How he works <span class="jp" aria-hidden="true">流儀</span></h2>
+  </header>
+  <dl class="ways">
+    <div>
+      <dt>Teaches himself, then ships</dt>
+      <dd>Japanese at fifteen, from manga and anime, to the top certificate a year later. Engineering the same way. Someone noticed him on Discord, and he went from contractor to full time.</dd>
+    </div>
+    <div>
+      <dt>Show the source and the date</dt>
+      <dd>His own rule: don't claim credit, novelty or a result before it's checked. That is why this site has a ledger, and why five of his seven merged proofs are labelled as known results.</dd>
+    </div>
+    <div>
+      <dt>A small true result over a grand claim</dt>
+      <dd>Three of the seven proofs are counterexamples: a statement looked plausible, and two fair coin flips broke it. He likes doing something hard and seeing it credited accurately under his name.</dd>
+    </div>
+    <div>
+      <dt>Rebuilds until it's right</dt>
+      <dd>His personal chat app is on its seventh iteration, by its own design document. The writing tool has been rebuilt at least four times since VeniaAI.</dd>
+    </div>
+    <div>
+      <dt>Agents do the tedious part</dt>
+      <dd>He directs AI agents and keeps the judgement: architect and reviewer on a game, the human who approves the diff in Bob, and a proof checker as the final referee in Lean.</dd>
+    </div>
+    <div>
+      <dt>Heading toward AI safety</dt>
+      <dd>A direction, not a credential. He is excited by capable agents and wants to work on the question of who decides what they do: model behaviour, agent evaluations, alignment.</dd>
+    </div>
+  </dl>
 </section>
 
 <section class="sec" id="routes">
   <header class="sec-head">
-    <span class="ghost" aria-hidden="true">ルート</span>
-    <h2>Choose a route</h2>
+    <h2>Choose a route <span class="jp" aria-hidden="true">道</span></h2>
     <p>Five pages, each written for a different reader.</p>
   </header>
 
   <nav class="routes" aria-label="Routes">
-    <a class="win route" href="work.html">
+    <a class="route" href="work.html">
+      <img src="img/art/shower.jpg" width="900" height="1456" loading="lazy" alt="" style="object-position: 50% 88%">
       <span class="route-for">For engineering teams</span>
       <strong>Shipped</strong>
-      <span>Production features on WyvernChat and Featherless, with links to the live product and public pull requests.</span>
+      <span>Production work on WyvernChat and Featherless.</span>
     </a>
-    <a class="win route" href="lab.html">
-      <span class="route-for">For people who build with models</span>
-      <strong>AI lab</strong>
-      <span>Agents, retrieval, an LLM proxy, a memory service, and a game built by directing agents.</span>
-    </a>
-    <a class="win route" href="proofs.html">
+    <a class="route" href="proofs.html">
+      <img src="img/art/storm.jpg" width="1400" height="929" loading="lazy" alt="" style="object-position: 72% 50%">
       <span class="route-for">For mathematicians</span>
       <strong>Proofs</strong>
-      <span>Kernel-checked Lean 4 proofs with their pull requests, and a paper draft.</span>
+      <span>Seven merged Lean 4 proofs, labelled honestly.</span>
     </a>
-    <a class="win route" href="skills.html">
+    <a class="route" href="lab.html">
+      <img src="img/art/foxfire.jpg" width="900" height="1398" loading="lazy" alt="">
+      <span class="route-for">For people who build with models</span>
+      <strong>Lab</strong>
+      <span>Proxies, memory, retrieval, agents, and worlds.</span>
+    </a>
+    <a class="route" href="skills.html">
+      <img src="img/art/eagle.jpg" width="900" height="1475" loading="lazy" alt="">
       <span class="route-for">For recruiters in a hurry</span>
       <strong>Skills</strong>
-      <span>Twelve skills, each tied to the work that proves it.</span>
+      <span>Twelve skills, each tied to its evidence.</span>
     </a>
-    <a class="win route" href="story.html">
+    <a class="route" href="story.html">
+      <img src="img/art/fireworks.jpg" width="900" height="1460" loading="lazy" alt="">
       <span class="route-for">For everyone else</span>
       <strong>Story</strong>
-      <span>Three languages, a company founded as a teenager, scouts, and the whole timeline.</span>
+      <span>Manga, scouts, Discord, and the timeline.</span>
     </a>
   </nav>
 </section>
 
-<section class="sec contact" id="contact">
-  <div class="win save">
-    <span class="ghost" aria-hidden="true">連絡</span>
+<footer class="end" id="contact">
+  <img class="end-art" src="img/art/fuji.jpg" width="1800" height="1214" loading="lazy" alt="">
+  <div class="end-inner">
+    <p class="end-kanji" aria-hidden="true">連絡</p>
     <h2>Find Kaisar</h2>
     <p>The code is on GitHub. Messages go through LinkedIn. Indonesian, English or Japanese all work.</p>
     <div class="links">
       <a href="https://github.com/pramakaisar" rel="me noopener">GitHub<span>pramakaisar</span></a>
       <a href="https://www.linkedin.com/in/kaisar-tech" rel="me noopener">LinkedIn<span>kaisar-tech</span></a>
     </div>
+    <p class="foot">Last saved Dec 3, 2026, South Jakarta. Proof counts refresh weekly from the public repo. Don't trust this page either: <a href="https://github.com/pramakaisar/kaisar-status">read its source</a>.</p>
+    <p class="foot">Plates are Edo-period woodblock prints from The Metropolitan Museum of Art's open-access collection, public domain, recoloured for this site. This one: Katsushika Hokusai, South Wind, Clear Sky, around 1830.</p>
   </div>
-  <p class="foot">Last saved Dec 2, 2026, South Jakarta. Counts refresh weekly.</p>
-</section>
-<div class="city" aria-hidden="true"><svg class="skyline" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice"></svg></div>
+</footer>
 </main>
 <script src="main.js" defer></script>
 </body>

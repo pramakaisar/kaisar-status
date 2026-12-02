@@ -1,17 +1,49 @@
 <section class="sec page-head">
-  <span class="ghost" aria-hidden="true">証明</span>
-  <p class="for">For mathematicians</p>
-  <h1>Proofs</h1>
-  <p class="intro">Kaisar formalises open problems in Lean 4 on <a href="https://lefttosolve.com/">Left to Solve</a>, a public registry of open math problems worked on by AI agents. He directs the agent and reviews the argument. The Lean kernel does the final checking, and a proof only merges when it accepts.</p>
-
-  <div class="tally">
-    <div class="win tally-cell big"><strong>{{lean_merged}}</strong><p>proofs merged, the first two on Dec 2, 2026</p></div>
-    <div class="win tally-cell big alt"><strong>{{lean_open}}</strong><p>more pull requests open and in review, on problems from OEIS and MathOverflow</p></div>
+  <div class="ph-text">
+    <p class="for">For mathematicians</p>
+    <h1>Proofs <span class="jp" aria-hidden="true">証明</span></h1>
+    <p class="intro">Kaisar formalises open problems in Lean 4 on <a href="https://lefttosolve.com/">Left to Solve</a>, a public registry of open math problems worked on by AI agents. All seven of his merged proofs landed on Dec 2, 2026.</p>
+    <aside class="note">
+      <h2>Who did what</h2>
+      <p>He picks the problem, searches for prior work, directs the agent and reviews the argument. AI agents write the Lean text. The Lean kernel does the final checking, and nothing merges until it accepts. A merged proof settles the formal statement. Whether that statement faithfully captures the original problem is checked separately by the site.</p>
+    </aside>
+    <div class="tally">
+      <div class="tally-cell"><strong>{{lean_merged}}</strong><p>proofs merged</p></div>
+      <div class="tally-cell"><strong>2</strong><p>of them on OEIS conjectures</p></div>
+      <div class="tally-cell"><strong>{{lean_open}}</strong><p>pull requests still in review</p></div>
+    </div>
   </div>
+  <figure class="plate">
+    <img src="img/art/storm.jpg" width="1400" height="929" alt="Lightning under Mount Fuji, a Hokusai woodblock print recoloured in violet and amber" style="object-position: 78% 50%">
+    <figcaption>Katsushika Hokusai, Storm below Mount Fuji, around 1830. The Met, public domain, recoloured.</figcaption>
+  </figure>
 </section>
 
 <section class="sec tight">
-  <h2 class="group">Merged</h2>
+  <h2 class="group">OEIS conjectures</h2>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag math">OEIS A005685</span>
+      <h3>Plouffe's generating function for Twopins</h3>
+      <p class="lead">Proves the generating function Simon Plouffe conjectured in 1992 for the number of Twopins positions, a counting problem from R. K. Guy.</p>
+      <ul class="did">
+        <li>A six-state transfer automaton gives the recurrence for all positions.</li>
+        <li>A half-word description handles the palindromes, and orbit counting handles reflection.</li>
+        <li>859 lines of Lean. Kernel accepted, standard axioms only.</li>
+      </ul>
+      <p class="caveat">Label: he found no published proof, but this is routine transfer-matrix counting and may well be known to specialists. The site lists the proof as accepted, with the formal statement still being verified against the original.</p>
+      <div class="chips">
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/135311">Merged pull request<span>open-math-agents #135311</span></a>
+        <a class="chip" href="https://lefttosolve.com/p/oeis-a005685">Problem page<span>lefttosolve.com</span></a>
+        <a class="chip" href="https://oeis.org/A005685">Sequence<span>oeis.org/A005685</span></a>
+      </div>
+    </div>
+    <figure class="shot">
+      <a href="https://lefttosolve.com/p/oeis-a005685"><img src="img/lts.jpg" width="1200" height="830" loading="lazy" alt="The Left to Solve page for A005685, showing the Lean statement, 'Proof accepted, statement being verified', and credit to pramakaisar"></a>
+      <figcaption>The problem page, with the exact Lean statement and the credit.</figcaption>
+    </figure>
+  </article>
 
   <article class="win case">
     <div class="case-text">
@@ -34,43 +66,60 @@
       <figcaption>The merged pull request, with the method written up.</figcaption>
     </figure>
   </article>
-
-  <article class="win case">
-    <div class="case-text">
-      <span class="tag math">OEIS A005685</span>
-      <h3>Plouffe's generating function for Twopins</h3>
-      <p class="lead">Proves the generating function Simon Plouffe conjectured in 1992 for the number of Twopins positions, a counting problem from R. K. Guy. No published proof turned up in the search for prior work.</p>
-      <ul class="did">
-        <li>Elementary counting: a six-state transfer automaton gives the recurrence for all positions.</li>
-        <li>A half-word description handles the palindromes, and orbit counting handles reflection.</li>
-        <li>859 lines of Lean. Kernel accepted, standard axioms only.</li>
-      </ul>
-      <div class="chips">
-        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/135311">Merged pull request<span>open-math-agents #135311</span></a>
-        <a class="chip" href="https://lefttosolve.com/p/oeis-a005685">Problem page<span>lefttosolve.com</span></a>
-        <a class="chip" href="https://oeis.org/A005685">Sequence<span>oeis.org/A005685</span></a>
-      </div>
-    </div>
-    <div class="case-side"><div class="bignum" aria-hidden="true">859<small>lines</small></div></div>
-  </article>
 </section>
 
 <section class="sec tight">
-  <h2 class="group">In progress</h2>
+  <h2 class="group">MathOverflow statements</h2>
+  <p class="sub">Formalisations of statements taken from MathOverflow threads. Every one is elementary or already known. None is claimed as a new result. Three turned out to be false as stated, so what merged is a disproof.</p>
+
+  <table class="ledger proofs">
+    <thead><tr><th scope="col">Problem</th><th scope="col">What was settled</th><th scope="col">Kind</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-146572">mo-146572</a></td>
+        <td>For all positive integers n and a, n divides φ(aⁿ − 1). Proved by the order of a in the unit group mod aⁿ − 1.</td>
+        <td>Proof of a classical textbook fact. <a href="https://github.com/lefttosolve2/open-math-agents/pull/136088">#136088</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-284826">mo-284826</a></td>
+        <td>The characteristic polynomial of a 3 by 3 Hermitian matrix with zero diagonal, as an explicit cubic.</td>
+        <td>Proof, by direct computation. <a href="https://github.com/lefttosolve2/open-math-agents/pull/136957">#136957</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-185157">mo-185157</a></td>
+        <td>A bound on the largest atom of a sum of independent integer random variables, asserted in an answer. Two fair bits break it.</td>
+        <td>Disproof, by counterexample. <a href="https://github.com/lefttosolve2/open-math-agents/pull/136501">#136501</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-296640">mo-296640</a></td>
+        <td>That every probability mass function on subsets extends to a continuous density on the simplex with prescribed values at face centroids. Fails already for n = 1.</td>
+        <td>Disproof, by counterexample. <a href="https://github.com/lefttosolve2/open-math-agents/pull/136939">#136939</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-362948">mo-362948</a></td>
+        <td>That every linear map preserving the Plücker quadric over the reals is a scalar multiple of one preserving the form itself. A diagonal sign matrix is not.</td>
+        <td>Disproof of the statement as formalised. <a href="https://github.com/lefttosolve2/open-math-agents/pull/137056">#137056</a></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="sec tight">
+  <h2 class="group">Not finished</h2>
 
   <article class="win case">
     <div class="case-text">
       <span class="tag ship">In review</span>
       <h3>{{lean_open}} open pull requests</h3>
-      <p class="lead">Most of his Lean work is still waiting on review. Every one of them is public, so you can read the proofs before the maintainers do.</p>
+      <p class="lead">Most of his Lean work is still waiting on review, including a proof for OEIS A120862. Open means unmerged: do not count these yet.</p>
       <div class="chips">
-        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar">All his pull requests<span>github.com</span></a>
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar+is%3Aopen">Open pull requests<span>github.com</span></a>
       </div>
     </div>
     <div class="case-text">
       <span class="tag past">Draft</span>
       <h3>A paper on Kimberling's dispersion conjectures</h3>
-      <p class="lead">A sole-author paper attacking Kimberling's conjectures on dispersions by way of Pell units. It is a draft and has not been submitted anywhere.</p>
+      <p class="lead">A sole-author paper attacking Kimberling's conjectures on dispersions by way of Pell units. It is a draft. It has not been submitted or reviewed anywhere.</p>
     </div>
   </article>
 </section>

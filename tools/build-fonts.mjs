@@ -7,9 +7,9 @@ import { fileURLToPath } from 'node:url';
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const out = join(root, 'fonts');
 const faces = [
-  ['dela-gothic-one', [400]],
+  ['shippori-mincho-b1', [800]],
+  ['newsreader', [400, '400-italic', 600]],
   ['dotgothic16', [400]],
-  ['zen-kaku-gothic-new', [400, 700]],
 ];
 
 const files = [...readdirSync(root).filter((f) => f.endsWith('.html')), 'main.js', 'styles.css'];

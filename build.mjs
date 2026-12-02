@@ -10,18 +10,18 @@ data.gh_ratio = (data.gh_merged / data.gh_authored).toFixed(4);
 data.gl_ratio = (data.gl_merged / data.gl_authored).toFixed(4);
 
 const pages = [
-  { file: 'index', nav: 'Status', title: 'Prama Kaisar Suryadana, AI infrastructure developer',
-    desc: 'Kaisar builds the infrastructure under AI chat at WyvernChat and Featherless. 392 merged pull requests, two merged Lean 4 proofs, JLPT N1 at sixteen.' },
+  { file: 'index', nav: 'Status', title: 'Kaisar: AI infrastructure, agents that ask first, proofs a machine can check',
+    desc: 'Prama Kaisar Suryadana builds AI infrastructure at Recursal (WyvernChat, Featherless). Every claim on this site comes with a receipt or an honest label.' },
   { file: 'work', nav: 'Shipped', title: 'Shipped work, Kaisar',
-    desc: 'Production work on WyvernChat and Featherless: a tool-calling assistant, exactly-once metering, migrations, analytics, auth and the content policy.' },
-  { file: 'lab', nav: 'AI lab', title: 'AI lab, Kaisar',
-    desc: 'Agents, retrieval, an LLM proxy, a memory service and a game directed in nine days.' },
+    desc: 'Production work on WyvernChat and Featherless: a tool-calling assistant with human-approved writes, exactly-once metering, migrations, analytics and auth.' },
   { file: 'proofs', nav: 'Proofs', title: 'Lean 4 proofs, Kaisar',
-    desc: 'Two merged Lean 4 proofs on Left to Solve, more in review, and a paper draft on Kimberling dispersion conjectures.' },
+    desc: 'Seven Lean 4 proofs merged on Left to Solve, labelled honestly: two OEIS conjectures and five MathOverflow statements that are elementary or already known.' },
+  { file: 'lab', nav: 'Lab', title: 'Lab and side projects, Kaisar',
+    desc: 'An LLM proxy, a memory service, retrieval, a game directed in nine days, and worldbuilding treated as systems design.' },
   { file: 'skills', nav: 'Skills', title: 'Skill tree, Kaisar',
-    desc: 'Every skill with the work that proves it.' },
+    desc: 'Twelve skills, each tied to the work that proves it.' },
   { file: 'story', nav: 'Story', title: 'Story and quest log, Kaisar',
-    desc: 'Three languages, JLPT N1 at sixteen, a founder as a teenager, and the full timeline.' },
+    desc: 'Self-taught, hired off Discord, Japanese from manga, and the whole timeline.' },
 ];
 
 const href = (p) => (p.file === 'index' ? './' : `${p.file}.html`);
@@ -52,19 +52,20 @@ ${pages.map((q) => `    <a href="${href(q)}"${q === p ? ' class="on" aria-curren
 </header>
 <main id="main">
 ${body}
-<section class="sec contact" id="contact">
-  <div class="win save">
-    <span class="ghost" aria-hidden="true">連絡</span>
+<footer class="end" id="contact">
+  <img class="end-art" src="img/art/fuji.jpg" width="1800" height="1214" loading="lazy" alt="">
+  <div class="end-inner">
+    <p class="end-kanji" aria-hidden="true">連絡</p>
     <h2>Find Kaisar</h2>
     <p>The code is on GitHub. Messages go through LinkedIn. Indonesian, English or Japanese all work.</p>
     <div class="links">
       <a href="https://github.com/pramakaisar" rel="me noopener">GitHub<span>pramakaisar</span></a>
       <a href="https://www.linkedin.com/in/kaisar-tech" rel="me noopener">LinkedIn<span>kaisar-tech</span></a>
     </div>
+    <p class="foot">Last saved {{saved}}, South Jakarta. Proof counts refresh weekly from the public repo. Don't trust this page either: <a href="https://github.com/pramakaisar/kaisar-status">read its source</a>.</p>
+    <p class="foot">Plates are Edo-period woodblock prints from The Metropolitan Museum of Art's open-access collection, public domain, recoloured for this site. This one: Katsushika Hokusai, South Wind, Clear Sky, around 1830.</p>
   </div>
-  <p class="foot">Last saved {{saved}}, South Jakarta. Counts refresh weekly.</p>
-</section>
-<div class="city" aria-hidden="true"><svg class="skyline" viewBox="0 0 1600 620" preserveAspectRatio="xMidYMax slice"></svg></div>
+</footer>
 </main>
 <script src="main.js" defer></script>
 </body>
