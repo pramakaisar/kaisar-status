@@ -18,9 +18,10 @@ Kaisar builds AI systems that ask before they act, and proofs a machine can chec
 
 - {{gh_merged}} of {{gh_authored}} GitHub pull requests merged, mostly WyvernChat production code (second-highest author on both main repositories)
 - {{gl_merged}} of {{gl_authored}} GitLab merge requests merged on the Featherless platform
-- {{lean_merged}} Lean 4 proofs merged on Left to Solve, {{lean_open}} more in review
+- Merged Lean 4 proofs for {{lean_problems}} problems on Left to Solve ({{lean_merged}} merged pull requests), {{lean_open}} pull requests in review
+- Early joiner (his own account): WyvernChat had under 100 users when he joined and has about 220,000 sign-ups now; Featherless hosted about 2,000 models when he joined and hosts about 40,000 now
 - 44 tests in the pull request that makes usage billing count exactly once
-- JLPT N1 at 16; TOEIC 945/990; IELTS Academic 7.0
+- JLPT N1 at 16
 - 7 High Distinctions, 4 Distinctions, 1 Credit across 12 units at Monash University Malaysia
 
 ## Three things to look at first
@@ -33,7 +34,7 @@ Kaisar builds AI systems that ask before they act, and proofs a machine can chec
 
 - **Teaches himself, then ships.** Japanese, engineering and formal proof were all self-taught.
 - **Checks before he claims.** He does not claim credit, novelty or a result before it has been checked.
-- **Likes a hard problem with his name on it.** Three of his seven merged proofs are counterexamples to plausible-looking statements.
+- **Likes a hard problem with his name on it.** Five of his {{lean_problems}} merged proofs are counterexamples to plausible-looking statements.
 - **Rebuilds until it's right.** His personal chat app is on its seventh iteration and his writing tool has been rebuilt at least four times.
 - **Directs agents and reviews their work.** Architect and reviewer on an agent-built game; a human approves every diff in Bob; the Lean proof checker has the final say on his proofs.
 - **Heading toward AI safety.** He is excited by capable agents and wants to work on who decides what they do: model behaviour, agent evaluations and alignment.
@@ -58,13 +59,16 @@ Worldbuilding as systems design (factions, histories and rules that must stay co
 
 ## Summary
 
-Full-stack and AI infrastructure engineer with two years of production work on an AI chat platform and a serverless model host. 463 GitHub pull requests authored (392 merged) and 157 GitLab merge requests (120 merged). Ships LLM agents with human-approved tool use, inference cost metering, billing, auth and analytics. Seven machine-checked Lean 4 proofs merged on a public open-problems registry, and a sole-author number theory paper in preparation. Founder of an AI writing platform as a teenager. Trilingual: Indonesian, English, Japanese (JLPT N1 at 16).
+Full-stack and AI infrastructure engineer with two years of production work on an AI chat platform and a serverless model host. 463 GitHub pull requests authored (392 merged) and 157 GitLab merge requests (120 merged). Ships LLM agents with human-approved tool use, inference cost metering, billing, auth and analytics. Machine-checked Lean 4 proofs merged for 19 problems on a public math registry, and a sole-author number theory paper in preparation. Founder of an AI writing platform as a teenager. Trilingual: Indonesian, English, Japanese (JLPT N1 at 16).
 
 ## Experience
 
 ### Recursal AI (Featherless AI, WyvernChat) (Oct 2025 to present)
 
-*AI Infrastructure Developer, remote. Contractor, then full time.*
+*AI Infrastructure Developer, remote. Contractor, then full time. Joined after the seed round and before the Series A.*
+
+- Early joiner on both products: Featherless hosted about 2,000 models when he joined and hosts about 40,000 now.
+- Customer-facing throughout: user support and fixing user-reported bugs.
 
 **WyvernChat (Jun 2026 to present)**
 
@@ -98,6 +102,7 @@ Full-stack and AI infrastructure engineer with two years of production work on a
 
 *AI Engineer, remote. Hired after being noticed on Discord.*
 
+- Joined when the product had under 100 users; it now has about 220,000 sign-ups.
 - Helped scale the product as a full-stack engineer on TypeScript, Next.js, Node, MongoDB and Firebase; second-highest contributor on both original repositories.
 - **Admin and quota system:** paginated admin APIs and screens for characters, users, lorebooks and scenarios; stats endpoints moved to parallel queries; public and private creation limits that grow as a user publishes approved characters.
 - **Providers:** Claude, Gemini, OpenRouter, Together AI and DeepSeek support with separate provider routes, API key validation, a Gemini proxy and assistant prefill.
@@ -128,11 +133,12 @@ Full-stack and AI infrastructure engineer with two years of production work on a
 
 ## Formal mathematics and research
 
-- **Seven Lean 4 proofs merged** on Left to Solve (open-math-agents), all on 2 Dec 2026, kernel-checked with standard axioms only.
+- **Lean 4 proofs merged for 19 problems** on Left to Solve (open-math-agents) across 12 pull requests, all on 2 Dec 2026, kernel-checked with standard axioms only.
 - **OEIS A005685:** proved Simon Plouffe's 1992 conjectured generating function for the number of Twopins positions, using a six-state transfer automaton and orbit counting. 859 lines.
 - **OEIS A036820:** proved Omar E. Pol's recurrence for restricted partitions via the Jacobi triple product at modulus 5, built from Gaussian binomials and the q-binomial theorem. 616 lines.
-- **Five MathOverflow statements settled:** two proofs (a totient divisibility result; the characteristic polynomial of a 3 by 3 Hermitian matrix) and three machine-checked counterexamples (a bound on sums of independent random variables; a density extension on the simplex; a claim about maps preserving the Plücker quadric).
-- About 35 proof pull requests submitted in three days; 28 further proofs in review, including OEIS A120862 (a Kimberling dispersion conjecture).
+- **OEIS A182839 and A121255:** proved Omar E. Pol's conjecture linking the quadrant and full-plane H-toothpick structures, and the recurrence, generating function and Fibonacci closed form for 10-circuits in a naphthalene strip. Also merged shorter proofs for A281183 and A281184.
+- **Fifteen MathOverflow statements settled:** ten proofs (among them a totient divisibility result, that the Eisenstein series E6 is not an eta quotient, and the almost complex structure of a Beltrami coefficient) and five machine-checked counterexamples.
+- Further proofs in review, including OEIS A120862 (a Kimberling dispersion conjecture).
 - **Paper in preparation:** "Pell Units and Kimberling's Fixed-j and Fixed-k Dispersions", sole author. Proves Kimberling's 2007 conjectures for every nonsquare Q ≡ 1 (mod 4): the row step is multiplication by the least norm-1 unit in Z[(1+√Q)/2].
 
 ## Projects
@@ -214,9 +220,9 @@ Calculus and Discrete Math for Machine Learning.
 ## Languages
 
   - **Indonesian:** Native
-  - **English:** Fluent, working language. TOEIC Listening and Reading 945/990. IELTS Academic 7.0.
+  - **English:** Fluent, working language.
   - **Japanese:** JLPT N1 (highest level)
 
 ## Interests
 
-Worldbuilding as systems design, visual novels and game making, AI safety and agent evaluation, macroeconomics, anime, Magic Chess, cooking.
+Worldbuilding as systems design, visual novels and game making, AI safety and agent evaluation, macroeconomics and markets, anime, Magic Chess, cooking.

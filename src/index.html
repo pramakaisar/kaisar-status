@@ -16,7 +16,7 @@
 
     <div class="win talk">
       <span class="talk-name">Narrator</span>
-      <p id="talk" data-text="He learned Japanese from manga and passed the top exam at sixteen. Someone noticed him on Discord and hired him. Since then: {{gh_merged}} merged pull requests, and {{lean_merged}} proofs that a machine has checked line by line. The links are below.">He learned Japanese from manga and passed the top exam at sixteen. Someone noticed him on Discord and hired him. Since then: {{gh_merged}} merged pull requests, and {{lean_merged}} proofs that a machine has checked line by line. The links are below.</p>
+      <p id="talk" data-text="He learned Japanese from manga and passed the top exam at sixteen. Someone noticed him on Discord and hired him. Since then: {{gh_merged}} merged pull requests, and {{lean_problems}} proofs that a machine has checked line by line. The links are below.">He learned Japanese from manga and passed the top exam at sixteen. Someone noticed him on Discord and hired him. Since then: {{gh_merged}} merged pull requests, and {{lean_problems}} proofs that a machine has checked line by line. The links are below.</p>
       <a class="talk-next" href="#ledger" aria-label="Continue to the ledger">▼</a>
     </div>
   </div>
@@ -34,7 +34,7 @@
       <div><dt>Class</dt><dd>AI infrastructure developer</dd></div>
       <div><dt>Guild</dt><dd>Recursal AI, on WyvernChat and Featherless</dd></div>
       <div><dt>Base</dt><dd>South Jakarta, UTC+7, working remote</dd></div>
-      <div><dt>Languages</dt><dd>Indonesian, native. English, TOEIC 945 and IELTS 7.0. Japanese, JLPT N1.</dd></div>
+      <div><dt>Languages</dt><dd>Indonesian, native. English, fluent. Japanese, JLPT N1.</dd></div>
       <div><dt>Main quest</dt><dd>Agents people can trust with write access</dd></div>
       <div><dt>Side quests</dt><dd>Lean proofs, fictional worlds built like systems, a quiet PC build</dd></div>
       <div><dt>Plays</dt><dd>Magic Chess. Watches anime.</dd></div>
@@ -65,9 +65,19 @@
         <td><span class="rc private">Private repos</span> <a href="work.html#featherless">The work</a></td>
       </tr>
       <tr>
-        <td class="n">{{lean_merged}}</td>
-        <td><strong>Lean 4 proofs merged</strong> on Left to Solve. Two settle OEIS conjectures, one of them conjectured in 1992. Five more settle statements from MathOverflow.</td>
+        <td class="n">{{lean_problems}}</td>
+        <td><strong>Problems with a merged Lean 4 proof</strong> on Left to Solve, led by two OEIS conjectures, one of them from 1992. The rest are two more OEIS results and fifteen statements from MathOverflow.</td>
         <td><span class="rc public">Public</span> <a href="https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar+is%3Amerged">Merged pull requests</a></td>
+      </tr>
+      <tr>
+        <td class="n">220k</td>
+        <td><strong>Sign-ups on WyvernChat today.</strong> It had under 100 users when he joined.</td>
+        <td><span class="rc private">Private, his word</span> <a href="work.html">The work</a></td>
+      </tr>
+      <tr>
+        <td class="n">40k</td>
+        <td><strong>Models hosted on Featherless today.</strong> About 2,000 when he joined, after the seed round and before the Series A.</td>
+        <td><span class="rc private">Private, his word</span> <a href="work.html#featherless">The work</a></td>
       </tr>
       <tr>
         <td class="n">44</td>
@@ -120,7 +130,7 @@
     <div class="ex-text">
       <h3>A proof the kernel accepted</h3>
       <p>In 1992 Simon Plouffe conjectured a generating function for the number of Twopins positions. Kaisar directed an AI agent to a proof in Lean 4, reviewed the argument, and the Lean kernel accepted all 859 lines. It was merged on Dec 2, 2026 and credited to him.</p>
-      <p class="more"><a href="proofs.html">All seven proofs</a> <span class="rc public">Public</span> <a href="https://lefttosolve.com/p/oeis-a005685">Problem page</a></p>
+      <p class="more"><a href="proofs.html">All {{lean_problems}} proofs</a> <span class="rc public">Public</span> <a href="https://lefttosolve.com/p/oeis-a005685">Problem page</a></p>
     </div>
     <div class="ex-show">
       <figure class="lean">
@@ -174,7 +184,7 @@
     </div>
     <div>
       <dt>Likes a hard problem with his name on it</dt>
-      <dd>Three of his seven merged proofs are counterexamples. One of them takes a bound from a MathOverflow answer and breaks it with two fair coin flips.</dd>
+      <dd>Five of his {{lean_problems}} merged proofs are counterexamples. One of them takes a bound from a MathOverflow answer and breaks it with two fair coin flips.</dd>
     </div>
     <div>
       <dt>Rebuilds until it's right</dt>
@@ -208,7 +218,7 @@
       <img src="img/art/storm.jpg" width="1400" height="929" loading="lazy" alt="" style="object-position: 72% 50%">
       <span class="route-for">For mathematicians</span>
       <strong>Proofs</strong>
-      <span>Seven merged Lean 4 proofs, checked by machine.</span>
+      <span>{{lean_problems}} merged Lean 4 proofs, checked by machine.</span>
     </a>
     <a class="route" href="lab.html">
       <img src="img/art/foxfire.jpg" width="900" height="1398" loading="lazy" alt="">

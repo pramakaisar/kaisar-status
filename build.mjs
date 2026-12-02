@@ -12,11 +12,11 @@ data.gl_ratio = (data.gl_merged / data.gl_authored).toFixed(4);
 
 const pages = [
   { file: 'index', nav: 'Status', title: 'Kaisar: AI infrastructure, agents that ask first, proofs a machine can check',
-    desc: 'Prama Kaisar Suryadana builds AI infrastructure at Recursal (WyvernChat, Featherless). 392 merged pull requests, seven machine-checked proofs, three languages.' },
+    desc: 'Prama Kaisar Suryadana builds AI infrastructure at Recursal (WyvernChat, Featherless). 392 merged pull requests, machine-checked proofs for 19 problems, three languages.' },
   { file: 'work', nav: 'Shipped', title: 'Shipped work, Kaisar',
     desc: 'Production work on WyvernChat and Featherless: a tool-calling assistant with human-approved writes, exactly-once metering, migrations, analytics and auth.' },
   { file: 'proofs', nav: 'Proofs', title: 'Lean 4 proofs, Kaisar',
-    desc: 'Seven Lean 4 proofs merged on Left to Solve, two OEIS conjectures and five MathOverflow statements, all kernel-checked.' },
+    desc: 'Lean 4 proofs merged for 19 problems on Left to Solve: four OEIS sequences and fifteen MathOverflow statements, all kernel-checked.' },
   { file: 'lab', nav: 'Lab', title: 'Lab and side projects, Kaisar',
     desc: 'An LLM proxy, a memory service, retrieval, a game directed in nine days, and worldbuilding treated as systems design.' },
   { file: 'skills', nav: 'Skills', title: 'Skill tree, Kaisar',

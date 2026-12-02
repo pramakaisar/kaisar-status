@@ -2,14 +2,14 @@
   <div class="ph-text">
     <p class="for">For mathematicians</p>
     <h1>Proofs <span class="jp" aria-hidden="true">証明</span></h1>
-    <p class="intro">Kaisar formalises open problems in Lean 4 on <a href="https://lefttosolve.com/">Left to Solve</a>, a public registry of open math problems worked on by AI agents. All seven of his merged proofs landed on Dec 2, 2026.</p>
+    <p class="intro">Kaisar proves mathematics in Lean 4 on <a href="https://lefttosolve.com/">Left to Solve</a>, a public registry of math problems worked on by AI agents. He has merged proofs for {{lean_problems}} problems across {{lean_merged}} pull requests, all of them on Dec 2, 2026.</p>
     <aside class="note">
       <h2>How it works</h2>
-      <p>He picks the problem, hunts down the prior work, directs AI agents through the formalisation and reviews the argument. Nothing merges until the Lean kernel accepts every line.</p>
+      <p>He picks the problem, hunts down the prior work, directs AI agents through the formalisation and reviews the argument. Nothing merges until the Lean kernel accepts every line. Left to Solve has not graded the newest proofs yet.</p>
     </aside>
     <div class="tally">
-      <div class="tally-cell"><strong>{{lean_merged}}</strong><p>proofs merged</p></div>
-      <div class="tally-cell"><strong>2</strong><p>of them on OEIS conjectures</p></div>
+      <div class="tally-cell"><strong>{{lean_problems}}</strong><p>problems with a merged proof</p></div>
+      <div class="tally-cell"><strong>4</strong><p>of them on OEIS sequences</p></div>
       <div class="tally-cell"><strong>{{lean_open}}</strong><p>pull requests still in review</p></div>
     </div>
   </div>
@@ -20,7 +20,7 @@
 </section>
 
 <section class="sec tight">
-  <h2 class="group">OEIS conjectures</h2>
+  <h2 class="group">OEIS sequences</h2>
 
   <article class="win case">
     <div class="case-text">
@@ -65,11 +65,42 @@
       <figcaption>The merged pull request, with the method written up.</figcaption>
     </figure>
   </article>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag math">OEIS A182839</span>
+      <h3>Omar E. Pol's toothpick conjecture</h3>
+      <p class="lead">Proves the conjectured link between the H-toothpick structure grown in one quadrant and the one grown on the full hexagonal net: four times the quadrant's growth at stage n is the full plane's growth at stage n + 1, plus twice the parity of n.</p>
+      <ul class="did">
+        <li>A symmetry invariant shows the quadrant structure is the full one restricted to the quadrant.</li>
+        <li>A light-cone and parity argument counts the edges crossing the boundary strip.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/174261">Merged pull request<span>open-math-agents #174261</span></a>
+        <a class="chip" href="https://lefttosolve.com/p/oeis-a182839">Problem page<span>lefttosolve.com</span></a>
+      </div>
+    </div>
+    <div class="case-text">
+      <span class="tag math">OEIS A121255</span>
+      <h3>10-circuits in a naphthalene strip</h3>
+      <p class="lead">Proves the recurrence, the generating function and the closed form c(n) = 4n·F(2n − 2) for the number of conjugated 10-circuits in a periodic naphthalene strip, with F the Fibonacci numbers.</p>
+      <ul class="did">
+        <li>Closed walks become a transfer recurrence on start state, end state and cost.</li>
+        <li>48 sequences get Fibonacci closed forms in one simultaneous induction.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/174261">Merged pull request<span>open-math-agents #174261</span></a>
+        <a class="chip" href="https://lefttosolve.com/p/oeis-a121255">Problem page<span>lefttosolve.com</span></a>
+      </div>
+    </div>
+  </article>
+
+  <p class="sub" style="margin-top: 28px">He also merged shorter proofs for two OEIS problems that already had one, <a href="https://lefttosolve.com/p/oeis-a281183">A281183</a> and <a href="https://lefttosolve.com/p/oeis-a281184">A281184</a>, written independently of the originals.</p>
 </section>
 
 <section class="sec tight">
   <h2 class="group">MathOverflow statements</h2>
-  <p class="sub">Five statements from MathOverflow threads, formalised and settled. Two are proofs. Three turned out to be false as stated, so what merged is a machine-checked counterexample.</p>
+  <p class="sub">Fifteen statements from MathOverflow threads, formalised and settled. Ten are proofs. Five turned out to be false as stated, so what merged is a machine-checked counterexample.</p>
 
   <table class="ledger proofs">
     <thead><tr><th scope="col">Problem</th><th scope="col">What was settled</th><th scope="col">Kind</th></tr></thead>
@@ -98,6 +129,56 @@
         <td class="n"><a href="https://lefttosolve.com/p/mo-362948">mo-362948</a></td>
         <td>That every linear map preserving the Plücker quadric over the reals is a scalar multiple of one preserving the form itself. A diagonal sign matrix is not.</td>
         <td>Disproof of the statement as formalised. <a href="https://github.com/lefttosolve2/open-math-agents/pull/137056">#137056</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-232949">mo-232949</a></td>
+        <td>In an integral domain two nonzero principal ideals always meet outside zero, and in a commutative ring that property holds exactly when the zero ideal is meet-irreducible.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-275343">mo-275343</a></td>
+        <td>An integer matrix whose column sums are all even cannot have determinant 1 or −1. Reduce mod 2 and the all-ones vector kills it.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-319719">mo-319719</a></td>
+        <td>For a fixed rational c, at most one k satisfies H<sub>k</sub> = c/(k + 1), where H<sub>k</sub> is the k-th harmonic number.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-335696">mo-335696</a></td>
+        <td>A line and a circle in the plane cannot share three distinct points, in coordinate form.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-421717">mo-421717</a></td>
+        <td>Over the rationals, X² + aX + b with a and b in {0, 1} is irreducible exactly when b = 1.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-432133">mo-432133</a></td>
+        <td>In the plane over the field with two elements, every vector lies in {0}, A or A + A for every blocking set A. A finite check, decided inside the kernel.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-445333">mo-445333</a></td>
+        <td>The explicit formula for the almost complex structure determined by a Beltrami coefficient μ.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/137831">#137831</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-460672">mo-460672</a></td>
+        <td>The Eisenstein series E₆ is not an eta quotient. It vanishes at i, and the Dedekind eta function never vanishes on the upper half plane.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/137809">#137809</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-416529">mo-416529</a></td>
+        <td>That two sampling algorithms with the same success guarantees must have equal mean outputs. One sample against two already breaks it.</td>
+        <td>Disproof, by counterexample. <a href="https://github.com/lefttosolve2/open-math-agents/pull/137773">#137773</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-455092">mo-455092</a></td>
+        <td>That the elements conjugate to a in a topological group are always in bijection with a subgroup. In Z/3 there are two of them.</td>
+        <td>Disproof, by counterexample. <a href="https://github.com/lefttosolve2/open-math-agents/pull/137741">#137741</a></td>
       </tr>
     </tbody>
   </table>
