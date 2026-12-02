@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <title>Prama Kaisar Suryadana, CV</title>
 <style>
-  @page { size: A4; margin: 14mm 16mm; }
+  @page { size: A4; margin: 12mm 14mm; }
   * { box-sizing: border-box; }
-  body { margin: 0; font: 9.6pt/1.38 "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; color: #111; }
+  body { margin: 0; font: 9pt/1.33 "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif; color: #111; }
   h1 { font-size: 20pt; margin: 0; letter-spacing: -.01em; }
   .sub { margin: 2pt 0 0; font-size: 10.5pt; color: #333; }
   .contact { margin: 4pt 0 0; font-size: 9pt; color: #333; }
@@ -30,71 +30,163 @@
 <p class="contact">South Jakarta, Indonesia (UTC+7), remote &nbsp;|&nbsp; <a href="https://github.com/pramakaisar">github.com/pramakaisar</a> &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/kaisar-tech">linkedin.com/in/kaisar-tech</a> &nbsp;|&nbsp; <a href="https://pramakaisar.github.io/kaisar-status/">pramakaisar.github.io/kaisar-status</a></p>
 
 <h2>Summary</h2>
-<p>Full-stack and AI infrastructure engineer with two years of production work on an AI chat platform and a serverless model host. 392 merged GitHub pull requests and 120 merged GitLab merge requests. Ships LLM agents with human-approved tool use, usage metering, billing and auth. Seven machine-checked Lean 4 proofs merged on a public open-problems registry. Trilingual: Indonesian, English, Japanese (JLPT N1).</p>
+<p>Full-stack and AI infrastructure engineer with two years of production work on an AI chat platform and a serverless model host. 463 GitHub pull requests authored (392 merged) and 157 GitLab merge requests (120 merged). Ships LLM agents with human-approved tool use, inference cost metering, billing, auth and analytics. Seven machine-checked Lean 4 proofs merged on a public open-problems registry, and a sole-author number theory paper in preparation. Founder of an AI writing platform as a teenager. Trilingual: Indonesian, English, Japanese (JLPT N1 at 16).</p>
 
 <h2>Experience</h2>
 
 <div class="row"><b>Recursal AI (Featherless AI, WyvernChat)</b><span>Oct 2025 to present</span></div>
-<p class="role">AI Infrastructure Developer, remote</p>
+<p class="role">AI Infrastructure Developer, remote. Contractor, then full time.</p>
+<p><b>WyvernChat (Jun 2026 to present)</b></p>
 <ul>
   <li>Second-highest author by merged pull requests on both main WyvernChat repositories (206 frontend, 99 backend).</li>
-  <li>Built "Bob", an in-app tool-calling LLM assistant: every write goes through an approve or reject card showing the real diff; added wiki and search tools and fixed context-budget and truncation bugs.</li>
-  <li>Built pay-as-you-go inference cost tracking across Cloudflare Workers, server and browser: settled cost captured from streaming and non-streaming responses on four proxy routes, exactly-once under retries, 44 tests.</li>
-  <li>Moved plan entitlement to the upstream source of truth after tracing a paid-account bug to an outdated mapping.</li>
-  <li>Migrated transactional email to AWS SES and fixed silently failing sends; added verification codes and guided onboarding.</li>
-  <li>Built weekly cohort conversion analytics with per-plan breakdown, server-side PostHog KPI capture, and an SEO overhaul including <code>/llms.txt</code>.</li>
-  <li>Featherless platform (157 merge requests, 120 merged): Stripe billing with trials, coupons and plan changes; atomic OAuth refresh-token rotation with replay detection; admin panel with user impersonation; LLM-generated model summaries; monorepo-wide TypeScript type-safety cleanup.</li>
+  <li><b>LLM agent:</b> built "Bob", an in-app tool-calling assistant across the world editor, character studio and chat. Every create or update goes through an approve or reject card showing the real diff.</li>
+  <li>Added agent tools: a read-only wiki proxy, Explore search and content reading, and page-local tools outside chat. Retrieval runs on Featherless embeddings.</li>
+  <li>Fixed replies truncated at 380 output tokens and a token overflow in the prompt budget; added a debug panel, issue reporting and an automatic free-model queue.</li>
+  <li><b>Inference cost metering:</b> pay-as-you-go spend tracking per request across Cloudflare Workers, server and browser-direct calls. Captures the provider's settled cost from streaming and non-streaming responses on four proxy routes, reports in the background so it cannot block a generation, and counts retries exactly once using request IDs. 44 tests.</li>
+  <li>Moved plan entitlement to the upstream <code>/v1/plan</code> source of truth after reproducing and tracing a bug where a paid account was treated as free; surfaced real plan name, credits, concurrency and model-size limits.</li>
+  <li>Fixed a 30-day spend report timeout and a checkout reset that changed the selected amount.</li>
+  <li><b>Email and auth:</b> migrated transactional email to AWS SES and fixed silently failing sends; verification codes with guided onboarding; branded auth emails; separated local and production Firebase with local mail capture.</li>
+  <li><b>Analytics:</b> weekly cohort conversion tracking with per-plan breakdown in windowed and cumulative views; server-side PostHog capture for the paid-connection KPI; onboarding choice and completion tracking.</li>
+  <li><b>SEO:</b> <code>/llms.txt</code>, canonical URLs, sitemap cleanup, metadata for Explore, the model catalogue and community pages, server-rendered blog articles.</li>
+  <li><b>Product:</b> 24 profile badges, event badge awards, mix-and-match profile decorations, event cards with daily free use; illustrated feature showcases and narrated walkthroughs.</li>
+  <li>Fixed silent field-clearing bugs, race conditions and silent background save failures across the World Editor and character studio.</li>
+  <li><b>Wyldfire desktop app:</b> republishing of deleted lorebooks without export and import; cross-cultural text adaptation and Markdown sanitizing.</li>
+  <li>Reported a tool-call quality issue from a public benchmark to company leadership, with measured and unmeasured claims kept separate.</li>
+  <li>Built a private multi-repo agent workspace for the team's codebases: custom work and QA agent roles, MCP wiring (Linear, GitLab, Context7) and about ten team skills (platform API, merge-request workflow, E2E test handoff, KPI evaluation, stats reporting, test-data seeding, wiki editing, SEO audit).</li>
+</ul>
+<p><b>Featherless platform (Oct 2025 to Nov 2026): 157 merge requests, 120 merged, across five repositories</b></p>
+<ul>
+  <li><b>Stripe billing:</b> free trials and expiry emails, card-free coupon and promo flows, coupon management with product scoping, scale-plan upgrades and downgrades, a credit balance endpoint, a fix preventing charges after a cancelled trial, and settled pay-as-you-go cost returned in API usage.</li>
+  <li><b>Auth and security:</b> OAuth refresh-token rotation made atomic with replay detection; subscription access checks on OAuth requests; Hugging Face gated-model login; hardened email verification and resend flow.</li>
+  <li><b>Admin tooling:</b> admin panel for users, organisations, models and coupons; user impersonation; unified OpenRouter and in-house model catalogue with deferred hydration.</li>
+  <li><b>LLM product features:</b> LLM-generated model README summaries; chat and text-completion preview mode with limits; model discoverability (parameter size, warm priority, release date, tags, vision inference).</li>
+  <li><b>Growth and frontend:</b> SEO and GEO, llms.txt, PWA, PostHog feature flags, Nuxt 3 and Vue UI; large TypeScript type-safety cleanup across the monorepo.</li>
+  <li><b>Backend:</b> Node and MikroORM API, background jobs, Hugging Face model upserter and backfills, shared TypeScript schema package, a PHP/Laravel CMS feature.</li>
+  <li>Wrote the free-trial plan and eligibility design notes.</li>
 </ul>
 
 <div class="row"><b>WyvernChat (Wayward Wyverns Softworks)</b><span>Nov 2024 to Sep 2025</span></div>
-<p class="role">AI Engineer, remote</p>
+<p class="role">AI Engineer, remote. Hired after being noticed on Discord.</p>
 <ul>
-  <li>Helped scale the product as a full-stack engineer on TypeScript, Next.js, Node, MongoDB and Firebase.</li>
-  <li>Built the admin console and quota system, the presets and instruct-template system, and custom provider support for Claude, Gemini, OpenRouter, Together and DeepSeek.</li>
-  <li>Migrated all user images from Firebase Storage to Cloudflare, with a batch migration service and direct upload on about 12 screens.</li>
-  <li>Built email auth with rate limits and email-enumeration attack prevention.</li>
-  <li>Wrote the platform's content policy and built the moderation review tooling behind it.</li>
-  <li>Built StoryMode and its novel editor, AI-assisted character generation, and social and discovery features.</li>
+  <li>Helped scale the product as a full-stack engineer on TypeScript, Next.js, Node, MongoDB and Firebase; second-highest contributor on both original repositories.</li>
+  <li><b>Admin and quota system:</b> paginated admin APIs and screens for characters, users, lorebooks and scenarios; stats endpoints moved to parallel queries; public and private creation limits that grow as a user publishes approved characters.</li>
+  <li><b>Providers:</b> Claude, Gemini, OpenRouter, Together AI and DeepSeek support with separate provider routes, API key validation, a Gemini proxy and assistant prefill.</li>
+  <li><b>Presets:</b> searchable, paginated presets with visibility controls, SillyTavern-format import, an instruct template editor and a preset migration service.</li>
+  <li><b>Image migration:</b> moved all user images from Firebase Storage to Cloudflare with a backend service, an admin batch-migration page and direct upload on about 12 screens.</li>
+  <li><b>Auth:</b> email auth and verification, rate limits, password reset, change of email and password, and email-enumeration attack prevention.</li>
+  <li><b>Trust and safety:</b> wrote the platform's content policy; built the character approve and decline review page, staff moderation context, review-scoped access to private lorebooks, banned-user filters, blocked tags and blurring of sensitive cards.</li>
+  <li><b>StoryMode:</b> built the novel editor on Tiptap, guided story mode, auto-save, export and import, and lorebook depth placement.</li>
+  <li>AI-assisted character generation with stop and continue controls (about 3,600 lines).</li>
+  <li>Social and discovery: feeds, creator and user search, creator stats, curator picks, recent characters, tag search, efficient count queries.</li>
+  <li>Refactored frontend state to React Query and Zustand with optimistic updates; refactored database initialization; fixed oversized payloads.</li>
+  <li>Prompt work, integration of custom fine-tuned models, design, and customer conversations.</li>
 </ul>
 
 <div class="row"><b>VeniaAI</b><span>2022 to 2024</span></div>
 <p class="role">Founder and full-stack AI engineer, Kuala Lumpur</p>
 <ul>
-  <li>Founded and ran a live AI writing platform for about two years: web app, API and backend.</li>
-  <li>Built a RAG pipeline on a vector database with Cohere embeddings and deployed fine-tuned Llama 3.1 models for writing tasks.</li>
+  <li>Founded and ran a live AI writing platform for about two years: web app, API routes and backend. It led to joining WyvernChat.</li>
+  <li>Built a RAG pipeline on a vector database with Cohere embeddings over an OpenAI-compatible API.</li>
+  <li>Deployed fine-tuned Llama 3.1 models for writing tasks and built an image-generation interface.</li>
 </ul>
 
-<h2>Selected projects</h2>
+<div class="row"><b>Superprof</b><span>2021 to 2022</span></div>
+<p class="role">Freelance Japanese teacher, remote</p>
 <ul>
-  <li><b>Lean 4 proofs, Left to Solve (2026).</b> Seven proofs merged, including two OEIS conjectures: A005685 (Plouffe's 1992 generating function for Twopins, 859 lines) and A036820 (Pol's recurrence, via the Jacobi triple product, 616 lines). Further proofs in review.</li>
-  <li><b>Paper in preparation.</b> "Pell Units and Kimberling's Fixed-j and Fixed-k Dispersions", sole author: proves Kimberling's 2007 conjectures for every nonsquare Q ≡ 1 (mod 4).</li>
-  <li><b>Leviathan and Leviathan Core (2025).</b> AI chat with long-term memory (Next.js, FastAPI, mem0 vector memory service) and an OpenAI-compatible multi-provider LLM proxy on LiteLLM with an MCP server.</li>
-  <li><b>writing-desktop (2026).</b> Tauri and Next.js desktop writing app with embedding-based semantic search, tool-calling chat and 31 BDD feature files.</li>
-  <li><b>Stickwake (2026).</b> Architect and reviewer of a 1,000+-file TypeScript mobile game built with AI coding agents in nine days, with golden-replay regression tests, Playwright E2E and an Android release pipeline.</li>
-  <li><b>OpenCode fork (2026).</b> Reliability patch with tests for stream and timeout retries in an open-source coding agent.</li>
+  <li>Tutored students for JLPT N5 to N3 while in high school.</li>
+  <li>Ran an online Japanese course community of more than 1,000 members, with a website he built and a Discord server.</li>
 </ul>
 
-<h2>Education</h2>
+<h2>Formal mathematics and research</h2>
+<ul>
+  <li><b>Seven Lean 4 proofs merged</b> on Left to Solve (open-math-agents), all on 2 Dec 2026, kernel-checked with standard axioms only.</li>
+  <li><b>OEIS A005685:</b> proved Simon Plouffe's 1992 conjectured generating function for the number of Twopins positions, using a six-state transfer automaton and orbit counting. 859 lines.</li>
+  <li><b>OEIS A036820:</b> proved Omar E. Pol's recurrence for restricted partitions via the Jacobi triple product at modulus 5, built from Gaussian binomials and the q-binomial theorem. 616 lines.</li>
+  <li><b>Five MathOverflow statements settled:</b> two proofs (a totient divisibility result; the characteristic polynomial of a 3 by 3 Hermitian matrix) and three machine-checked counterexamples (a bound on sums of independent random variables; a density extension on the simplex; a claim about maps preserving the Plücker quadric).</li>
+  <li>About 35 proof pull requests submitted in three days; 28 further proofs in review, including OEIS A120862 (a Kimberling dispersion conjecture).</li>
+  <li><b>Paper in preparation:</b> "Pell Units and Kimberling's Fixed-j and Fixed-k Dispersions", sole author. Proves Kimberling's 2007 conjectures for every nonsquare Q ≡ 1 (mod 4): the row step is multiplication by the least norm-1 unit in Z[(1+√Q)/2].</li>
+</ul>
+
+<h2>Projects</h2>
+<p><b>LLM tooling, agents and infrastructure</b></p>
+<ul>
+  <li><b>Leviathan (2025).</b> Personal AI chat with long-term memory: Next.js frontend, FastAPI backend with SQLite chat history, a separate GPU-side mem0 memory service for embeddings and vector search, memory viewer, Jinja prompt templates, slash commands, Firebase multi-user auth, OpenAPI-generated TypeScript client, deployed to Cloudflare Pages through GitHub Actions.</li>
+  <li><b>Leviathan Core (2025).</b> OpenAI-compatible multi-provider LLM proxy on LiteLLM (Featherless, Gemini) with request processors for system-prompt injection and prefill, persona agents with mem0 memory, and a Dockerized MCP server.</li>
+  <li><b>OpenCode fork (2026).</b> Patches to an open-source coding agent: a tested reliability patch (stream and timeout retries, provider chunk timeouts, compaction handling for 1M-context models) and project-local agent storage that resolves nested git submodules.</li>
+  <li><b>KaisarMonolith Life OS (2026).</b> Monorepo of his projects with per-domain agent launchers and a design for a lease-based multi-agent job system. Self-hosted on Linux with Bun, MongoDB, Tailscale and Caddy.</li>
+  <li><b>Vexis (2025).</b> Single-user AI companion on Next.js 15, Convex real-time database and Firebase Auth; the seventh iteration of his chat app.</li>
+  <li>Personal AI chat prototype with workflows, slash commands, memory, dynamic state tracking and MCP, built in about a week.</li>
+</ul>
+<p><b>RAG, embeddings and writing tools</b></p>
+<ul>
+  <li><b>writing-desktop (2026).</b> "Cursor for writers" on Tauri 2 and Next.js 16: embedding-based semantic search with chunking and re-indexing, AI chat with tool calls, a serial command-queue store, a lore graph view, 31 Cucumber BDD feature files with a step linter.</li>
+  <li><b>AI story-writing web app.</b> Flask LLM backend with streaming generation, per-model presets and logit bias, style and tag search, and RAG with nomic-embed Matryoshka embeddings under a token budget.</li>
+  <li><b>H.AI (2024).</b> Multi-character chat app on Flask and MongoDB with world-lore retrieval using sentence-transformers.</li>
+  <li><b>LLMRESEARCH.</b> Multi-agent roleplay engine (user, narrator, several AI characters) with lore retrieval, rolling-summary memory and SSE streaming.</li>
+  <li><b>VelonisAI (2025).</b> Next.js story-writing app with an MDX rich-text editor, cancellable generations, lorebooks and a tested prompt-template module.</li>
+  <li><b>FishWrite (2025).</b> Next.js and FastAPI story app with end-to-end Firebase auth, OpenAPI-to-TypeScript codegen, paginated search, Docker setup, Alembic and Postgres migrations, roles and admin endpoints.</li>
+  <li><b>gradiopad (2024).</b> Gradio story writer with an async streaming client with retry and backoff, context truncation, and keyword-triggered lorebook and memory injection.</li>
+  <li><b>SillyWriterAI (2025).</b> FastAPI app; migrated the frontend from Chakra to shadcn/ui and rebuilt auth and admin pages.</li>
+  <li>Local embedding experiments on his own GPU, MongoDB native vector search, and hybrid graph and vector retrieval (GraphRAG, Graphiti).</li>
+</ul>
+<p><b>Games and other</b></p>
+<ul>
+  <li><b>Stickwake: Elemental Fusion (2026).</b> Architect and reviewer of a 1,000+-file TypeScript stick-army battler built with AI coding agents in nine days: deterministic simulation with golden-replay regression tests (about 333 test files), Playwright E2E, Android CI and release pipeline, accessibility options.</li>
+  <li><b>Corporate-World (2025).</b> Ren'Py visual novel with a custom tile-based RPG layer: Z-sorted tile rendering, walk cycles, A* pathfinding for followers, stamina, data-driven items.</li>
+  <li><b>DiscordWyvernBot.</b> discord.js bot with a cooldown command handler, allow-list role granting, todos and an away-mailbox.</li>
+  <li><b>Personal site (2025 to 2026).</b> Next.js portfolio with a CV rendered from JSON Resume. Web design commissions for clients.</li>
+</ul>
+
+<h2>Open source</h2>
+<ul>
+  <li>AI-Writing-Notebook-UI: "Memory and lorebook" pull request, merged Jul 2024.</li>
+  <li>inferpad: wrote the initial Flask streaming notebook app (generate and cancel endpoints plus front end) for a community project.</li>
+  <li>WyvernChatWiki: content policy and wiki glossary pull requests, merged 2025.</li>
+</ul>
+
+<h2>Education and training</h2>
 <div class="row"><b>Monash University Malaysia</b><span>2023 to 2025</span></div>
-<p>Computer Science, Data Science focus. 12 units completed: 7 High Distinctions, 4 Distinctions, 1 Credit. Completing the degree by credit transfer.</p>
+<p>Computer Science, Data Science focus. 12 units (72 credit points) completed: 7 High Distinctions, 4 Distinctions, 1 Credit. Coursework includes algorithms and data structures and deep learning. Completing the degree by credit transfer.</p>
 <div class="row"><b>Labschool Kebayoran, Jakarta</b><span>2020 to 2023</span></div>
-<p>Science stream. Head Scout (Pradana) of a 500+ student scout organization, 2021 to 2023.</p>
+<p>Science stream.</p>
+<div class="row"><b>AI Nusantara, LLM Application Builder workshop</b><span>2023 to 2024</span></div>
+<p>LangChain, Gemini and OpenAI APIs, agents and retrieval workflows.</p>
+<div class="row"><b>Coursera</b><span></span></div>
+<p>Calculus and Discrete Math for Machine Learning.</p>
+
+<h2>Leadership and volunteering</h2>
+<ul>
+  <li><b>Head Scout (Pradana), Labschool Kebayoran, Jan 2021 to Dec 2023.</b> Led the school scout organization of more than 500 students: the annual camp and events, logistics and budgets, recruitment, event graphics, and MC.</li>
+  <li><b>Volunteer Japanese teacher, JPID (Japanese-Indonesian language exchange), 2021 to 2022.</b> Taught weekly classes for more than 20 learners.</li>
+  <li>Community moderation and management for an AI inference community.</li>
+</ul>
+
+<h2>Awards and competitions</h2>
+<ul>
+  <li>Top 20 team, Open Category, Programming League National 2024, Universiti Malaya (Team Llama 3), selected for the national finals.</li>
+  <li>Invited to a team for the COMPFEST AI Innovation Challenge, Universitas Indonesia, 2023.</li>
+  <li>JLPT N1 at 16, after about a year of self-study.</li>
+</ul>
 
 <h2>Skills</h2>
 <dl class="kv">
-  <dt>Languages</dt><dd>TypeScript, JavaScript, Python, Lean 4</dd>
-  <dt>Web and backend</dt><dd>Next.js, React, Node, Nuxt/Vue, FastAPI, MongoDB, Firebase, Cloudflare Workers, AWS SES, Stripe</dd>
-  <dt>AI</dt><dd>LLM agents and tool calling, RAG and embeddings, vector memory, LiteLLM, provider integrations, MCP, directing AI coding agents</dd>
-  <dt>Practice</dt><dd>Testing (unit, BDD, E2E), analytics (PostHog), auth and security, billing and metering, SEO</dd>
+  <dt>Languages</dt><dd>TypeScript, JavaScript, Python, Lean 4, PHP</dd>
+  <dt>Frontend</dt><dd>Next.js, React, Nuxt 3, Vue, React Query, Zustand, Tiptap, shadcn/ui, Tauri</dd>
+  <dt>Backend</dt><dd>Node, FastAPI, Flask, MikroORM, MongoDB, Postgres, SQLite, Firebase, Convex</dd>
+  <dt>Infrastructure</dt><dd>Cloudflare Workers and Pages, AWS SES, Docker, GitHub Actions, Tailscale, Caddy, Linux</dd>
+  <dt>AI</dt><dd>LLM agents and tool calling, MCP, RAG, embeddings (Cohere, nomic, sentence-transformers), vector memory (mem0), LiteLLM, fine-tuned Llama deployment, provider integrations (Claude, Gemini, OpenRouter, Together, Featherless), directing AI coding agents</dd>
+  <dt>Product</dt><dd>Stripe billing and metering, OAuth, auth and security, PostHog analytics, SEO, trust and safety policy, moderation tooling</dd>
+  <dt>Testing</dt><dd>Unit tests (Vitest), BDD (Cucumber), Playwright E2E, golden-replay regression tests</dd>
 </dl>
 
-<h2>Languages and other</h2>
+<h2>Languages</h2>
 <dl class="kv">
   <dt>Indonesian</dt><dd>Native</dd>
-  <dt>English</dt><dd>Fluent. TOEIC 945/990, IELTS Academic 7.0</dd>
-  <dt>Japanese</dt><dd>JLPT N1, passed at 16 after about a year of self-study</dd>
-  <dt>Teaching</dt><dd>Japanese tutor and volunteer teacher, 2021 to 2022; ran a 1,000+ member course community</dd>
-  <dt>Competition</dt><dd>Top 20 team, Open Category, Programming League National 2024 (Universiti Malaya)</dd>
+  <dt>English</dt><dd>Fluent, working language. TOEIC Listening and Reading 945/990. IELTS Academic 7.0.</dd>
+  <dt>Japanese</dt><dd>JLPT N1 (highest level)</dd>
 </dl>
+
+<h2>Interests</h2>
+<p>Worldbuilding as systems design, visual novels and game making, AI safety and agent evaluation, macroeconomics, anime, Magic Chess, cooking.</p>
 </body>
 </html>
