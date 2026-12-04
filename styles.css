@@ -362,7 +362,7 @@ a.chip:hover span, a.chip:focus-visible span { color: #1a1040; }
 .car-track::-webkit-scrollbar { display: none; }
 .car-slide { flex: 0 0 100%; scroll-snap-align: center; margin: 0; position: relative; }
 .car-slide img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: #0b0620; }
-.car-slide figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 18px 14px; background: linear-gradient(transparent, rgba(8, 4, 24, .92)); font: 400 clamp(.9rem, 1.4vw, 1.05rem)/1.4 var(--pixel); color: #f4efff; }
+.car-slide figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 18px 14px; background: linear-gradient(rgba(8, 4, 24, .55), rgba(8, 4, 24, .96) 40%); backdrop-filter: blur(6px); font: 400 clamp(.9rem, 1.4vw, 1.05rem)/1.4 var(--pixel); color: #f4efff; }
 .car-slide figcaption b { color: var(--amber); font-weight: 400; margin-right: 8px; }
 .car-btn { position: absolute; top: 50%; translate: 0 -50%; z-index: 2; width: 46px; height: 46px; border: 1px solid var(--amber); background: rgba(14, 8, 36, .82); color: var(--amber); font: 400 1.5rem/1 var(--pixel); cursor: pointer; display: grid; place-items: center; }
 .car-btn:hover { background: var(--amber); color: #1a1040; }
@@ -458,3 +458,8 @@ a.chip:hover span, a.chip:focus-visible span { color: #1a1040; }
   .only-narrow { display: block; }
 }
 .lineage { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.carousel-wrap { margin: 0 0 18px; }
+.vflow { grid-auto-flow: row; grid-auto-columns: auto; gap: 26px; }
+.vflow li + li::before { content: "↓"; left: 50%; top: -25px; translate: -50% 0; font-size: 1.1rem; }
+.diagram.case-side { align-self: center; }
+.lean .cm { color: var(--muted); }

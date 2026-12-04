@@ -10,8 +10,8 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0e0824">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0824'/%3E%3Cpath d='M9 6v20M9 16l12-10M12 14l10 12' stroke='%23ffb627' stroke-width='4' fill='none'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="fonts/fonts.css?v=e0ae75d4">
-<link rel="stylesheet" href="styles.css?v=763fb56e">
+<link rel="stylesheet" href="fonts/fonts.css?v=1c1ed5f0">
+<link rel="stylesheet" href="styles.css?v=e8744775">
 </head>
 <body class="page-work">
 <a class="skip" href="#main">Skip to content</a>
@@ -32,9 +32,9 @@
 <section class="sec page-head">
   <div class="ph-text">
     <p class="for">For engineering teams</p>
-    <h1>Shipped <span class="jp" aria-hidden="true">出荷</span></h1>
+    <h1>Work <span class="jp" aria-hidden="true">仕事</span></h1>
     <p class="intro">Production work at Recursal AI on <a href="https://app.wyvern.chat/">WyvernChat</a>, an AI roleplay platform, and <a href="https://featherless.ai/">Featherless</a>, the serverless model host behind it. Kaisar was noticed on Discord, started as a contractor and moved to full time. He is the number two author by merged pull requests on both of WyvernChat's main repos.</p>
-    <p class="intro">He joined both products early. WyvernChat had under 100 users then and has about 220,000 sign-ups now. Featherless hosted about 2,000 models then, between its seed round and its Series A, and hosts about 40,000 now. A lot of that time went to the people using them: answering users and fixing the bugs they reported.</p>
+    <p class="intro">He joined both products early. WyvernChat had under 100 users then and shows more than 229,000 users on its home page now. Featherless hosted about 2,000 models then, between its seed round and its Series A, and lists more than 55,000 now. A lot of that time went to the people using them: answering users and fixing the bugs they reported.</p>
     <div class="tally">
       <div class="tally-cell"><strong>392<i>/463</i></strong><p>GitHub pull requests merged: 206 on the WyvernChat frontend, 99 on the backend</p></div>
       <div class="tally-cell"><strong>120<i>/157</i></strong><p>GitLab merge requests merged, Featherless</p></div>
@@ -47,6 +47,23 @@
 
 <section class="sec tight">
   <h2 class="group">WyvernChat, Jun to Nov 2026</h2>
+  <div class="carousel-wrap">
+  <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="WyvernChat screenshots">
+    <div class="car-frame">
+      <div class="car-track" tabindex="0" aria-live="polite">
+        <figure class="car-slide"><img src="img/work/wyvern/01.jpg" width="1280" height="800" alt="The WyvernChat home page: Meet 25,235 AI characters, with 229,532 users and 1.7M open chats"><figcaption><b>01</b>The live home page. More than 229,000 users, up from under 100 when he joined.</figcaption></figure>
+        <figure class="car-slide"><img src="img/work/wyvern/02.jpg" width="1280" height="800" loading="lazy" alt="The WyvernWiki page for the AI Assistant, Bob, explaining free and paid access"><figcaption><b>02</b>Bob, the assistant he built, documented on the public wiki. Bob always asks before saving.</figcaption></figure>
+        <figure class="car-slide"><img src="img/work/wyvern/03.jpg" width="1280" height="800" loading="lazy" alt="The Plans page comparing Supporter, Premium and Flex plans"><figcaption><b>03</b>The Plans page. Flex is the pay-as-you-go tier his metering work counts.</figcaption></figure>
+        <figure class="car-slide"><img src="img/work/wyvern/05.jpg" width="1280" height="800" loading="lazy" alt="The plain-text llms.txt file describing WyvernChat to AI crawlers"><figcaption><b>04</b>The /llms.txt he shipped, so language models can read the product.</figcaption></figure>
+        <figure class="car-slide"><img src="img/work/wyvern/06.jpg" width="1280" height="800" loading="lazy" alt="The WyvernWiki home page with its feature navigation"><figcaption><b>05</b>The feature wiki, where he documents what he ships.</figcaption></figure>
+      </div>
+      <button type="button" class="car-btn car-prev" aria-label="Previous screenshot">‹</button>
+      <button type="button" class="car-btn car-next" aria-label="Next screenshot">›</button>
+      <span class="car-count" aria-hidden="true"></span>
+    </div>
+    <div class="car-thumbs"><button type="button" aria-label="Screenshot 1"><img src="img/work/wyvern/01-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 2"><img src="img/work/wyvern/02-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 3"><img src="img/work/wyvern/03-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 4"><img src="img/work/wyvern/05-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 5"><img src="img/work/wyvern/06-t.jpg" width="240" height="150" loading="lazy" alt=""></button></div>
+  </div>
+  </div>
 
   <article class="win case" id="bob">
     <div class="case-text">
@@ -96,7 +113,15 @@
         <span class="chip locked">Source<span>private repo</span></span>
       </div>
     </div>
-    <div class="case-side"><div class="bignum" aria-hidden="true">44<small>tests</small></div></div>
+    <figure class="diagram case-side" aria-label="How a request is counted exactly once">
+      <ol class="flow vflow">
+        <li><span class="fl-k">Edge</span><b>A generation request</b><span>through one of four Workers proxy routes, streaming or not</span></li>
+        <li><span class="fl-k">Capture</span><b>Settled cost from the provider</b><span>read from the response, never guessed</span></li>
+        <li><span class="fl-k">Background</span><b>Reported after the reply</b><span>so billing can never block or fail a generation</span></li>
+        <li><span class="fl-k">Once</span><b>Keyed by request ID</b><span>a retried request is still counted one time</span></li>
+      </ol>
+      <figcaption>372 lines in Workers, 44 tests, matching changes in four repositories.</figcaption>
+    </figure>
   </article>
 
   <article class="win case" id="growth">
@@ -115,7 +140,7 @@
       </div>
     </div>
     <figure class="shot">
-      <a href="https://app.wyvern.chat/llms.txt"><img src="img/llms.jpg" width="1280" height="720" loading="lazy" alt="The llms.txt file served by WyvernChat, listing its features for AI crawlers"></a>
+      <a href="https://app.wyvern.chat/llms.txt"><img src="img/work/wyvern/05.jpg" width="1280" height="800" loading="lazy" alt="The plain-text llms.txt file describing WyvernChat to AI crawlers"></a>
       <figcaption>The live /llms.txt on app.wyvern.chat.</figcaption>
     </figure>
   </article>
@@ -206,8 +231,8 @@
       </div>
     </div>
     <figure class="shot">
-      <a href="https://app.wyvern.chat/"><img src="img/wyvern.jpg" width="1280" height="650" loading="lazy" alt="WyvernChat landing page"></a>
-      <figcaption>WyvernChat's public landing page.</figcaption>
+      <a href="https://wiki.wyvern.chat/"><img src="img/work/wyvern/06.jpg" width="1280" height="800" loading="lazy" alt="The WyvernWiki home page listing core features"></a>
+      <figcaption>The public feature wiki, covering the features above.</figcaption>
     </figure>
   </article>
 </section>
@@ -232,11 +257,21 @@
         <span class="chip locked">Source<span>private GitLab</span></span>
       </div>
     </div>
-    <figure class="shot">
-      <a href="https://featherless.ai/"><img src="img/featherless.jpg" width="1280" height="720" loading="lazy" alt="Featherless landing page: open models for everyone, one API key"></a>
-      <figcaption>Featherless's public landing page.</figcaption>
-    </figure>
   </article>
+  <div class="carousel-wrap">
+  <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Featherless screenshots">
+    <div class="car-frame">
+      <div class="car-track" tabindex="0" aria-live="polite">
+        <figure class="car-slide"><img src="img/work/featherless/01.jpg" width="1280" height="800" alt="The Featherless model catalogue with filters and more than 55,000 models"><figcaption><b>01</b>The model catalogue, with the discovery filters. More than 55,000 models, up from about 2,000.</figcaption></figure>
+        <figure class="car-slide"><img src="img/work/featherless/02.jpg" width="1280" height="800" loading="lazy" alt="A Featherless model page with a description, pricing badges, chat preview and popular sampler settings"><figcaption><b>02</b>A model page, with its summary and a chat preview mode.</figcaption></figure>
+      </div>
+      <button type="button" class="car-btn car-prev" aria-label="Previous screenshot">‹</button>
+      <button type="button" class="car-btn car-next" aria-label="Next screenshot">›</button>
+      <span class="car-count" aria-hidden="true"></span>
+    </div>
+    <div class="car-thumbs"><button type="button" aria-label="Screenshot 1"><img src="img/work/featherless/01-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 2"><img src="img/work/featherless/02-t.jpg" width="240" height="150" loading="lazy" alt=""></button></div>
+  </div>
+  </div>
 </section>
 
 <footer class="end" id="contact">

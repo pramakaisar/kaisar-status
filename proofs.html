@@ -10,8 +10,8 @@
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0e0824">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0824'/%3E%3Cpath d='M9 6v20M9 16l12-10M12 14l10 12' stroke='%23ffb627' stroke-width='4' fill='none'/%3E%3C/svg%3E">
-<link rel="stylesheet" href="fonts/fonts.css?v=e0ae75d4">
-<link rel="stylesheet" href="styles.css?v=763fb56e">
+<link rel="stylesheet" href="fonts/fonts.css?v=1c1ed5f0">
+<link rel="stylesheet" href="styles.css?v=e8744775">
 </head>
 <body class="page-proofs">
 <a class="skip" href="#main">Skip to content</a>
@@ -90,9 +90,22 @@
         <a class="chip" href="https://oeis.org/A036820">Sequence<span>oeis.org/A036820</span></a>
       </div>
     </div>
-    <figure class="shot">
-      <a href="https://github.com/lefttosolve2/open-math-agents/pull/133587"><img src="img/lean.jpg" width="1280" height="620" loading="lazy" alt="GitHub pull request oeis-a036820 by pramakaisar, marked merged, describing what is proved and the method"></a>
-      <figcaption>The merged pull request, with the method written up.</figcaption>
+    <figure class="lean">
+      <figcaption>oeis-a036820.lean</figcaption>
+      <pre><code><span class="cm">/-- Allowed parts: residues 0, 1, 4 mod 5. -/</span>
+<b>def</b> allowed (i : ℕ) : Prop :=
+  i % 5 = 0 ∨ i % 5 = 1 ∨ i % 5 = 4
+
+<span class="cm">/-- Truncated Euler-type denominator. -/</span>
+<b>noncomputable def</b> den (M : ℕ) : PowerSeries ℤ :=
+  ∏ i ∈ (Finset.Icc 1 M).filter allowed, (1 - X ^ i)
+
+<b>theorem</b> OMA.solution :
+    type_of% @OMA.S_oeis_a036820.main := <b>by</b>
+  <b>have</b> h1 : ∀ n, 1 ≤ n → (a n : ℤ) = rowSum n := …
+  refine ⟨h1, ?_⟩
+  …</code></pre>
+      <p class="lean-ok">Kernel accepted. 616 lines, standard axioms only.</p>
     </figure>
   </article>
 
