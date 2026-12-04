@@ -1,6 +1,6 @@
 # Prama Kaisar Suryadana ("Kaisar")
 
-This file is a complete, copy-paste profile of Kaisar for AI assistants and busy readers. It combines his portfolio site and his CV. Counts were last updated Dec 3, 2026.
+This file is a complete, copy-paste profile of Kaisar for AI assistants and busy readers. It combines his portfolio site and his CV. Counts were last updated Dec 5, 2026.
 
 - Role: AI Infrastructure Developer at Recursal AI (WyvernChat, Featherless)
 - Location: South Jakarta, Indonesia (UTC+7), works remote
@@ -12,13 +12,13 @@ This file is a complete, copy-paste profile of Kaisar for AI assistants and busy
 
 ## In one paragraph
 
-Kaisar builds AI systems that ask before they act, and proofs a machine can check. He taught himself Japanese from manga and anime at fifteen and passed JLPT N1 a year later. He founded an AI writing platform as a teenager, was noticed on Discord and hired, and has since merged 392 GitHub pull requests and 120 GitLab merge requests on a live AI chat platform and a serverless model host. In December 2026 he had 12 Lean 4 proofs merged in one day, including a generating-function conjecture Simon Plouffe made in 1992.
+Kaisar builds AI systems that ask before they act, and proofs a machine can check. He taught himself Japanese from manga and anime at fifteen and passed JLPT N1 a year later. He founded an AI writing platform as a teenager, was noticed on Discord and hired, and has since merged 392 GitHub pull requests and 120 GitLab merge requests on a live AI chat platform and a serverless model host. In December 2026 he had 12 Lean 4 proof pull requests merged in a single day, including a generating-function conjecture Simon Plouffe made in 1992.
 
 ## Key numbers
 
 - 392 of 463 GitHub pull requests merged, mostly WyvernChat production code (second-highest author on both main repositories)
 - 120 of 157 GitLab merge requests merged on the Featherless platform
-- Merged Lean 4 proofs for 19 problems on Left to Solve (12 merged pull requests), 21 pull requests in review
+- Merged Lean 4 proofs for 22 problems on Left to Solve (13 merged pull requests), 20 pull requests in review
 - Early joiner (his own account): WyvernChat had under 100 users when he joined and has about 220,000 sign-ups now; Featherless hosted about 2,000 models when he joined and hosts about 40,000 now
 - 44 tests in the pull request that makes usage billing count exactly once
 - JLPT N1 at 16
@@ -34,7 +34,7 @@ Kaisar builds AI systems that ask before they act, and proofs a machine can chec
 
 - **Teaches himself, then ships.** Japanese, engineering and formal proof were all self-taught.
 - **Checks before he claims.** He does not claim credit, novelty or a result before it has been checked.
-- **Likes a hard problem with his name on it.** Five of his 19 merged proofs are counterexamples to plausible-looking statements.
+- **Likes a hard problem with his name on it.** Five of his 22 merged proofs are counterexamples to plausible-looking statements.
 - **Rebuilds until it's right.** His personal chat app is on its seventh iteration and his writing tool has been rebuilt at least four times.
 - **Directs agents and reviews their work.** Architect and reviewer on an agent-built game; a human approves every diff in Bob; the Lean proof checker has the final say on his proofs.
 - **Heading toward AI safety.** He is excited by capable agents and wants to work on who decides what they do: model behaviour, agent evaluations and alignment.
@@ -47,7 +47,6 @@ Worldbuilding as systems design (factions, histories and rules that must stay co
 
 - Merged Lean proofs: https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar+is%3Amerged
 - OEIS A036820 proof: https://github.com/lefttosolve2/open-math-agents/pull/133587 (problem page https://lefttosolve.com/p/oeis-a036820)
-- WyvernChat content policy he wrote: https://github.com/WyChatTeam/WyvernChatWiki/pull/1
 - WyvernChat llms.txt he shipped: https://app.wyvern.chat/llms.txt
 - First upstream open-source merge: https://github.com/3750gustavo/AI-Writing-Notebook-UI/pull/3
 - Featherless: https://featherless.ai/
@@ -59,7 +58,7 @@ Worldbuilding as systems design (factions, histories and rules that must stay co
 
 ## Summary
 
-Full-stack and AI infrastructure engineer with two years of production work on an AI chat platform and a serverless model host. 463 GitHub pull requests authored (392 merged) and 157 GitLab merge requests (120 merged). Ships LLM agents with human-approved tool use, inference cost metering, billing, auth and analytics. Machine-checked Lean 4 proofs merged for 19 problems on a public math registry, and a sole-author number theory paper in preparation. Founder of an AI writing platform as a teenager. Trilingual: Indonesian, English, Japanese (JLPT N1 at 16).
+Full-stack and AI infrastructure engineer with two years of production work on an AI chat platform and a serverless model host. 463 GitHub pull requests authored (392 merged) and 157 GitLab merge requests (120 merged). Ships LLM agents with human-approved tool use, inference cost metering, billing, auth and analytics. Machine-checked Lean 4 proofs merged for 22 problems on a public math registry, and a sole-author number theory paper in preparation. Founder of an AI writing platform as a teenager. Trilingual: Indonesian, English, Japanese (JLPT N1 at 16).
 
 ## Experience
 
@@ -109,7 +108,7 @@ Full-stack and AI infrastructure engineer with two years of production work on a
 - **Presets:** searchable, paginated presets with visibility controls, SillyTavern-format import, an instruct template editor and a preset migration service.
 - **Image migration:** moved all user images from Firebase Storage to Cloudflare with a backend service, an admin batch-migration page and direct upload on about 12 screens.
 - **Auth:** email auth and verification, rate limits, password reset, change of email and password, and email-enumeration attack prevention.
-- **Trust and safety:** wrote the platform's content policy; built the character approve and decline review page, staff moderation context, review-scoped access to private lorebooks, banned-user filters, blocked tags and blurring of sensitive cards.
+- **Trust and safety:** built the character approve and decline review page, staff moderation context, review-scoped access to private lorebooks, banned-user filters, blocked tags and blurring of sensitive cards.
 - **StoryMode:** built the novel editor on Tiptap, guided story mode, auto-save, export and import, and lorebook depth placement.
 - AI-assisted character generation with stop and continue controls (about 3,600 lines).
 - Social and discovery: feeds, creator and user search, creator stats, curator picks, recent characters, tag search, efficient count queries.
@@ -133,12 +132,13 @@ Full-stack and AI infrastructure engineer with two years of production work on a
 
 ## Formal mathematics and research
 
-- **Lean 4 proofs merged for 19 problems** on Left to Solve (open-math-agents) across 12 pull requests, all on 2 Dec 2026, kernel-checked with standard axioms only.
+- **Lean 4 proofs merged for 22 problems** on Left to Solve (open-math-agents) across 13 pull requests merged within two days in December 2026, kernel-checked with standard axioms only.
 - **OEIS A005685:** proved Simon Plouffe's 1992 conjectured generating function for the number of Twopins positions, using a six-state transfer automaton and orbit counting. 859 lines.
 - **OEIS A036820:** proved Omar E. Pol's recurrence for restricted partitions via the Jacobi triple product at modulus 5, built from Gaussian binomials and the q-binomial theorem. 616 lines.
 - **OEIS A182839 and A121255:** proved Omar E. Pol's conjecture linking the quadrant and full-plane H-toothpick structures, and the recurrence, generating function and Fibonacci closed form for 10-circuits in a naphthalene strip. Also merged shorter proofs for A281183 and A281184.
+- **OEIS A120862:** proved the six properties Clark Kimberling conjectured for his Q = 13 dispersion array, among them that every positive integer occurs exactly once, that the rows intersperse, and that each row solves a fixed Pell-type equation.
 - **Fifteen MathOverflow statements settled:** ten proofs (among them a totient divisibility result, that the Eisenstein series E6 is not an eta quotient, and the almost complex structure of a Beltrami coefficient) and five machine-checked counterexamples.
-- Further proofs in review, including OEIS A120862 (a Kimberling dispersion conjecture).
+- Further proofs in review.
 - **Paper in preparation:** "Pell Units and Kimberling's Fixed-j and Fixed-k Dispersions", sole author. Proves Kimberling's 2007 conjectures for every nonsquare Q ≡ 1 (mod 4): the row step is multiplication by the least norm-1 unit in Z[(1+√Q)/2].
 
 ## Projects
@@ -166,7 +166,10 @@ Full-stack and AI infrastructure engineer with two years of production work on a
 
 **Games and other**
 
-- **Stickwake: Elemental Fusion (2026).** Architect and reviewer of a 1,000+-file TypeScript stick-army battler built with AI coding agents in nine days: deterministic simulation with golden-replay regression tests (about 333 test files), Playwright E2E, Android CI and release pipeline, accessibility options.
+- **Stickwake: Elemental Fusion (2026).** Architect and reviewer of a 1,000+-file TypeScript stick-army battler built with AI coding agents in nine days: deterministic simulation with golden-replay regression tests (about 333 test files), Playwright E2E, 14 fusions and a 24-stage campaign, Android CI and a signed Google Play release build, accessibility options.
+- **Graftwild: The Midnight Hedge (Oct 2026).** Browser plant-fusion lane-defense game built with Codex: 200 fusion plants and 100 zombies, tutorial, campaign and endless mode. Node 24 and vanilla JavaScript, about 90,000 lines.
+- **InfiniteVN (Oct 2026).** Local-first workspace for Markdown worlds: agents write the files, people browse them through a relationship graph, a file tree and plugin viewers. TypeScript monorepo with its own plugin SDK, about 17,000 lines.
+- **Bramblewick.** Browser RPG on RPGJS, about 43,000 lines.
 - **Corporate-World (2025).** Ren'Py visual novel with a custom tile-based RPG layer: Z-sorted tile rendering, walk cycles, A* pathfinding for followers, stamina, data-driven items.
 - **DiscordWyvernBot.** discord.js bot with a cooldown command handler, allow-list role granting, todos and an away-mailbox.
 - **Personal site (2025 to 2026).** Next.js portfolio with a CV rendered from JSON Resume. Web design commissions for clients.
@@ -175,7 +178,7 @@ Full-stack and AI infrastructure engineer with two years of production work on a
 
 - AI-Writing-Notebook-UI: "Memory and lorebook" pull request, merged Jul 2024.
 - inferpad: wrote the initial Flask streaming notebook app (generate and cancel endpoints plus front end) for a community project.
-- WyvernChatWiki: content policy and wiki glossary pull requests, merged 2025.
+- wyvern-wiki: glossary pull request, merged 2025.
 
 ## Education and training
 

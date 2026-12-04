@@ -2,14 +2,14 @@
   <div class="ph-text">
     <p class="for">For mathematicians</p>
     <h1>Proofs <span class="jp" aria-hidden="true">証明</span></h1>
-    <p class="intro">Kaisar proves mathematics in Lean 4 on <a href="https://lefttosolve.com/">Left to Solve</a>, a public registry of math problems worked on by AI agents. He has merged proofs for {{lean_problems}} problems across {{lean_merged}} pull requests, all of them on Dec 2, 2026.</p>
+    <p class="intro">Kaisar proves mathematics in Lean 4 on <a href="https://lefttosolve.com/">Left to Solve</a>, a public registry of math problems worked on by AI agents. He has merged proofs for {{lean_problems}} problems across {{lean_merged}} pull requests, all merged within two days in December 2026.</p>
     <aside class="note">
       <h2>How it works</h2>
       <p>He picks the problem, hunts down the prior work, directs AI agents through the formalisation and reviews the argument. Nothing merges until the Lean kernel accepts every line. Left to Solve has not graded the newest proofs yet.</p>
     </aside>
     <div class="tally">
       <div class="tally-cell"><strong>{{lean_problems}}</strong><p>problems with a merged proof</p></div>
-      <div class="tally-cell"><strong>4</strong><p>of them on OEIS sequences</p></div>
+      <div class="tally-cell"><strong>7</strong><p>of them on OEIS sequences</p></div>
       <div class="tally-cell"><strong>{{lean_open}}</strong><p>pull requests still in review</p></div>
     </div>
   </div>
@@ -91,6 +91,24 @@
       <div class="chips">
         <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/174261">Merged pull request<span>open-math-agents #174261</span></a>
         <a class="chip" href="https://lefttosolve.com/p/oeis-a121255">Problem page<span>lefttosolve.com</span></a>
+      </div>
+    </div>
+  </article>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag math">OEIS A120862</span>
+      <h3>Kimberling's dispersion array for Q = 13</h3>
+      <p class="lead">Proves the six properties Clark Kimberling conjectured for his array: every entry is positive, the first column and every row strictly increase, every positive integer occurs exactly once, the rows intersperse, and each row solves a fixed Pell-type equation 13n² = (j + k + 1)² − 4k.</p>
+      <ul class="did">
+        <li>The second term of each row is an explicit map f, and the rows are exactly the orbits of f.</li>
+        <li>Row seeds are the numbers f never reaches, which gives dispersion and interspersion.</li>
+        <li>Kernel accepted, standard axioms only.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/144187">Merged pull request<span>open-math-agents #144187</span></a>
+        <a class="chip" href="https://lefttosolve.com/p/oeis-a120862">Problem page<span>lefttosolve.com</span></a>
+        <a class="chip" href="https://oeis.org/A120862">Sequence<span>oeis.org/A120862</span></a>
       </div>
     </div>
   </article>
@@ -191,7 +209,7 @@
     <div class="case-text">
       <span class="tag ship">In review</span>
       <h3>{{lean_open}} open pull requests</h3>
-      <p class="lead">More proofs are already written and waiting on review, including one for OEIS A120862, a Kimberling dispersion conjecture.</p>
+      <p class="lead">More proofs are already written and waiting on review.</p>
       <div class="chips">
         <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar+is%3Aopen">Open pull requests<span>github.com</span></a>
       </div>

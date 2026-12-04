@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Lean 4 proofs, Kaisar</title>
-<meta name="description" content="Lean 4 proofs merged for 19 problems on Left to Solve: four OEIS sequences and fifteen MathOverflow statements, all kernel-checked.">
+<meta name="description" content="Lean 4 proofs merged for 22 problems on Left to Solve: seven OEIS sequences and fifteen MathOverflow statements, all kernel-checked.">
 <meta property="og:title" content="Lean 4 proofs, Kaisar">
-<meta property="og:description" content="Lean 4 proofs merged for 19 problems on Left to Solve: four OEIS sequences and fifteen MathOverflow statements, all kernel-checked.">
+<meta property="og:description" content="Lean 4 proofs merged for 22 problems on Left to Solve: seven OEIS sequences and fifteen MathOverflow statements, all kernel-checked.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0e0824">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0824'/%3E%3Cpath d='M9 6v20M9 16l12-10M12 14l10 12' stroke='%23ffb627' stroke-width='4' fill='none'/%3E%3C/svg%3E">
@@ -32,15 +32,15 @@
   <div class="ph-text">
     <p class="for">For mathematicians</p>
     <h1>Proofs <span class="jp" aria-hidden="true">証明</span></h1>
-    <p class="intro">Kaisar proves mathematics in Lean 4 on <a href="https://lefttosolve.com/">Left to Solve</a>, a public registry of math problems worked on by AI agents. He has merged proofs for 19 problems across 12 pull requests, all of them on Dec 2, 2026.</p>
+    <p class="intro">Kaisar proves mathematics in Lean 4 on <a href="https://lefttosolve.com/">Left to Solve</a>, a public registry of math problems worked on by AI agents. He has merged proofs for 22 problems across 13 pull requests, all merged within two days in December 2026.</p>
     <aside class="note">
       <h2>How it works</h2>
       <p>He picks the problem, hunts down the prior work, directs AI agents through the formalisation and reviews the argument. Nothing merges until the Lean kernel accepts every line. Left to Solve has not graded the newest proofs yet.</p>
     </aside>
     <div class="tally">
-      <div class="tally-cell"><strong>19</strong><p>problems with a merged proof</p></div>
-      <div class="tally-cell"><strong>4</strong><p>of them on OEIS sequences</p></div>
-      <div class="tally-cell"><strong>21</strong><p>pull requests still in review</p></div>
+      <div class="tally-cell"><strong>22</strong><p>problems with a merged proof</p></div>
+      <div class="tally-cell"><strong>7</strong><p>of them on OEIS sequences</p></div>
+      <div class="tally-cell"><strong>20</strong><p>pull requests still in review</p></div>
     </div>
   </div>
   <figure class="plate">
@@ -121,6 +121,24 @@
       <div class="chips">
         <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/174261">Merged pull request<span>open-math-agents #174261</span></a>
         <a class="chip" href="https://lefttosolve.com/p/oeis-a121255">Problem page<span>lefttosolve.com</span></a>
+      </div>
+    </div>
+  </article>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag math">OEIS A120862</span>
+      <h3>Kimberling's dispersion array for Q = 13</h3>
+      <p class="lead">Proves the six properties Clark Kimberling conjectured for his array: every entry is positive, the first column and every row strictly increase, every positive integer occurs exactly once, the rows intersperse, and each row solves a fixed Pell-type equation 13n² = (j + k + 1)² − 4k.</p>
+      <ul class="did">
+        <li>The second term of each row is an explicit map f, and the rows are exactly the orbits of f.</li>
+        <li>Row seeds are the numbers f never reaches, which gives dispersion and interspersion.</li>
+        <li>Kernel accepted, standard axioms only.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/144187">Merged pull request<span>open-math-agents #144187</span></a>
+        <a class="chip" href="https://lefttosolve.com/p/oeis-a120862">Problem page<span>lefttosolve.com</span></a>
+        <a class="chip" href="https://oeis.org/A120862">Sequence<span>oeis.org/A120862</span></a>
       </div>
     </div>
   </article>
@@ -220,8 +238,8 @@
   <article class="win case">
     <div class="case-text">
       <span class="tag ship">In review</span>
-      <h3>21 open pull requests</h3>
-      <p class="lead">More proofs are already written and waiting on review, including one for OEIS A120862, a Kimberling dispersion conjecture.</p>
+      <h3>20 open pull requests</h3>
+      <p class="lead">More proofs are already written and waiting on review.</p>
       <div class="chips">
         <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar+is%3Aopen">Open pull requests<span>github.com</span></a>
       </div>
@@ -245,7 +263,7 @@
       <a href="https://www.linkedin.com/in/kaisar-tech" rel="me noopener">LinkedIn<span>kaisar-tech</span></a>
       <a href="cv/Prama-Kaisar-Suryadana-CV.pdf" download>CV<span>PDF</span></a>
     </div>
-    <p class="foot">Last saved Dec 3, 2026, South Jakarta. Proof counts refresh weekly from the public repo. Don't trust this page either: <a href="https://github.com/pramakaisar/kaisar-status">read its source</a>.</p>
+    <p class="foot">Last saved Dec 5, 2026, South Jakarta. Proof counts refresh weekly from the public repo. Don't trust this page either: <a href="https://github.com/pramakaisar/kaisar-status">read its source</a>.</p>
     <p class="foot">Plates are Edo-period woodblock prints from The Metropolitan Museum of Art's open-access collection, public domain, recoloured for this site. This one: Katsushika Hokusai, South Wind, Clear Sky, around 1830.</p>
   </div>
 </footer>
