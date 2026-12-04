@@ -88,3 +88,4 @@ const profile = fill(readFileSync(join(root, 'src', 'profile.md'), 'utf8'));
 writeFileSync(join(root, 'kaisar.md'), profile);
 writeFileSync(join(root, 'llms.txt'), profile);
 console.log(`${pages.length} pages built`);
+await import('./tools/check-sync.mjs');

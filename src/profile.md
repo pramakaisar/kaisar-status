@@ -45,6 +45,7 @@ Worldbuilding as systems design (factions, histories and rules that must stay co
 
 ## Public links to his work
 
+- Builds, with screenshots of Graftwild, Stickwake, InfiniteVN and Bramblewick: https://pramakaisar.github.io/kaisar-status/builds.html
 - Merged Lean proofs: https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar+is%3Amerged
 - OEIS A036820 proof: https://github.com/lefttosolve2/open-math-agents/pull/133587 (problem page https://lefttosolve.com/p/oeis-a036820)
 - WyvernChat llms.txt he shipped: https://app.wyvern.chat/llms.txt
@@ -166,10 +167,10 @@ Full-stack and AI infrastructure engineer with two years of production work on a
 
 **Games and other**
 
-- **Stickwake: Elemental Fusion (2026).** Architect and reviewer of a 1,000+-file TypeScript stick-army battler built with AI coding agents in nine days: deterministic simulation with golden-replay regression tests (about 333 test files), Playwright E2E, 14 fusions and a 24-stage campaign, Android CI and a signed Google Play release build, accessibility options.
-- **Graftwild: The Midnight Hedge (Oct 2026).** Browser plant-fusion lane-defense game built with Codex: 200 fusion plants and 100 zombies, tutorial, campaign and endless mode. Node 24 and vanilla JavaScript, about 90,000 lines.
-- **InfiniteVN (Oct 2026).** Local-first workspace for Markdown worlds: agents write the files, people browse them through a relationship graph, a file tree and plugin viewers. TypeScript monorepo with its own plugin SDK, about 17,000 lines.
-- **Bramblewick.** Browser RPG on RPGJS, about 43,000 lines.
+- **Stickwake: Elemental Fusion (Oct 2026).** Architect and reviewer of a mobile stick-army battler built with AI coding agents in nine days and carried to a signed Google Play release build. Eight elements and 14 fusions (up to Sunforge Colossus and Nightbloom Sovereign), a 24-stage campaign with three-star goals and bosses, Endless and Free battle, beacon and statue tactics, a story engine. Deterministic 30 Hz simulation with golden-replay tests, 54 Playwright specs, 120k+ lines of TypeScript, Capacitor Android pipeline, accessibility options (left-hand controls, colour-blind teams, calm motion).
+- **Graftwild: The Midnight Hedge (Oct 2026).** Browser plant-fusion lane-defense game built with Codex: drop any seed on any plant to graft it. 200 fusion plants, 100 zombies across six power ranks, and 13 tier-6 heroes woken by formations. Tutorial, the Wild Verge campaign and Rootbound endless with Cozy, Standard and Expert. Field guide with a live practice lawn for every plant, procedural score, server-side SQLite saves, full keyboard play. About 90,000 lines, Node 24 and vanilla JavaScript, 392 test files.
+- **InfiniteVN (Oct 2026).** Local-first workspace for Markdown worlds: agents write the files, people explore them through a force-directed relationship graph, a file tree and plugin viewers. Own plugin SDK with sandboxed iframe viewers (visual-novel player, character sheet), live updates over SSE, revision-checked editing, owner and reader accounts. TypeScript monorepo (React 19, Vite, Hono) with enforced package boundaries, about 17,000 lines.
+- **Bramblewick (2026).** Browser RPG on RPGJS 5, about 43,000 lines: play a witch courier through a village quest, party combat with three companions, a co-op cave with a two-phase boss, and server-authoritative multiplayer (shared world, co-op, duels, 2v2).
 - **Corporate-World (2025).** Ren'Py visual novel with a custom tile-based RPG layer: Z-sorted tile rendering, walk cycles, A* pathfinding for followers, stamina, data-driven items.
 - **DiscordWyvernBot.** discord.js bot with a cooldown command handler, allow-list role granting, todos and an away-mailbox.
 - **Personal site (2025 to 2026).** Next.js portfolio with a CV rendered from JSON Resume. Web design commissions for clients.
