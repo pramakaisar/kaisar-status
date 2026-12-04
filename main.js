@@ -104,4 +104,37 @@
     });
     select(nodes[5]);
   }
+  /* ---------- screenshot carousels ---------- */
+  document.querySelectorAll('[data-carousel]').forEach((car) => {
+    const track = car.querySelector('.car-track');
+    const slides = [...track.children];
+    const count = car.querySelector('.car-count');
+    const thumbs = [...car.querySelectorAll('.car-thumbs button')];
+    let cur = 0, lock = false, unlock;
+    const mark = (i) => {
+      cur = i;
+      if (count) count.textContent = `${i + 1} / ${slides.length}`;
+      thumbs.forEach((t, k) => t.setAttribute('aria-current', k === i));
+      slides.forEach((s, k) => s.setAttribute('aria-hidden', k !== i));
+    };
+    const go = (i) => {
+      i = (i + slides.length) % slides.length;
+      lock = true; clearTimeout(unlock); unlock = setTimeout(() => { lock = false; }, 700);
+      track.scrollTo({ left: i * track.clientWidth, behavior: reduce ? 'auto' : 'smooth' });
+      mark(i);
+    };
+    car.querySelector('.car-prev').addEventListener('click', () => go(cur - 1));
+    car.querySelector('.car-next').addEventListener('click', () => go(cur + 1));
+    thumbs.forEach((t, k) => t.addEventListener('click', () => go(k)));
+    track.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(cur + 1); }
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(cur - 1); }
+    });
+    let t;
+    track.addEventListener('scroll', () => {
+      clearTimeout(t);
+      t = setTimeout(() => { if (lock) return; const i = Math.round(track.scrollLeft / track.clientWidth); if (i !== cur) mark(i); }, 80);
+    }, { passive: true });
+    mark(0);
+  });
 })();

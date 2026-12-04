@@ -349,3 +349,41 @@ a.chip:hover span, a.chip:focus-visible span { color: #1a1040; }
   .talk-next { animation: none; }
   .route img { transition: none; }
 }
+
+/* ---------- builds: showcase + carousel ---------- */
+.show { padding-top: clamp(28px, 4vw, 56px); }
+.show-head { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); gap: clamp(18px, 4vw, 56px); align-items: end; margin-bottom: 22px; }
+.show-head h2 { font: 800 clamp(2.2rem, 5.2vw, 4.2rem)/1.02 var(--display); margin: 10px 0 0; text-wrap: balance; }
+.show-head h2 small { display: block; margin-top: 8px; font: 400 clamp(1rem, 1.6vw, 1.25rem) var(--pixel); color: var(--amber); letter-spacing: .08em; }
+.show-pitch { font-size: clamp(1.1rem, 1.6vw, 1.3rem); line-height: 1.55; }
+.show-pitch strong { color: var(--amber); font-weight: 600; }
+.carousel { position: relative; }
+.car-frame { position: relative; border: 1px solid var(--line); background: #080418; padding: 6px; }
+.car-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-behavior: smooth; scrollbar-width: none; outline-offset: 4px; }
+.car-track::-webkit-scrollbar { display: none; }
+.car-slide { flex: 0 0 100%; scroll-snap-align: center; margin: 0; position: relative; }
+.car-slide img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; background: #0b0620; }
+.car-slide figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 28px 18px 14px; background: linear-gradient(transparent, rgba(8, 4, 24, .92)); font: 400 clamp(.9rem, 1.4vw, 1.05rem)/1.4 var(--pixel); color: #f4efff; }
+.car-slide figcaption b { color: var(--amber); font-weight: 400; margin-right: 8px; }
+.car-btn { position: absolute; top: 50%; translate: 0 -50%; z-index: 2; width: 46px; height: 46px; border: 1px solid var(--amber); background: rgba(14, 8, 36, .82); color: var(--amber); font: 400 1.5rem/1 var(--pixel); cursor: pointer; display: grid; place-items: center; }
+.car-btn:hover { background: var(--amber); color: #1a1040; }
+.car-prev { left: 14px; } .car-next { right: 14px; }
+.car-count { position: absolute; top: 16px; right: 16px; z-index: 2; font: 400 .9rem var(--pixel); background: rgba(14, 8, 36, .82); color: var(--amber); padding: 2px 10px; border: 1px solid var(--line); }
+.car-thumbs { display: flex; align-items: flex-start; gap: 8px; margin-top: 10px; overflow-x: auto; scrollbar-width: thin; padding-bottom: 4px; }
+.car-thumbs button { flex: 0 0 auto; width: clamp(72px, 10vw, 118px); aspect-ratio: 16 / 10; overflow: hidden; line-height: 0; padding: 0; border: 2px solid transparent; background: none; cursor: pointer; opacity: .55; transition: opacity .2s, border-color .2s; }
+.car-thumbs button img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.car-thumbs button[aria-current="true"], .car-thumbs button:hover { opacity: 1; border-color: var(--amber); }
+.feat { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; margin-top: 22px; }
+.feat > div { border: 1px solid var(--line); border-top: 2px solid var(--amber); padding: 16px 18px 18px; background: rgba(20, 12, 52, .55); }
+.feat h3 { font: 800 1.15rem/1.25 var(--display); margin: 0 0 6px; color: #f4efff; }
+.feat p { margin: 0; color: var(--muted); line-height: 1.5; }
+.stats { display: flex; flex-wrap: wrap; gap: 14px clamp(24px, 4vw, 56px); margin-top: 24px; padding-top: 18px; border-top: 2px solid var(--amber); }
+.stats div strong { display: block; font: 800 clamp(2rem, 4vw, 3rem)/1 var(--display); color: var(--amber); font-variant-numeric: tabular-nums; }
+.stats div span { font: 400 .95rem var(--pixel); color: var(--muted); }
+.show-more { margin-top: 18px; }
+@media (max-width: 760px) {
+  .show-head { grid-template-columns: 1fr; }
+  .car-btn { width: 38px; height: 38px; font-size: 1.2rem; }
+  .car-slide figcaption { position: static; background: #0e0824; padding: 10px 4px 2px; }
+}
+@media (prefers-reduced-motion: reduce) { .car-track { scroll-behavior: auto; } }

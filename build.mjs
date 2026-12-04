@@ -19,6 +19,8 @@ const pages = [
     desc: 'Lean 4 proofs merged for 22 problems on Left to Solve: seven OEIS sequences and fifteen MathOverflow statements, all kernel-checked.' },
   { file: 'lab', nav: 'Lab', title: 'Lab and side projects, Kaisar',
     desc: 'An LLM proxy, a memory service, retrieval, browser and mobile games built with agents, and worldbuilding treated as systems design.' },
+  { file: 'builds', nav: 'Builds', title: 'Builds, Kaisar',
+    desc: 'Graftwild, Stickwake, InfiniteVN and Bramblewick: two fusion games, a multiplayer browser RPG and an agent-written world workspace, with screenshots.' },
   { file: 'skills', nav: 'Skills', title: 'Skill tree, Kaisar',
     desc: 'Twelve skills, each tied to the work that proves it.' },
   { file: 'story', nav: 'Story', title: 'Story and quest log, Kaisar',
