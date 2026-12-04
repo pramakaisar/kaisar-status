@@ -1,0 +1,109 @@
+<section class="sec cat-head">
+  <div class="ch-text">
+    <p class="for">For people who build with models</p>
+    <h1>Tools <span class="jp" aria-hidden="true">工具</span></h1>
+    <p class="intro">The machinery behind the agents. A patched coding agent that survives long sessions, a workspace where agents follow written rules, and the proxies and retrieval he runs on his own hardware.</p>
+  </div>
+  <nav class="keyart" aria-label="On this page">
+    <a href="#opencode"><img src="img/builds/opencode/02.jpg" width="1280" height="800" alt=""><span><b>opencode-kaisar</b>Coding agent fork</span></a>
+    <a href="#workspace"><img src="img/builds/workspace/01.jpg" width="1280" height="800" alt=""><span><b>Agent workspace</b>Roles, rules and skills</span></a>
+    <a href="#infra"><img src="img/builds/infra/01.jpg" width="1280" height="800" alt=""><span><b>Infrastructure</b>Proxy, retrieval, self-hosting</span></a>
+  </nav>
+</section>
+
+<section class="sec show" id="opencode">
+  <div class="show-head">
+    <div><span class="tag ship">Apr to Sep 2026 · TypeScript</span><h2>opencode-kaisar<small>His fork of the OpenCode coding agent</small></h2></div>
+    <p class="show-pitch">He works inside an open-source coding agent all day, so he keeps his own fork of it. <strong>Ten patches</strong> on top of upstream make long agent sessions survive flaky providers and make the agent work properly inside nested monorepos.</p>
+  </div>
+  <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="opencode-kaisar screenshots">
+    <div class="car-frame">
+      <div class="car-track" tabindex="0" aria-live="polite">
+        <figure class="car-slide"><img src="img/builds/opencode/01.jpg" width="1280" height="800" alt="A terminal showing git log of ten commits by kaisar in the fork"><figcaption><b>01</b>His ten commits on the fork, April to September 2026.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/opencode/02.jpg" width="1280" height="800" loading="lazy" alt="A terminal showing git show --stat for the reliability commit"><figcaption><b>02</b>The reliability patch. Timeouts become retryable, long-context models skip pruning, provider chunk timeouts are set.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/opencode/03.jpg" width="1280" height="800" loading="lazy" alt="A terminal showing bun test passing 116 tests across the retry and compaction suites"><figcaption><b>03</b>The retry and compaction suites he touched, all passing.</figcaption></figure>
+      </div>
+      <button type="button" class="car-btn car-prev" aria-label="Previous screenshot">‹</button>
+      <button type="button" class="car-btn car-next" aria-label="Next screenshot">›</button>
+      <span class="car-count" aria-hidden="true"></span>
+    </div>
+    <div class="car-thumbs"><button type="button" aria-label="Screenshot 1"><img src="img/builds/opencode/01-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 2"><img src="img/builds/opencode/02-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 3"><img src="img/builds/opencode/03-t.jpg" width="240" height="150" loading="lazy" alt=""></button></div>
+  </div>
+  <div class="feat">
+    <div><h3>Sessions that survive</h3><p>SSE and timeout errors now count as retryable, and OpenAI and Anthropic get chunk timeouts, so a stalled stream retries instead of killing a long run.</p></div>
+    <div><h3>Room for big context</h3><p>Compaction no longer prunes tool output on models with a million-token window, and newer models get their own context limits.</p></div>
+    <div><h3>Monorepo aware</h3><p>Agent storage lives in the project, resolves nested git submodules to the top-level root, and an OPENCODE_PROJECT variable overrides the directory.</p></div>
+  </div>
+  <div class="stats"><div><strong>10</strong><span>commits on the fork</span></div><div><strong>117</strong><span>tests in the suites he changed</span></div><div><strong>373</strong><span>lines in the reliability patch</span></div></div>
+  <div class="chips show-more"><a class="chip" href="https://opencode.ai/">Upstream<span>opencode.ai</span></a><span class="chip locked">Fork<span>private repo</span></span></div>
+</section>
+
+<section class="sec show" id="workspace">
+  <div class="show-head">
+    <div><span class="tag ship">Apr to Nov 2026</span><h2>The agent workspace<small>Where his agents do the day job</small></h2></div>
+    <p class="show-pitch">One workspace that holds his team's repositories side by side, with <strong>written rules, agent roles and skills</strong> so coding agents can work across all of them the way the team does.</p>
+  </div>
+  <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="agent workspace screenshots">
+    <div class="car-frame">
+      <div class="car-track" tabindex="0" aria-live="polite">
+        <figure class="car-slide"><img src="img/builds/workspace/01.jpg" width="1280" height="800" alt="A party screen of three agent roles: Work Specialist, QA Specialist and Test Engineer, each with its class and equipped skills"><figcaption><b>01</b>The party. Three agent roles, each with its own job.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/workspace/02.jpg" width="1280" height="800" loading="lazy" alt="An inventory of skills grouped into Ship, Fix and test, Run, and Grow"><figcaption><b>02</b>The skills, grouped by what they are for.</figcaption></figure>
+      </div>
+      <button type="button" class="car-btn car-prev" aria-label="Previous screenshot">‹</button>
+      <button type="button" class="car-btn car-next" aria-label="Next screenshot">›</button>
+      <span class="car-count" aria-hidden="true"></span>
+    </div>
+    <div class="car-thumbs"><button type="button" aria-label="Screenshot 1"><img src="img/builds/workspace/01-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 2"><img src="img/builds/workspace/02-t.jpg" width="240" height="150" loading="lazy" alt=""></button></div>
+  </div>
+  <div class="feat">
+    <div><h3>Roles, not one agent</h3><p>A work specialist writes the change, a QA specialist tries to break it and reports what it finds, and a test engineer proves the user journey in a real browser.</p></div>
+    <div><h3>Skills for real chores</h3><p>Merge requests, pull-request writing, test data, end-to-end checks, reporting and SEO audits, each written down once so every agent does it the same way.</p></div>
+    <div><h3>Rules first</h3><p>Every agent reads the same written rules before it touches code, so work from any role lands the way the team expects.</p></div>
+  </div>
+  <div class="stats"><div><strong>3</strong><span>agent roles</span></div><div><strong>16</strong><span>workspace skills</span></div></div>
+
+  <div class="chips show-more"><span class="chip locked">Source<span>private repo</span></span></div>
+</section>
+
+<section class="sec tight" id="infra">
+  <h2 class="group">Infrastructure he runs</h2>
+  <div class="cards">
+    <article class="card" id="leviathan-core">
+      <figure class="diagram mini" aria-label="Leviathan Core request flow">
+        <ol class="flow">
+          <li><b>Any client</b><span>OpenAI-compatible</span></li>
+          <li><b>LiteLLM</b><span>prompt injection, prefill</span></li>
+          <li><b>Featherless, Gemini</b><span>the models</span></li>
+        </ol>
+      </figure>
+      <span class="tag math">Jun to Jul 2025</span>
+      <h3>Leviathan Core, the proxy</h3>
+      <p>One endpoint in front of every model he uses, with request processors for system prompts and prefill, persona agents with memory, and a Dockerized MCP server.</p>
+      <div class="chips"><span class="chip locked">Source<span>private repo</span></span></div>
+    </article>
+    <article class="card">
+      <figure class="diagram mini" aria-label="Retrieval pipeline">
+        <ol class="flow">
+          <li><b>Local embeddings</b><span>on his own GPU</span></li>
+          <li><b>Vector search</b><span>MongoDB, Matryoshka</span></li>
+          <li><b>Graph + vector</b><span>hybrid lore retrieval</span></li>
+        </ol>
+      </figure>
+      <span class="tag math">Experiments</span>
+      <h3>Embeddings on his own GPU</h3>
+      <p>Local embedding models, native vector search in MongoDB, Matryoshka embeddings under a token budget, and hybrid graph and vector retrieval for lore.</p>
+    </article>
+    <article class="card">
+      <figure class="diagram mini" aria-label="Self-hosting">
+        <ol class="flow">
+          <li><b>His hardware</b><span>planned and built by him</span></li>
+          <li><b>His services</b><span>self-hosted on Linux</span></li>
+          <li><b>A Discord bot</b><span>away-mailbox to his DMs</span></li>
+        </ol>
+      </figure>
+      <span class="tag past">Hobby</span>
+      <h3>Hardware and self-hosting</h3>
+      <p>His own services self-hosted on Linux, a Discord bot whose away-mailbox forwards mentions to his DMs, and plans for a quiet PC build.</p>
+    </article>
+  </div>
+</section>

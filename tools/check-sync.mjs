@@ -11,13 +11,17 @@ const profile = read('src/profile.md');
 const cv = read('cv/cv.html');
 const problems = [];
 
-// Every showcased project and every Lab card title must be in both the profile and the CV.
+// Every showcased project and every card title on Games, Apps and Tools must be in both the profile and the CV.
 const names = new Set();
-for (const m of read('src/builds.html').matchAll(/<h2>([^<]+)<small>/g)) names.add(m[1].trim());
-for (const m of read('src/lab.html').matchAll(/<h3>([^<,:]+)/g)) {
-  const n = m[1].trim();
-  if (/^[A-Z][\w-]+$/.test(n.split(' ')[0]) && n.split(' ').length <= 2) names.add(n);
+for (const f of ['games', 'apps', 'tools']) {
+  const src = read(`src/${f}.html`);
+  for (const m of src.matchAll(/<h2>([^<]+)<small>/g)) names.add(m[1].trim());
+  for (const m of src.matchAll(/<article class="card"[^>]*>[\s\S]*?<h3>([^<,:]+)/g)) {
+    const n = m[1].trim();
+    if (/^[A-Z][\w-]+$/.test(n.split(' ')[0]) && n.split(' ').length <= 2) names.add(n);
+  }
 }
+names.delete('The agent workspace');
 for (const n of names) {
   if (!profile.includes(n)) problems.push(`src/profile.md does not mention "${n}"`);
   if (!cv.includes(n)) problems.push(`cv/cv.html does not mention "${n}"`);

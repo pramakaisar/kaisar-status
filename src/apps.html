@@ -1,0 +1,108 @@
+<section class="sec cat-head">
+  <div class="ch-text">
+    <p class="for">For writers and readers</p>
+    <h1>Apps <span class="jp" aria-hidden="true">アプリ</span></h1>
+    <p class="intro">Software people use to write worlds and talk to models. He has been building writing tools since 2022, and each rebuild fed the next one, from a startup he ran as a teenager to a workspace that AI agents write into.</p>
+  </div>
+  <nav class="keyart" aria-label="On this page">
+    <a href="#infinitevn"><img src="img/builds/infinitevn/01.jpg" width="1280" height="800" alt=""><span><b>InfiniteVN</b>Markdown worlds, agent-written</span></a>
+    <a href="#writing-desktop"><img src="img/builds/writing/01.jpg" width="1280" height="800" alt=""><span><b>writing-desktop</b>Lore web and AI chat</span></a>
+    <a href="#leviathan"><img src="img/builds/leviathan/01.jpg" width="1280" height="800" alt=""><span><b>Leviathan</b>Chat with long-term memory</span></a>
+  </nav>
+</section>
+
+<section class="sec show" id="infinitevn">
+  <div class="show-head">
+    <div><span class="tag past">Oct 2026</span><h2>InfiniteVN<small>A workspace for Markdown worlds</small></h2></div>
+    <p class="show-pitch">A local-first web workspace for Markdown worlds, notes and interactive stories. <strong>Agents author the files.</strong> People explore them through a relationship graph, a file tree and viewers that plugins define.</p>
+  </div>
+  <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="InfiniteVN screenshots">
+    <div class="car-frame">
+      <div class="car-track" tabindex="0" aria-live="polite">
+      <figure class="car-slide"><img src="img/builds/infinitevn/01.jpg" width="1280" height="800" alt="A force-directed graph of characters, locations, scenes and lore in The Lantern Archive"><figcaption><b>01</b>The relationship graph links every character, place and scene in a world.</figcaption></figure>
+      <figure class="car-slide"><img src="img/builds/infinitevn/02.jpg" width="1280" height="800" loading="lazy" alt="The Last Lantern scene in the visual-novel player, a moonlit landscape with dialogue"><figcaption><b>02</b>A scene playing in the visual-novel viewer plugin.</figcaption></figure>
+      <figure class="car-slide"><img src="img/builds/infinitevn/03.jpg" width="1280" height="800" loading="lazy" alt="A character sheet for Elara Venn with occupation, affiliation and connections"><figcaption><b>03</b>The character-sheet viewer plugin.</figcaption></figure>
+      <figure class="car-slide"><img src="img/builds/infinitevn/04.jpg" width="1280" height="800" loading="lazy" alt="A note for Elara Venn with its connections and backlinks"><figcaption><b>04</b>The reader, with connections and backlinks.</figcaption></figure>
+      <figure class="car-slide"><img src="img/builds/infinitevn/05.jpg" width="1280" height="800" loading="lazy" alt="The file list of a world with types and link counts"><figcaption><b>05</b>Every file in the world, with its type and link count.</figcaption></figure>
+      <figure class="car-slide"><img src="img/builds/infinitevn/06.jpg" width="1280" height="800" loading="lazy" alt="A command dialog searching notes for the word lantern"><figcaption><b>06</b>Ctrl+K searches every note.</figcaption></figure>
+      <figure class="car-slide"><img src="img/builds/infinitevn/07.jpg" width="1280" height="800" loading="lazy" alt="The InfiniteVN sign-in screen: A place to build your worlds"><figcaption><b>07</b>Your files stay on your computer.</figcaption></figure>
+      </div>
+      <button type="button" class="car-btn car-prev" aria-label="Previous screenshot">‹</button>
+      <button type="button" class="car-btn car-next" aria-label="Next screenshot">›</button>
+      <span class="car-count" aria-hidden="true"></span>
+    </div>
+    <div class="car-thumbs"><button type="button" aria-label="Screenshot 1"><img src="img/builds/infinitevn/01-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 2"><img src="img/builds/infinitevn/02-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 3"><img src="img/builds/infinitevn/03-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 4"><img src="img/builds/infinitevn/04-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 5"><img src="img/builds/infinitevn/05-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 6"><img src="img/builds/infinitevn/06-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 7"><img src="img/builds/infinitevn/07-t.jpg" width="240" height="150" loading="lazy" alt=""></button></div>
+  </div>
+  <div class="feat">
+    <div><h3>Agents write, people explore</h3><p>Opening a folder writes an AGENTS.md and JSON schemas, so any agent can author notes with stable IDs, types and relationships, and the workspace picks them up live.</p></div>
+    <div><h3>A graph that lays itself out</h3><p>Sigma and Graphology with a ForceAtlas2 layout, coloured by note type, with labels and layout set per world.</p></div>
+    <div><h3>Its own plugin SDK</h3><p>Viewers run in sandboxed iframes and get only the capabilities they declare. Two ship with it, a visual-novel player and a character sheet. One command scaffolds a new one.</p></div>
+    <div><h3>Live, and safe to edit</h3><p>A file watcher streams changes to the browser. CodeMirror editing with revision-checked saves, so two writers never overwrite each other.</p></div>
+    <div><h3>Share a world</h3><p>An owner account, reader accounts and shared projects, on Better Auth and SQLite.</p></div>
+    <div><h3>Architecture with rules</h3><p>React 19 and Vite in front, a Hono companion server behind, and core, protocol and SDK packages kept apart by six dependency rules. Schemas generated from Zod, tests in Vitest and Playwright with axe accessibility checks.</p></div>
+  </div>
+  <div class="stats"><div><strong>~17k</strong><span>lines of TypeScript</span></div><div><strong>2</strong><span>bundled viewer plugins</span></div><div><strong>207</strong><span>notes in its largest example world</span></div><div><strong>6</strong><span>enforced boundary rules</span></div></div>
+  <div class="chips show-more"><span class="chip locked">Source<span>private repo</span></span></div>
+</section>
+<section class="sec show" id="writing-desktop">
+  <div class="show-head">
+    <div><span class="tag past">Jan to Feb 2026 · Tauri and Next.js</span><h2>writing-desktop<small>A Cursor for writers</small></h2></div>
+    <p class="show-pitch">A desktop writing app that understands your world. Characters, places and ideas live as typed entries in a <strong>lore web</strong>, chapters sit beside them, and an AI chat can search the whole manuscript by meaning.</p>
+  </div>
+  <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="writing-desktop screenshots">
+    <div class="car-frame">
+      <div class="car-track" tabindex="0" aria-live="polite">
+        <figure class="car-slide"><img src="img/builds/writing/01.jpg" width="1280" height="800" alt="A force-directed lore web of characters, locations, concepts and chapters, linked by labelled arrows"><figcaption><b>01</b>The lore web. Every character, place, idea and chapter, linked by what they mean to each other.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/writing/02.jpg" width="1280" height="800" loading="lazy" alt="An entry dialog for The Memory Archive with its description"><figcaption><b>02</b>Open any node to read and edit its entry.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/writing/03.jpg" width="1280" height="800" loading="lazy" alt="The properties tab of an entry showing Kept by Elara Venn and Preserves The Remembering Tide"><figcaption><b>03</b>Typed relations. The Memory Archive is kept by Elara and preserves the Remembering Tide.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/writing/04.jpg" width="1280" height="800" loading="lazy" alt="The Schema Manager listing Book, Chapter, Character, Concept, Event and Item schemas"><figcaption><b>04</b>The Schema Manager. Define your own entry types and the relations between them.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/writing/05.jpg" width="1280" height="800" loading="lazy" alt="The chapter editor open on The Last Lantern"><figcaption><b>05</b>Chapters are written in a rich editor beside the lore.</figcaption></figure>
+      </div>
+      <button type="button" class="car-btn car-prev" aria-label="Previous screenshot">‹</button>
+      <button type="button" class="car-btn car-next" aria-label="Next screenshot">›</button>
+      <span class="car-count" aria-hidden="true"></span>
+    </div>
+    <div class="car-thumbs"><button type="button" aria-label="Screenshot 1"><img src="img/builds/writing/01-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 2"><img src="img/builds/writing/02-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 3"><img src="img/builds/writing/03-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 4"><img src="img/builds/writing/04-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 5"><img src="img/builds/writing/05-t.jpg" width="240" height="150" loading="lazy" alt=""></button></div>
+  </div>
+  <div class="feat">
+    <div><h3>A world you can see</h3><p>The lore web draws every entry as a node on a force-directed graph, coloured by type, with relations as labelled arrows. Click a node to open it.</p></div>
+    <div><h3>Your own schemas</h3><p>Books and chapters come built in. Characters, locations, items, events and concepts are schemas you can edit, with typed attributes and two-way relations.</p></div>
+    <div><h3>Search by meaning</h3><p>Entries are chunked and embedded so the assistant can find a scene by what happens in it, and re-indexed when they change.</p></div>
+    <div><h3>An assistant with tools</h3><p>The chat panel calls tools like searchLore and getEntry against your world, through OpenRouter or any OpenAI-compatible model.</p></div>
+    <div><h3>Local and private</h3><p>A Tauri desktop app with SQLite on disk. Your manuscript never leaves your machine unless you send it to a model.</p></div>
+    <div><h3>Specified first</h3><p>31 behaviour-driven feature files with a step linter, written before the code they describe.</p></div>
+  </div>
+  <div class="stats"><div><strong>31</strong><span>feature files</span></div><div><strong>7</strong><span>schemas out of the box</span></div><div><strong>2</strong><span>runtimes, Rust and Next.js</span></div></div>
+  <div class="chips show-more"><span class="chip locked">Source<span>private repo</span></span></div>
+  <p class="fine">Shown with The Lantern Archive, the sample world from InfiniteVN.</p>
+</section>
+
+<section class="sec show" id="leviathan">
+  <div class="show-head">
+    <div><span class="tag math">May to Jun 2025</span><h2>Leviathan<small>A chat that remembers</small></h2></div>
+    <p class="show-pitch">A personal AI chat with <strong>long-term memory</strong>. It remembers what you told it last month, because memory runs as its own service on his GPU.</p>
+  </div>
+  <figure class="art-shot only-wide"><img src="img/builds/leviathan/01.jpg" width="1280" height="800" loading="lazy" alt="Leviathan architecture: a Next.js chat, a FastAPI backend and a GPU memory service, connected left to right"></figure>
+  <figure class="diagram only-narrow" aria-label="Leviathan architecture">
+    <ol class="flow">
+      <li><span class="fl-k">You</span><b>Next.js chat</b><span>Prompt templates, slash commands, multi-user sign-in</span></li>
+      <li><span class="fl-k">API</span><b>FastAPI backend</b><span>Owns the chat history, talks to the models, generated TypeScript client</span></li>
+      <li><span class="fl-k">GPU</span><b>Memory service</b><span>mem0 with local embeddings and vector search, plus a memory viewer</span></li>
+    </ol>
+    <figcaption>Three services. The memory side can be rebuilt without touching the chat.</figcaption>
+  </figure>
+  <div class="chips show-more"><span class="chip locked">Source<span>private repo</span></span></div>
+</section>
+
+<section class="sec tight" id="lineage">
+  <h2 class="group">Writing tools since 2022</h2>
+  <ol class="lineage">
+    <li><time>2022 to 2024</time><b>VeniaAI</b><p>He founded and ran a live AI writing platform in Kuala Lumpur for about two years, as a teenager. RAG over Cohere embeddings and fine-tuned Llama 3.1 models. It led to his job at WyvernChat.</p></li>
+    <li><time>2024</time><b>H.AI</b><p>A multi-character chat with world-lore retrieval on sentence-transformers.</p></li>
+    <li><time>Jul 2024</time><b>First upstream merge</b><p>Memory, author's notes and lorebooks for an open-source AI writing notebook. <a href="https://github.com/3750gustavo/AI-Writing-Notebook-UI/pull/3">The pull request</a></p></li>
+    <li><time>2024 to 2025</time><b>The rebuilds</b><p>A story-writing web app with streaming, per-model presets and Matryoshka RAG, then gradiopad, VelonisAI and FishWrite, then inferpad for a community project.</p></li>
+    <li><time>Jul 2025</time><b>Vexis</b><p>A single-user AI companion on Next.js and a real-time database. Its own design document calls it the seventh iteration of his chat app.</p></li>
+    <li><time>Early 2026</time><b><a href="#writing-desktop">writing-desktop</a></b><p>The desktop app with the lore web.</p></li>
+    <li><time>Oct 2026</time><b><a href="#infinitevn">InfiniteVN</a></b><p>Worlds as Markdown that agents write.</p></li>
+  </ol>
+</section>

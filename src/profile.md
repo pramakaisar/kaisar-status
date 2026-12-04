@@ -41,11 +41,13 @@ Kaisar builds AI systems that ask before they act, and proofs a machine can chec
 
 ## Personality and interests
 
-Worldbuilding as systems design (factions, histories and rules that must stay consistent; he dislikes careless retcons), visual novels and game making, AI art that matches a reference style, anime, Magic Chess, cooking, quiet PC builds, AR and VR, and reading about inflation, yield curves and the rupiah against bitcoin. He self-hosts a "life OS" on Linux with Tailscale and Caddy.
+Worldbuilding as systems design (factions, histories and rules that must stay consistent; he dislikes careless retcons), visual novels and game making, AI art that matches a reference style, anime, Magic Chess, cooking, quiet PC builds, AR and VR, and reading about inflation, yield curves and the rupiah against bitcoin. He self-hosts his own services.
 
 ## Public links to his work
 
-- Builds, with screenshots of Graftwild, Stickwake, InfiniteVN and Bramblewick: https://pramakaisar.github.io/kaisar-status/builds.html
+- Games, with screenshots of Graftwild, Stickwake and Bramblewick: https://pramakaisar.github.io/kaisar-status/games.html
+- Apps, with screenshots of InfiniteVN and writing-desktop, and the Leviathan architecture: https://pramakaisar.github.io/kaisar-status/apps.html
+- Tools, with his OpenCode fork (opencode-kaisar), the agent workspace and his infrastructure: https://pramakaisar.github.io/kaisar-status/tools.html
 - Merged Lean proofs: https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar+is%3Amerged
 - OEIS A036820 proof: https://github.com/lefttosolve2/open-math-agents/pull/133587 (problem page https://lefttosolve.com/p/oeis-a036820)
 - WyvernChat llms.txt he shipped: https://app.wyvern.chat/llms.txt
@@ -86,7 +88,7 @@ Full-stack and AI infrastructure engineer with two years of production work on a
 - Fixed silent field-clearing bugs, race conditions and silent background save failures across the World Editor and character studio.
 - **Wyldfire desktop app:** republishing of deleted lorebooks without export and import; cross-cultural text adaptation and Markdown sanitizing.
 - Reported a tool-call quality issue from a public benchmark to company leadership, with measured and unmeasured claims kept separate.
-- Built a private multi-repo agent workspace for the team's codebases: custom work and QA agent roles, MCP wiring (Linear, GitLab, Context7) and about ten team skills (platform API, merge-request workflow, E2E test handoff, KPI evaluation, stats reporting, test-data seeding, wiki editing, SEO audit).
+- Built a private multi-repo agent workspace for the team's codebases: work, QA and test-engineer agent roles, MCP wiring (Linear, GitLab, Context7) and 16 team skills (platform API, merge-request workflow, E2E test handoff, KPI evaluation, stats reporting, test-data seeding, wiki editing, SEO audit).
 
 **Featherless platform (Oct 2025 to Nov 2026): 157 merge requests, 120 merged, across five repositories**
 
@@ -149,7 +151,6 @@ Full-stack and AI infrastructure engineer with two years of production work on a
 - **Leviathan (2025).** Personal AI chat with long-term memory: Next.js frontend, FastAPI backend with SQLite chat history, a separate GPU-side mem0 memory service for embeddings and vector search, memory viewer, Jinja prompt templates, slash commands, Firebase multi-user auth, OpenAPI-generated TypeScript client, deployed to Cloudflare Pages through GitHub Actions.
 - **Leviathan Core (2025).** OpenAI-compatible multi-provider LLM proxy on LiteLLM (Featherless, Gemini) with request processors for system-prompt injection and prefill, persona agents with mem0 memory, and a Dockerized MCP server.
 - **OpenCode fork (2026).** Patches to an open-source coding agent: a tested reliability patch (stream and timeout retries, provider chunk timeouts, compaction handling for 1M-context models) and project-local agent storage that resolves nested git submodules.
-- **KaisarMonolith Life OS (2026).** Monorepo of his projects with per-domain agent launchers and a design for a lease-based multi-agent job system. Self-hosted on Linux with Bun, MongoDB, Tailscale and Caddy.
 - **Vexis (2025).** Single-user AI companion on Next.js 15, Convex real-time database and Firebase Auth; the seventh iteration of his chat app.
 - Personal AI chat prototype with workflows, slash commands, memory, dynamic state tracking and MCP, built in about a week.
 

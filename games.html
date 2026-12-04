@@ -1,14 +1,45 @@
-<section class="sec page-head">
-  <div class="ph-text">
-    <p class="for">For players and builders</p>
-    <h1>Builds <span class="jp" aria-hidden="true">作品</span></h1>
-    <p class="intro">Four things Kaisar built in late 2026, shown the way they look when you run them. Two fusion games, a browser RPG with real multiplayer, and a workspace where AI agents write whole worlds.</p>
-    <p class="route-jump"><a href="#graftwild">Graftwild</a> · <a href="#stickwake">Stickwake</a> · <a href="#infinitevn">InfiniteVN</a> · <a href="#bramblewick">Bramblewick</a></p>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Games, Kaisar</title>
+<meta name="description" content="Graftwild, Stickwake and Bramblewick: a plant-fusion defense game, an elemental fusion battler built by agents in nine days, and a multiplayer browser RPG, with screenshots.">
+<meta property="og:title" content="Games, Kaisar">
+<meta property="og:description" content="Graftwild, Stickwake and Bramblewick: a plant-fusion defense game, an elemental fusion battler built by agents in nine days, and a multiplayer browser RPG, with screenshots.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e0824">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0824'/%3E%3Cpath d='M9 6v20M9 16l12-10M12 14l10 12' stroke='%23ffb627' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css?v=e0ae75d4">
+<link rel="stylesheet" href="styles.css?v=763fb56e">
+</head>
+<body class="page-games">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="bar-mark" href="./" aria-label="Kaisar, home">カイサル</a>
+  <button type="button" class="copy-ai" data-copy-ai>Copy for AI</button>
+  <nav aria-label="Pages">
+    <a href="./">Home</a>
+    <a href="work.html">Work</a>
+    <a href="games.html" class="on" aria-current="page">Games</a>
+    <a href="apps.html">Apps</a>
+    <a href="tools.html">Tools</a>
+    <a href="proofs.html">Proofs</a>
+    <a href="story.html">About</a>
+  </nav>
+</header>
+<main id="main">
+<section class="sec cat-head">
+  <div class="ch-text">
+    <p class="for">For players</p>
+    <h1>Games <span class="jp" aria-hidden="true">遊び</span></h1>
+    <p class="intro">Three games you can actually play, shown the way they look when they run. A plant-fusion defense game with 200 fusions, a neon street battler that agents built in nine days, and a cozy RPG with real multiplayer.</p>
   </div>
-  <figure class="plate">
-    <img src="img/art/foxfire.jpg" width="900" height="1398" alt="Glowing foxes gather under a bare tree at night, a Hiroshige woodblock print recoloured in violet and amber" style="object-position: 50% 30%">
-    <figcaption>Utagawa Hiroshige, New Year's Eve Foxfires at the Changing Tree, Ōji, around 1857. The Met, public domain, recoloured.</figcaption>
-  </figure>
+  <nav class="keyart" aria-label="On this page">
+    <a href="#graftwild"><img src="img/builds/graftwild/02.jpg" width="1280" height="800" alt=""><span><b>Graftwild</b>Plant-fusion lane defense</span></a>
+    <a href="#stickwake"><img src="img/builds/stickwake/03.jpg" width="1280" height="800" alt=""><span><b>Stickwake</b>Elemental fusion battler</span></a>
+    <a href="#bramblewick"><img src="img/builds/bramblewick/01.jpg" width="1280" height="800" alt=""><span><b>Bramblewick</b>Multiplayer browser RPG</span></a>
+  </nav>
 </section>
 
 <section class="sec show" id="graftwild">
@@ -79,39 +110,6 @@
   <div class="stats"><div><strong>14</strong><span>fusions</span></div><div><strong>24</strong><span>campaign stages</span></div><div><strong>9</strong><span>days to build</span></div><div><strong>120k+</strong><span>lines of TypeScript</span></div><div><strong>200+</strong><span>test files</span></div></div>
   <div class="chips show-more"><span class="chip locked">Source<span>private repo</span></span></div>
 </section>
-<section class="sec show" id="infinitevn">
-  <div class="show-head">
-    <div><span class="tag past">Oct 2026</span><h2>InfiniteVN<small>A workspace for Markdown worlds</small></h2></div>
-    <p class="show-pitch">A local-first web workspace for Markdown worlds, notes and interactive stories. <strong>Agents author the files.</strong> People explore them through a relationship graph, a file tree and viewers that plugins define.</p>
-  </div>
-  <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="InfiniteVN screenshots">
-    <div class="car-frame">
-      <div class="car-track" tabindex="0" aria-live="polite">
-      <figure class="car-slide"><img src="img/builds/infinitevn/01.jpg" width="1280" height="800" alt="A force-directed graph of characters, locations, scenes and lore in The Lantern Archive"><figcaption><b>01</b>The relationship graph links every character, place and scene in a world.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/infinitevn/02.jpg" width="1280" height="800" loading="lazy" alt="The Last Lantern scene in the visual-novel player, a moonlit landscape with dialogue"><figcaption><b>02</b>A scene playing in the visual-novel viewer plugin.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/infinitevn/03.jpg" width="1280" height="800" loading="lazy" alt="A character sheet for Elara Venn with occupation, affiliation and connections"><figcaption><b>03</b>The character-sheet viewer plugin.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/infinitevn/04.jpg" width="1280" height="800" loading="lazy" alt="A note for Elara Venn with its connections and backlinks"><figcaption><b>04</b>The reader, with connections and backlinks.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/infinitevn/05.jpg" width="1280" height="800" loading="lazy" alt="The file list of a world with types and link counts"><figcaption><b>05</b>Every file in the world, with its type and link count.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/infinitevn/06.jpg" width="1280" height="800" loading="lazy" alt="A command dialog searching notes for the word lantern"><figcaption><b>06</b>Ctrl+K searches every note.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/infinitevn/07.jpg" width="1280" height="800" loading="lazy" alt="The InfiniteVN sign-in screen: A place to build your worlds"><figcaption><b>07</b>Your files stay on your computer.</figcaption></figure>
-      </div>
-      <button type="button" class="car-btn car-prev" aria-label="Previous screenshot">‹</button>
-      <button type="button" class="car-btn car-next" aria-label="Next screenshot">›</button>
-      <span class="car-count" aria-hidden="true"></span>
-    </div>
-    <div class="car-thumbs"><button type="button" aria-label="Screenshot 1"><img src="img/builds/infinitevn/01-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 2"><img src="img/builds/infinitevn/02-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 3"><img src="img/builds/infinitevn/03-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 4"><img src="img/builds/infinitevn/04-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 5"><img src="img/builds/infinitevn/05-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 6"><img src="img/builds/infinitevn/06-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 7"><img src="img/builds/infinitevn/07-t.jpg" width="240" height="150" loading="lazy" alt=""></button></div>
-  </div>
-  <div class="feat">
-    <div><h3>Agents write, people explore</h3><p>Opening a folder writes an AGENTS.md and JSON schemas, so any agent can author notes with stable IDs, types and relationships, and the workspace picks them up live.</p></div>
-    <div><h3>A graph that lays itself out</h3><p>Sigma and Graphology with a ForceAtlas2 layout, coloured by note type, with labels and layout set per world.</p></div>
-    <div><h3>Its own plugin SDK</h3><p>Viewers run in sandboxed iframes and get only the capabilities they declare. Two ship with it, a visual-novel player and a character sheet. One command scaffolds a new one.</p></div>
-    <div><h3>Live, and safe to edit</h3><p>A file watcher streams changes to the browser. CodeMirror editing with revision-checked saves, so two writers never overwrite each other.</p></div>
-    <div><h3>Share a world</h3><p>An owner account, reader accounts and shared projects, on Better Auth and SQLite.</p></div>
-    <div><h3>Architecture with rules</h3><p>React 19 and Vite in front, a Hono companion server behind, and core, protocol and SDK packages kept apart by six dependency rules. Schemas generated from Zod, tests in Vitest and Playwright with axe accessibility checks.</p></div>
-  </div>
-  <div class="stats"><div><strong>~17k</strong><span>lines of TypeScript</span></div><div><strong>2</strong><span>bundled viewer plugins</span></div><div><strong>207</strong><span>notes in its largest example world</span></div><div><strong>6</strong><span>enforced boundary rules</span></div></div>
-  <div class="chips show-more"><span class="chip locked">Source<span>private repo</span></span></div>
-</section>
 <section class="sec show" id="bramblewick">
   <div class="show-head">
     <div><span class="tag past">Hobby · RPGJS</span><h2>Bramblewick<small>The lantern keeper</small></h2></div>
@@ -120,20 +118,23 @@
   <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Bramblewick screenshots">
     <div class="car-frame">
       <div class="car-track" tabindex="0" aria-live="polite">
-      <figure class="car-slide"><img src="img/builds/bramblewick/01.jpg" width="1280" height="800" alt="A painted village square with a fountain, cottages and three party members"><figcaption><b>01</b>The village square, shared with other players.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/bramblewick/02.jpg" width="1280" height="800" loading="lazy" alt="A crystal cave arena with eight creatures and the party skill bar"><figcaption><b>02</b>Lanternroot Hollow, cavern wave 2 of 3.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/bramblewick/03.jpg" width="1280" height="800" loading="lazy" alt="A dialogue box with Mira in the village"><figcaption><b>03</b>Mira's letter starts the quest.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/bramblewick/04.jpg" width="1280" height="800" loading="lazy" alt="The cave boss fight with crystal effects"><figcaption><b>04</b>The Prism Warden's second phase.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/bramblewick/05.jpg" width="1280" height="800" loading="lazy" alt="Elowen casting the Kindle spell in the village"><figcaption><b>05</b>Casting Kindle.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/bramblewick/06.jpg" width="1280" height="800" loading="lazy" alt="The art journal showing Elowen&#x27;s expressions"><figcaption><b>06</b>The art journal.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/bramblewick/07.jpg" width="1280" height="800" loading="lazy" alt="The cave after victory"><figcaption><b>07</b>Lanternroot Hollow, cleared.</figcaption></figure>
-      <figure class="car-slide"><img src="img/builds/bramblewick/08.jpg" width="1280" height="800" loading="lazy" alt="The welcome screen with avatar creation"><figcaption><b>08</b>Hair, skin and outfit dyes at character creation.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/bramblewick/01.jpg" width="1280" height="800" alt="A painted village square with a fountain, cottages and three party members"><figcaption><b>01</b>The village square, shared with other players.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/bramblewick/02.jpg" width="1280" height="800" loading="lazy" alt="A crystal cave arena with eight creatures and the party skill bar"><figcaption><b>02</b>Lanternroot Hollow, cavern wave 2 of 3.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/bramblewick/03.jpg" width="1280" height="800" loading="lazy" alt="A dialogue box with Mira in the village"><figcaption><b>03</b>Mira's letter starts the quest.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/bramblewick/04.jpg" width="1280" height="800" loading="lazy" alt="The cave boss fight with crystal effects"><figcaption><b>04</b>The Prism Warden's second phase.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/bramblewick/05.jpg" width="1280" height="800" loading="lazy" alt="Elowen casting the Kindle spell in the village"><figcaption><b>05</b>Casting Kindle.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/bramblewick/06.jpg" width="1280" height="800" loading="lazy" alt="The art journal showing Elowen&#x27;s expressions"><figcaption><b>06</b>The art journal.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/bramblewick/07.jpg" width="1280" height="800" loading="lazy" alt="The cave after victory"><figcaption><b>07</b>Lanternroot Hollow, cleared.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/bramblewick/08.jpg" width="1280" height="800" loading="lazy" alt="The welcome screen with avatar creation"><figcaption><b>08</b>Hair, skin and outfit dyes at character creation.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/bramblewick/09.jpg" width="1280" height="800" loading="lazy" alt="Two players facing off in the Bramble Ring, a painted forest arena"><figcaption><b>09</b>A duel in the Bramble Ring between two real players.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/bramblewick/10.jpg" width="1280" height="800" loading="lazy" alt="Two players in a 2v2 team match in the Bramble Ring"><figcaption><b>10</b>Team fights, 2v2, with the server keeping score.</figcaption></figure>
+        <figure class="car-slide"><img src="img/builds/bramblewick/11.jpg" width="1280" height="800" loading="lazy" alt="The village square with several player characters walking around"><figcaption><b>11</b>The shared village, with other players walking through.</figcaption></figure>
       </div>
       <button type="button" class="car-btn car-prev" aria-label="Previous screenshot">‹</button>
       <button type="button" class="car-btn car-next" aria-label="Next screenshot">›</button>
       <span class="car-count" aria-hidden="true"></span>
     </div>
-    <div class="car-thumbs"><button type="button" aria-label="Screenshot 1"><img src="img/builds/bramblewick/01-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 2"><img src="img/builds/bramblewick/02-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 3"><img src="img/builds/bramblewick/03-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 4"><img src="img/builds/bramblewick/04-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 5"><img src="img/builds/bramblewick/05-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 6"><img src="img/builds/bramblewick/06-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 7"><img src="img/builds/bramblewick/07-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 8"><img src="img/builds/bramblewick/08-t.jpg" width="240" height="150" loading="lazy" alt=""></button></div>
+    <div class="car-thumbs"><button type="button" aria-label="Screenshot 1"><img src="img/builds/bramblewick/01-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 2"><img src="img/builds/bramblewick/02-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 3"><img src="img/builds/bramblewick/03-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 4"><img src="img/builds/bramblewick/04-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 5"><img src="img/builds/bramblewick/05-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 6"><img src="img/builds/bramblewick/06-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 7"><img src="img/builds/bramblewick/07-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 8"><img src="img/builds/bramblewick/08-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 9"><img src="img/builds/bramblewick/09-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 10"><img src="img/builds/bramblewick/10-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 11"><img src="img/builds/bramblewick/11-t.jpg" width="240" height="150" loading="lazy" alt=""></button></div>
   </div>
   <div class="feat">
     <div><h3>A cozy quest</h3><p>Four chapters, from A letter from Mira to An evening star. Find sunspore blossoms, earn an amber charm and light the village lantern with Kindle.</p></div>
@@ -145,3 +146,23 @@
   <div class="stats"><div><strong>~43k</strong><span>lines</span></div><div><strong>3</strong><span>party members</span></div><div><strong>4</strong><span>multiplayer modes</span></div></div>
   <div class="chips show-more"><span class="chip locked">Source<span>not public</span></span></div>
 </section>
+
+<footer class="end" id="contact">
+  <img class="end-art" src="img/art/fuji.jpg" width="1800" height="1214" loading="lazy" alt="">
+  <div class="end-inner">
+    <p class="end-kanji" aria-hidden="true">連絡</p>
+    <h2>Find Kaisar</h2>
+    <p>The code is on GitHub. Messages go through LinkedIn. Indonesian, English or Japanese all work.</p>
+    <div class="links">
+      <a href="https://github.com/pramakaisar" rel="me noopener">GitHub<span>pramakaisar</span></a>
+      <a href="https://www.linkedin.com/in/kaisar-tech" rel="me noopener">LinkedIn<span>kaisar-tech</span></a>
+      <a href="cv/Prama-Kaisar-Suryadana-CV.pdf" download>CV<span>PDF</span></a>
+    </div>
+    <p class="foot">Last saved Dec 5, 2026, South Jakarta. Proof counts refresh weekly from the public repo. Don't trust this page either: <a href="https://github.com/pramakaisar/kaisar-status">read its source</a>.</p>
+    <p class="foot"><a href="skills.html">Skill tree</a> · <a href="credits.html">Art and asset credits</a></p>
+  </div>
+</footer>
+</main>
+<script src="main.js?v=033ff40f" defer></script>
+</body>
+</html>

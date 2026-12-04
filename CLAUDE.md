@@ -17,7 +17,7 @@ npm run build   # pages + kaisar.md + llms.txt, fonts, and the sync check
 npm run cv      # regenerate the PDF from cv/cv.html
 ```
 
-`node build.mjs` ends with `tools/check-sync.mjs`, which warns if a project on the Builds or Lab page is missing from the profile or the CV, if the CV's headline numbers differ from `data.json`, or if the PDF is older than `cv.html`. Treat any warning as unfinished work.
+`node build.mjs` ends with `tools/check-sync.mjs`, which warns if a project shown on the Games, Apps or Tools pages is missing from the profile or the CV, if the CV's headline numbers differ from `data.json`, or if the PDF is older than `cv.html`. Treat any warning as unfinished work.
 
 The CV has no `{{placeholders}}`: numbers there are typed by hand, so update them when `data.json` changes.
 
