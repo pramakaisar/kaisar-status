@@ -45,6 +45,7 @@ Worldbuilding as systems design (factions, histories and rules that must stay co
 
 ## Public links to his work
 
+- "Survive and thrive", a one-minute film about building through the AI years: https://pramakaisar.github.io/kaisar-status/story.html#survive
 - Games, with screenshots of Graftwild, Stickwake and Bramblewick: https://pramakaisar.github.io/kaisar-status/games.html
 - Apps, with screenshots of InfiniteVN and writing-desktop, and the Leviathan architecture: https://pramakaisar.github.io/kaisar-status/apps.html
 - Tools, with his OpenCode fork (opencode-kaisar), the agent workspace and his infrastructure: https://pramakaisar.github.io/kaisar-status/tools.html
