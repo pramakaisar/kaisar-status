@@ -207,7 +207,23 @@
 </section>
 
 <section class="sec tight">
-  <h2 class="group" id="featherless">Featherless, Oct 2025 to Nov 2026</h2>
+  <h2 class="group" id="featherless">Featherless, Oct 2025 to Dec 2026</h2>
+
+  <article class="win case" id="evals">
+    <div class="case-text">
+      <span class="tag ship">Evals</span>
+      <h3>An in-house tool-call eval runner</h3>
+      <p class="lead">A runner inside the platform's admin app that scores how well a hosted model calls tools, and a daily job that watches the scores.</p>
+      <ul class="did">
+        <li>Runs a 187-case public tool-calling benchmark against a model, started per model from the admin app.</li>
+        <li>Every failed case comes back with the reason it failed.</li>
+        <li>A daily job alerts the team when a model's score drops.</li>
+      </ul>
+      <div class="chips">
+        <span class="chip locked">Source<span>private GitLab</span></span>
+      </div>
+    </div>
+  </article>
 
   <article class="win case">
     <div class="case-text">

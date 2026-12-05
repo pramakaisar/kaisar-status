@@ -89,6 +89,7 @@ Full-stack and AI infrastructure engineer with two years of production work on a
 - Fixed silent field-clearing bugs, race conditions and silent background save failures across the World Editor and character studio.
 - **Wyldfire desktop app:** republishing of deleted lorebooks without export and import; cross-cultural text adaptation and Markdown sanitizing.
 - Reported a tool-call quality issue from a public benchmark to company leadership, with measured and unmeasured claims kept separate.
+- **Model evals:** built an in-house tool-call eval runner for the inference platform. It runs a 187-case public benchmark per model from the admin app and gives the failure reason for every failed case, and a daily job alerts when a model's score drops.
 - Built a private multi-repo agent workspace for the team's codebases: work, QA and test-engineer agent roles, MCP wiring (Linear, GitLab, Context7) and 16 team skills (platform API, merge-request workflow, E2E test handoff, KPI evaluation, stats reporting, test-data seeding, wiki editing, SEO audit).
 
 **Featherless platform (Oct 2025 to Nov 2026): 157 merge requests, 120 merged, across five repositories**
