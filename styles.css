@@ -468,3 +468,5 @@ a.chip:hover span, a.chip:focus-visible span { color: #1a1040; }
 .film { margin: 0; }
 .film video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; background: #080418; border: 1px solid var(--line); outline: 1px solid rgba(255, 176, 46, .55); outline-offset: 6px; }
 .film figcaption { margin-top: 16px; font: 400 .95rem var(--pixel); color: var(--muted); }
+.film.clip-film { margin-bottom: 30px; }
+.film.clip-film video { aspect-ratio: 16 / 10; }
