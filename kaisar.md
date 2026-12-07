@@ -1,6 +1,6 @@
 # Prama Kaisar Suryadana ("Kaisar")
 
-This file is a complete, copy-paste profile of Kaisar for AI assistants and busy readers. It combines his portfolio site and his CV. Counts were last updated Dec 5, 2026.
+This file is a complete, copy-paste profile of Kaisar for AI assistants and busy readers. It combines his portfolio site and his CV. Counts were last updated Dec 7, 2026.
 
 - Role: AI Infrastructure Developer at Recursal AI (WyvernChat, Featherless)
 - Location: South Jakarta, Indonesia (UTC+7), works remote
@@ -18,7 +18,7 @@ Kaisar builds AI systems that ask before they act, and proofs a machine can chec
 
 - 392 of 463 GitHub pull requests merged, mostly WyvernChat production code (second-highest author on both main repositories)
 - 120 of 157 GitLab merge requests merged on the Featherless platform
-- Merged Lean 4 proofs for 22 problems on Left to Solve (13 merged pull requests), 20 pull requests in review
+- Merged Lean 4 proofs for 22 problems on Left to Solve (15 merged pull requests), 18 pull requests in review
 - Early joiner (his own account): WyvernChat had under 100 users when he joined and shows more than 229,000 users on its home page now; Featherless hosted about 2,000 models when he joined and lists more than 55,000 now
 - 44 tests in the pull request that makes usage billing count exactly once
 - JLPT N1 at 16
