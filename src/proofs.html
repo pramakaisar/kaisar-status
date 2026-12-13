@@ -1,0 +1,249 @@
+<section class="sec page-head">
+  <div class="ph-text">
+    <p class="for">For mathematicians</p>
+    <h1>Proofs <span class="jp" aria-hidden="true">証明</span></h1>
+    <p class="intro">Kaisar has machine-checked results for {{lean_problems}} math problems, and OEIS, the standard reference database of integer sequences, now cites his proof of conjectures Clark Kimberling made in 2007. The proofs are written in Lean, a program that checks every step of a mathematical proof. They are published on <a href="https://lefttosolve.com/">Left to Solve</a>, a public registry of math problems that accepts a proof only when a computer has verified it.</p>
+    <p class="intro">Nine of the problems come from <a href="https://oeis.org/">OEIS</a>. Sixteen come from <a href="https://mathoverflow.net/">MathOverflow</a>, the question site research mathematicians use. Twelve proof submissions were accepted in a single day.</p>
+    <aside class="note">
+      <h2>How it works</h2>
+      <p>He picks the problem, finds the prior work, directs AI agents to write the proof in Lean and reviews the argument. Nothing merges until Lean accepts every line.</p>
+    </aside>
+    <div class="tally">
+      <div class="tally-cell"><strong>{{lean_problems}}</strong><p>problems settled</p></div>
+      <div class="tally-cell"><strong>20</strong><p>proofs</p></div>
+      <div class="tally-cell"><strong>5</strong><p>counterexamples</p></div>
+    </div>
+  </div>
+  <figure class="plate">
+    <img src="img/art/storm.jpg" width="1400" height="929" alt="Lightning under Mount Fuji, a Hokusai woodblock print recoloured in violet and amber" style="object-position: 78% 50%">
+  </figure>
+</section>
+
+<section class="sec tight">
+  <h2 class="group">Lead results</h2>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag math">Paper · OEIS A120862</span>
+      <h3>A proof of Kimberling's dispersion conjectures for the equation (j+k+1)² − 4k = Qn², Q ≡ 1 (mod 4)</h3>
+      <p class="lead">OEIS A120862 now cites his Lean proof and adopts his correction to Kimberling's 2007 paper. Kaisar is the sole author of the paper, which proves conjectures Clark Kimberling made in 2007 for a whole family of number arrays.</p>
+      <ul class="did">
+        <li>Covers every nonsquare Q ≡ 1 (mod 4). The case Q = 13 is the array in OEIS A120862.</li>
+        <li>Every positive integer appears exactly once in each array, so the array is a dispersion.</li>
+        <li>The correction replaces the coefficient 2u with u in the recurrence Kimberling printed for this family.</li>
+        <li>The whole result is one Lean theorem that anyone can re-check from the public repository.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://github.com/pramakaisar/kimberling-dispersion-lean">Paper and Lean proof<span>github.com/pramakaisar</span></a>
+        <a class="chip" href="https://oeis.org/A120862">Sequence<span>oeis.org/A120862</span></a>
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/144187">Merged pull request<span>open-math-agents #144187</span></a>
+        <a class="chip" href="https://lefttosolve.com/p/oeis-a120862">Problem page<span>lefttosolve.com</span></a>
+      </div>
+    </div>
+  </article>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag math">OEIS A005685</span>
+      <h3>Plouffe's generating function for Twopins</h3>
+      <p class="lead">A machine-checked Lean proof of the generating function Simon Plouffe conjectured in 1992. It counts the positions in Twopins, a game studied by the mathematician R. K. Guy.</p>
+      <ul class="did">
+        <li>A six-state transfer automaton gives the recurrence for all positions.</li>
+        <li>A half-word description handles the palindromes, and orbit counting handles reflection.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/135311">Merged pull request<span>open-math-agents #135311</span></a>
+        <a class="chip" href="https://lefttosolve.com/p/oeis-a005685">Problem page<span>lefttosolve.com</span></a>
+        <a class="chip" href="https://oeis.org/A005685">Sequence<span>oeis.org/A005685</span></a>
+      </div>
+    </div>
+    <figure class="shot">
+      <a href="https://lefttosolve.com/p/oeis-a005685"><img src="img/lts.jpg" width="1200" height="830" loading="lazy" alt="The Left to Solve page for A005685, showing the Lean statement and the credit to pramakaisar"></a>
+      <figcaption>The problem page, with the exact Lean statement and the credit.</figcaption>
+    </figure>
+  </article>
+</section>
+
+<section class="sec tight">
+  <h2 class="group">More OEIS sequences</h2>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag math">OEIS A036820</span>
+      <h3>Omar E. Pol's recurrence for restricted partitions</h3>
+      <p class="lead">A machine-checked Lean proof of a recurrence Omar E. Pol conjectured in the OEIS. The number of partitions with no part congruent to 2 or 3 mod 5 satisfies a signed recurrence over the generalized heptagonal numbers, and that recurrence determines the sequence.</p>
+      <ul class="did">
+        <li>The recurrence is the Jacobi triple product at modulus 5, proved from scratch in truncated form.</li>
+        <li>Built up from Gaussian binomials, the q-binomial theorem and the finite triple product.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/133587">Merged pull request<span>open-math-agents #133587</span></a>
+        <a class="chip" href="https://lefttosolve.com/p/oeis-a036820">Problem page<span>lefttosolve.com</span></a>
+        <a class="chip" href="https://oeis.org/A036820">Sequence<span>oeis.org/A036820</span></a>
+      </div>
+    </div>
+    <figure class="lean">
+      <figcaption>oeis-a036820.lean</figcaption>
+      <pre><code><span class="cm">/-- Allowed parts: residues 0, 1, 4 mod 5. -/</span>
+<b>def</b> allowed (i : ℕ) : Prop :=
+  i % 5 = 0 ∨ i % 5 = 1 ∨ i % 5 = 4
+
+<span class="cm">/-- Truncated Euler-type denominator. -/</span>
+<b>noncomputable def</b> den (M : ℕ) : PowerSeries ℤ :=
+  ∏ i ∈ (Finset.Icc 1 M).filter allowed, (1 - X ^ i)
+
+<b>theorem</b> OMA.solution :
+    type_of% @OMA.S_oeis_a036820.main := <b>by</b>
+  <b>have</b> h1 : ∀ n, 1 ≤ n → (a n : ℤ) = rowSum n := …
+  refine ⟨h1, ?_⟩
+  …</code></pre>
+      <p class="lean-ok">Lean accepted every line.</p>
+    </figure>
+  </article>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag math">OEIS A182839</span>
+      <h3>Omar E. Pol's toothpick conjecture</h3>
+      <p class="lead">Proves the conjectured link between the H-toothpick structure grown in one quadrant and the one grown on the full hexagonal net. Four times the quadrant's growth at stage n is the full plane's growth at stage n + 1, plus twice the parity of n.</p>
+      <ul class="did">
+        <li>A symmetry invariant shows the quadrant structure is the full one restricted to the quadrant.</li>
+        <li>A light-cone and parity argument counts the edges crossing the boundary strip.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/174261">Merged pull request<span>open-math-agents #174261</span></a>
+        <a class="chip" href="https://lefttosolve.com/p/oeis-a182839">Problem page<span>lefttosolve.com</span></a>
+      </div>
+    </div>
+    <div class="case-text">
+      <span class="tag math">OEIS A121255</span>
+      <h3>10-circuits in a naphthalene strip</h3>
+      <p class="lead">Proves the recurrence, the generating function and the closed form c(n) = 4n·F(2n − 2) for the number of conjugated 10-circuits in a periodic naphthalene strip, with F the Fibonacci numbers.</p>
+      <ul class="did">
+        <li>Closed walks become a transfer recurrence on start state, end state and cost.</li>
+        <li>48 sequences get Fibonacci closed forms in one simultaneous induction.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://github.com/lefttosolve2/open-math-agents/pull/174261">Merged pull request<span>open-math-agents #174261</span></a>
+        <a class="chip" href="https://lefttosolve.com/p/oeis-a121255">Problem page<span>lefttosolve.com</span></a>
+      </div>
+    </div>
+  </article>
+
+  <table class="ledger proofs" style="margin-top: 28px">
+    <thead><tr><th scope="col">Problem</th><th scope="col">What was settled</th><th scope="col">Kind</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/oeis-a179772">oeis-a179772</a></td>
+        <td>Every integer from 167 onward appears in the sequence, as its OEIS entry conjectures.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/185065">#185065</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/oeis-a279392">oeis-a279392</a></td>
+        <td>For the primes p ≡ 1 mod 4 in this sequence, the p-defect of the congruence y² ≡ x³ + 4x (mod p) is positive whenever it is nonzero.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/182284">#182284</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/oeis-a281183">oeis-a281183</a></td>
+        <td>The sequence, taken modulo any positive integer k, is eventually periodic with period dividing φ(k)².</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/oeis-a281184">oeis-a281184</a></td>
+        <td>The same periodicity for the companion sequence.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="sec tight">
+  <h2 class="group">MathOverflow questions</h2>
+  <p class="sub">Sixteen statements taken from MathOverflow questions and answers. Eleven are proved. Five are false, and each of those has a machine-checked counterexample.</p>
+
+  <table class="ledger proofs">
+    <thead><tr><th scope="col">Problem</th><th scope="col">What was settled</th><th scope="col">Kind</th></tr></thead>
+    <tbody>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-146572">mo-146572</a></td>
+        <td>For all positive integers n and a, n divides φ(aⁿ − 1). Proved by the order of a in the unit group mod aⁿ − 1.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/136088">#136088</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-460672">mo-460672</a></td>
+        <td>The Eisenstein series E₆ is not an eta quotient, because it vanishes at i and the Dedekind eta function never vanishes on the upper half plane.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/137809">#137809</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-445333">mo-445333</a></td>
+        <td>The explicit formula for the almost complex structure determined by a Beltrami coefficient μ.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/137831">#137831</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-332314">mo-332314</a></td>
+        <td>A counting bound from a question on primes close to the next prime. The number of gaps of size at most y is at most y times the sum of the reciprocals of the gaps.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/136830">#136830</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-232949">mo-232949</a></td>
+        <td>In an integral domain two nonzero principal ideals always meet outside zero, and in a commutative ring that property holds exactly when the zero ideal is meet-irreducible.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-319719">mo-319719</a></td>
+        <td>For a fixed rational c, at most one k satisfies H<sub>k</sub> = c/(k + 1), where H<sub>k</sub> is the k-th harmonic number.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-284826">mo-284826</a></td>
+        <td>The characteristic polynomial of the zero-diagonal 3-by-3 Hermitian matrix in the question is one explicit cubic, for all complex entries.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-275343">mo-275343</a></td>
+        <td>A square integer matrix whose column sums are all even never has determinant 1 or −1.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-335696">mo-335696</a></td>
+        <td>A line meets a circle in at most two points, so at most two lattice points lie on both.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-421717">mo-421717</a></td>
+        <td>A monic quadratic with coefficients 0 or 1 is irreducible over the rationals exactly when its constant term is 1.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-432133">mo-432133</a></td>
+        <td>In two dimensions over the field with two elements, every vector is a sum of at most two elements of a blocking set.</td>
+        <td>Proof. <a href="https://github.com/lefttosolve2/open-math-agents/pull/174261">#174261</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-185157">mo-185157</a></td>
+        <td>A bound on the largest atom of a sum of independent integer random variables, asserted in an answer, is false.</td>
+        <td>Counterexample. <a href="https://github.com/lefttosolve2/open-math-agents/pull/136501">#136501</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-296640">mo-296640</a></td>
+        <td>The claim that every probability mass function on subsets extends to a continuous density on the simplex with prescribed values at face centroids is false.</td>
+        <td>Counterexample. <a href="https://github.com/lefttosolve2/open-math-agents/pull/136939">#136939</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-362948">mo-362948</a></td>
+        <td>The claim that every linear map preserving the Plücker quadric over the reals is a scalar multiple of one preserving the form itself is false.</td>
+        <td>Counterexample. <a href="https://github.com/lefttosolve2/open-math-agents/pull/137056">#137056</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-416529">mo-416529</a></td>
+        <td>The claim that two sampling algorithms with the same success guarantees must have equal mean outputs is false.</td>
+        <td>Counterexample. <a href="https://github.com/lefttosolve2/open-math-agents/pull/137773">#137773</a></td>
+      </tr>
+      <tr>
+        <td class="n"><a href="https://lefttosolve.com/p/mo-455092">mo-455092</a></td>
+        <td>The claim that the elements conjugate to a in a topological group are always in bijection with a subgroup is false.</td>
+        <td>Counterexample. <a href="https://github.com/lefttosolve2/open-math-agents/pull/137741">#137741</a></td>
+      </tr>
+    </tbody>
+  </table>
+</section>

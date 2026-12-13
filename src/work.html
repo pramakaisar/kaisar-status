@@ -1,0 +1,208 @@
+<section class="sec page-head">
+  <div class="ph-text">
+    <p class="for">For engineering teams</p>
+    <h1>Work <span class="jp" aria-hidden="true">仕事</span></h1>
+    <p class="intro">Kaisar has the second most merged code on both of WyvernChat's main codebases. <a href="https://app.wyvern.chat/">WyvernChat</a> is an AI chat app that grew from under 100 users to 229,000 while he worked on it. He also builds <a href="https://featherless.ai/">Featherless</a>, an AI inference platform hosting 55,000+ open models. Recursal AI is the company behind both.</p>
+    <p class="intro">He founded VeniaAI, an AI writing platform, as a teenager. His work on VeniaAI got him noticed on Discord and hired at WyvernChat. Alongside the features below, he handled user support and fixed the bugs users reported.</p>
+    <div class="tally">
+      <div class="tally-cell"><strong>{{gh_merged}}</strong><p>GitHub pull requests merged</p></div>
+      <div class="tally-cell"><strong>{{gl_merged}}</strong><p>GitLab merge requests merged</p></div>
+    </div>
+  </div>
+  <figure class="plate">
+    <img src="img/art/shower.jpg" width="900" height="1456" alt="Travellers cross a wooden bridge in heavy rain, a Hiroshige woodblock print recoloured so the bridge glows amber">
+  </figure>
+</section>
+
+<section class="sec tight">
+  <h2 class="group">Recursal AI (Featherless and WyvernChat), Oct 2025 to present</h2>
+  <p class="sub">The WyvernChat work comes first, then Featherless.</p>
+  <div class="carousel-wrap">
+  <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="WyvernChat screenshots">
+    <div class="car-frame">
+      <div class="car-track" tabindex="0" aria-live="polite">
+        <figure class="car-slide"><img src="img/work/wyvern/01.jpg" width="1280" height="800" alt="The WyvernChat home page, showing more than 229,000 users"><figcaption><b>01</b>The live home page. More than 229,000 users, up from under 100 when he joined.</figcaption></figure>
+        <figure class="car-slide"><img src="img/work/wyvern/02.jpg" width="782" height="489" loading="lazy" alt="The WyvernWiki page for the AI Assistant, Bob, explaining free and paid access"><figcaption><b>02</b>Bob, the AI assistant he built, on WyvernChat's public wiki.</figcaption></figure>
+        <figure class="car-slide"><img src="img/work/wyvern/03.jpg" width="1280" height="800" loading="lazy" alt="The Plans page comparing Supporter, Premium and Flex plans"><figcaption><b>03</b>The Plans page. He built the usage billing behind the pay-as-you-go plan.</figcaption></figure>
+      </div>
+      <button type="button" class="car-btn car-prev" aria-label="Previous screenshot">‹</button>
+      <button type="button" class="car-btn car-next" aria-label="Next screenshot">›</button>
+      <span class="car-count" aria-hidden="true"></span>
+    </div>
+    <div class="car-thumbs"><button type="button" aria-label="Screenshot 1"><img src="img/work/wyvern/01-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 2"><img src="img/work/wyvern/02-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 3"><img src="img/work/wyvern/03-t.jpg" width="240" height="150" loading="lazy" alt=""></button></div>
+  </div>
+  </div>
+
+  <article class="win case" id="bob">
+    <div class="case-text">
+      <span class="tag ship">Agents</span>
+      <h3>Bob, an AI assistant that asks before it changes anything</h3>
+      <p class="lead">Bob is WyvernChat's built-in AI assistant. It can edit your characters and worlds, and it shows you the exact change for approval first.</p>
+      <ul class="did">
+        <li>Built it for the character editor and the world editor, then for chat.</li>
+        <li>Gave it tools to search the help wiki and the public character library.</li>
+        <li>Made Bob's replies reliable in long conversations.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://app.wyvern.chat/">Live product<span>app.wyvern.chat</span></a>
+      </div>
+    </div>
+    <div class="case-side">
+      <div class="diff" id="diff">
+        <div class="diff-file">Bob wants to edit a wiki entry</div>
+        <pre><span class="del">- Ilsa commands the airship Gale.</span>
+<span class="add">+ Ilsa commands the airship Gale and owes the guild a debt.</span></pre>
+        <div class="diff-act">
+          <button type="button" data-verdict="approve">Approve write</button>
+          <button type="button" data-verdict="reject">Reject</button>
+          <span class="diff-out" role="status"></span>
+        </div>
+      </div>
+      <p class="fine">Press a button to try it.</p>
+    </div>
+  </article>
+
+  <article class="win case" id="metering">
+    <div class="case-text">
+      <span class="tag ship">Billing</span>
+      <h3>Usage billing that never double-charges</h3>
+      <p class="lead">Built pay-as-you-go billing that counts every request exactly once, even when the network retries it.</p>
+      <ul class="did">
+        <li>Billing runs in the background, so it can never slow down or break a user's chat.</li>
+        <li>Made the app read each user's plan from one place, so paid features always match the subscription.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://app.wyvern.chat/plans">Plans page<span>app.wyvern.chat/plans</span></a>
+      </div>
+    </div>
+    <figure class="diagram case-side" aria-label="How a request is counted exactly once">
+      <ol class="flow vflow">
+        <li><span class="fl-k">Request</span><b>A user sends a message</b><span>and the AI model writes a reply</span></li>
+        <li><span class="fl-k">Count</span><b>The reply is counted</b><span>once it is finished</span></li>
+        <li><span class="fl-k">Background</span><b>Billing runs after the reply</b><span>so the chat is never held up</span></li>
+        <li><span class="fl-k">Once</span><b>Retries are recognised</b><span>so a retried request is still charged one time</span></li>
+      </ol>
+    </figure>
+  </article>
+
+  <article class="win case" id="growth">
+    <div class="case-text">
+      <span class="tag ship">Growth</span>
+      <h3>Product analytics and search visibility</h3>
+      <p class="lead">Built the team's product analytics and onboarding tracking, and made the site readable by search engines and AI models.</p>
+      <ul class="did">
+        <li>Shipped <code>/llms.txt</code>, a plain-text summary of WyvernChat that AI models can read.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://app.wyvern.chat/llms.txt">Read it live<span>app.wyvern.chat/llms.txt</span></a>
+      </div>
+    </div>
+    <figure class="shot">
+      <a href="https://app.wyvern.chat/llms.txt"><img src="img/work/wyvern/05.jpg" width="1280" height="800" loading="lazy" alt="The plain-text summary of WyvernChat that AI models read"></a>
+      <figcaption>The live /llms.txt on app.wyvern.chat.</figcaption>
+    </figure>
+  </article>
+
+  <article class="win case" id="plumbing">
+    <div class="case-text">
+      <span class="tag ship">Infrastructure</span>
+      <h3>Account emails</h3>
+      <p class="lead">Built the email delivery for sign-up codes and password resets.</p>
+    </div>
+    <div class="case-text">
+      <span class="tag ship">Product</span>
+      <h3>Character and world editors</h3>
+      <p class="lead">Made the editors where users build their characters and worlds save every change.</p>
+    </div>
+  </article>
+
+  <article class="win case" id="featherless">
+    <div class="case-text">
+      <span class="tag math">Platform</span>
+      <h3>Billing, sign-in and admin tools for Featherless</h3>
+      <p class="lead">More than a year of billing, sign-in and admin work on Featherless.</p>
+      <ul class="did">
+        <li>Built free trials, coupons and plan changes on Stripe.</li>
+        <li>Hardened sign-in security for every account.</li>
+        <li>Built the internal admin panel the support team uses.</li>
+        <li>Built model pages and search filters for the model catalogue.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://featherless.ai/">Live product<span>featherless.ai</span></a>
+      </div>
+    </div>
+  </article>
+
+  <div class="carousel-wrap">
+  <div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Featherless screenshots">
+    <div class="car-frame">
+      <div class="car-track" tabindex="0" aria-live="polite">
+        <figure class="car-slide"><img src="img/work/featherless/01.jpg" width="1280" height="800" alt="The Featherless model catalogue with filters and more than 55,000 models"><figcaption><b>01</b>The Featherless model catalogue and its search filters. More than 55,000 open models.</figcaption></figure>
+        <figure class="car-slide"><img src="img/work/featherless/02.jpg" width="1280" height="800" loading="lazy" alt="A Featherless model page with a description, pricing badges, chat preview and popular sampler settings"><figcaption><b>02</b>A model page, with its summary and a chat preview.</figcaption></figure>
+      </div>
+      <button type="button" class="car-btn car-prev" aria-label="Previous screenshot">‹</button>
+      <button type="button" class="car-btn car-next" aria-label="Next screenshot">›</button>
+      <span class="car-count" aria-hidden="true"></span>
+    </div>
+    <div class="car-thumbs"><button type="button" aria-label="Screenshot 1"><img src="img/work/featherless/01-t.jpg" width="240" height="150" loading="lazy" alt=""></button><button type="button" aria-label="Screenshot 2"><img src="img/work/featherless/02-t.jpg" width="240" height="150" loading="lazy" alt=""></button></div>
+  </div>
+  </div>
+
+  <article class="win case" id="evals">
+    <div class="case-text">
+      <span class="tag ship">Model quality</span>
+      <h3>A daily quality check for hosted AI models</h3>
+      <p class="lead">Built a daily check of how well each hosted model uses tools, with the reason for every failure.</p>
+    </div>
+  </article>
+</section>
+
+<section class="sec tight">
+  <h2 class="group">WyvernChat, Nov 2024 to Sep 2025</h2>
+
+  <article class="win case" id="moderation">
+    <div class="case-text">
+      <span class="tag past">Trust and safety</span>
+      <h3>Moderation and review tools</h3>
+      <p class="lead">Built the review tools moderators use to approve or decline public characters.</p>
+      <ul class="did">
+        <li>Designed creation limits that grow as a user publishes approved characters.</li>
+        <li>Added filters and blurring for sensitive content in the public library.</li>
+      </ul>
+    </div>
+  </article>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag past">Infrastructure</span>
+      <h3>Image storage</h3>
+      <p class="lead">Moved every user image to new storage while the app stayed live.</p>
+    </div>
+    <div class="case-text">
+      <span class="tag past">Security</span>
+      <h3>Secured sign-up and sign-in</h3>
+      <p class="lead">Built email verification, password reset and rate limits that protect every account against common attacks.</p>
+    </div>
+  </article>
+
+  <article class="win case">
+    <div class="case-text">
+      <span class="tag past">Full stack</span>
+      <h3>Core product features</h3>
+      <p class="lead">Built core features across the whole product as a full-stack engineer.</p>
+      <ul class="did">
+        <li>Let users connect their own accounts with AI providers such as Claude, Gemini and DeepSeek.</li>
+        <li>Built StoryMode, a novel editor with guided AI writing.</li>
+        <li>Built the admin console, and the feeds and search users browse.</li>
+      </ul>
+      <div class="chips">
+        <a class="chip" href="https://app.wyvern.chat/">Live product<span>app.wyvern.chat</span></a>
+        <a class="chip" href="https://wiki.wyvern.chat/">Feature wiki<span>wiki.wyvern.chat</span></a>
+      </div>
+    </div>
+    <figure class="shot">
+      <a href="https://wiki.wyvern.chat/"><img src="img/work/wyvern/06.jpg" width="1010" height="800" loading="lazy" alt="The WyvernWiki home page listing core features"></a>
+      <figcaption>The public feature wiki, covering the features above.</figcaption>
+    </figure>
+  </article>
+</section>

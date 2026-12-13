@@ -1,0 +1,214 @@
+<section class="hero" id="status">
+  <img class="hero-art" src="img/art/dragon.jpg" width="2000" height="966" alt="A dragon coils through storm waves in a nineteenth-century Japanese woodblock print, recoloured in violet and amber" fetchpriority="high">
+
+  <div class="hero-inner">
+    <div class="hero-main">
+      <h1>Kaisar</h1>
+      <p class="thesis">An AI engineer who builds assistants that ask before they change anything.</p>
+      <p class="who">Prama Kaisar Suryadana is an AI infrastructure developer at Recursal AI, based in South Jakarta and working remote. He works on Featherless, an AI inference platform hosting 55,000+ open models, and WyvernChat, an AI chat app that grew from under 100 users to 229,000.</p>
+      <p class="ai-row"><button type="button" class="copy-ai big" data-copy-ai>Copy everything for your AI</button> <a href="kaisar.md">or open it as a text file</a> <a href="skills.html">Skills summary for recruiters</a></p>
+    </div>
+
+    <div class="cartouche" aria-hidden="true">
+      <span class="seal">カイ<br>サル</span>
+    </div>
+
+    <div class="win talk">
+      <span class="talk-name">In short</span>
+      <p id="talk" data-text="He taught himself Japanese from manga and anime and passed JLPT N1, the highest level of the Japanese-Language Proficiency Test, at 15. As a teenager he founded VeniaAI, an AI writing platform. His work on VeniaAI got him noticed on Discord and hired at WyvernChat. He has since merged {{gh_merged}} pull requests and had proofs for {{lean_problems}} math problems verified by computer.">He taught himself Japanese from manga and anime and passed JLPT N1, the highest level of the Japanese-Language Proficiency Test, at 15. As a teenager he founded VeniaAI, an AI writing platform. His work on VeniaAI got him noticed on Discord and hired at WyvernChat. He has since merged {{gh_merged}} pull requests and had proofs for {{lean_problems}} math problems verified by computer.</p>
+      <a class="talk-next" href="#ledger" aria-label="Continue to the numbers">▼</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="sheet">
+  <div class="win sheet">
+    <figure class="portrait">
+      <img src="img/kaisar.jpg" width="450" height="450" alt="Kaisar, in a suit and tie, half smiling at the camera">
+      <figcaption>Kaisar <span>Age 21</span></figcaption>
+      <a class="chip cv" href="cv/Prama-Kaisar-Suryadana-CV.pdf" download>Download CV<span>PDF</span></a>
+    </figure>
+    <dl class="attrs">
+      <div><dt>Role</dt><dd>AI infrastructure developer at Recursal AI</dd></div>
+      <div><dt>Base</dt><dd>South Jakarta, UTC+7, working remote</dd></div>
+      <div><dt>Focus</dt><dd>AI assistants people can trust to change their data</dd></div>
+      <div><dt>Languages</dt><dd>Native Indonesian, fluent English, Japanese at JLPT N1</dd></div>
+      <div><dt>Education</dt><dd>Computer Science, Monash University Malaysia, 2023 to 2025. Seven High Distinctions.</dd></div>
+      <div><dt>Side projects</dt><dd>Math proofs verified by computer, games, fictional worlds</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="sec" id="ledger">
+  <header class="sec-head">
+    <h2>The numbers <span class="jp" aria-hidden="true">台帳</span></h2>
+    <p>Each number links to the work behind it.</p>
+  </header>
+
+  <table class="ledger">
+    <thead>
+      <tr><th scope="col">Count</th><th scope="col">What</th><th scope="col">Where to see it</th></tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td class="n">229k</td>
+        <td><strong>Users on WyvernChat,</strong> an AI chat app. It had under 100 when he joined.</td>
+        <td><a href="https://app.wyvern.chat/">Live product</a> · <a href="work.html">The work</a></td>
+      </tr>
+      <tr>
+        <td class="n">55k+</td>
+        <td><strong>Open models hosted on Featherless,</strong> the AI inference platform where he built billing, sign-in security and admin tools.</td>
+        <td><a href="https://featherless.ai/">Live product</a> · <a href="work.html#featherless">The work</a></td>
+      </tr>
+      <tr>
+        <td class="n">{{gh_merged}}</td>
+        <td><strong>Pull requests merged on GitHub</strong> across WyvernChat and Featherless. He has the second most merged code on both of WyvernChat's main codebases.</td>
+        <td><a href="work.html">The work</a></td>
+      </tr>
+      <tr>
+        <td class="n">{{gl_merged}}</td>
+        <td><strong>Merge requests merged on GitLab</strong> across WyvernChat and Featherless.</td>
+        <td><a href="work.html">The work</a></td>
+      </tr>
+      <tr>
+        <td class="n">{{lean_problems}}</td>
+        <td><strong>Math problems with a proof verified by computer.</strong> They are published on Left to Solve, a public registry of math problems that accepts a proof only when a computer has verified it.</td>
+        <td><a href="proofs.html">The proofs</a> · <a href="https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar+is%3Amerged">Merged pull requests</a></td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="sec" id="exhibits">
+  <header class="sec-head">
+    <h2>Three projects to look at first <span class="jp" aria-hidden="true">三選</span></h2>
+  </header>
+
+  <article class="exhibit">
+    <div class="ex-text">
+      <h3>An AI assistant that asks before it changes anything</h3>
+      <p>Bob is WyvernChat's built-in AI assistant. It can edit your characters and worlds, and it shows you the exact change and waits for your yes before saving. Kaisar built the assistant, the approval step and its search tools.</p>
+      <p class="more"><a href="work.html#bob">Read the case</a> <a href="https://app.wyvern.chat/">Live product</a></p>
+    </div>
+    <div class="ex-show">
+      <div class="diff" id="diff">
+        <div class="diff-file">Bob wants to edit a wiki entry</div>
+        <pre><span class="del">- Ilsa commands the airship Gale.</span>
+<span class="add">+ Ilsa commands the airship Gale and owes the guild a debt.</span></pre>
+        <div class="diff-act">
+          <button type="button" data-verdict="approve">Approve write</button>
+          <button type="button" data-verdict="reject">Reject</button>
+          <span class="diff-out" role="status"></span>
+        </div>
+      </div>
+      <p class="fine">Press a button to try it.</p>
+    </div>
+  </article>
+
+  <article class="exhibit flip">
+    <div class="ex-text">
+      <h3>Math proofs a computer has verified</h3>
+      <p>OEIS, the standard reference database of integer sequences, now cites <a href="https://github.com/pramakaisar/kimberling-dispersion-lean">his Lean proof</a> in entry <a href="https://oeis.org/A120862">A120862</a> and adopts his correction to a 2007 paper by the mathematician Clark Kimberling. Kaisar's sole-author paper proves conjectures Kimberling made in 2007 for a whole family of number arrays. Lean is a program that checks every step of a mathematical proof.</p>
+      <p>He also directed AI agents to a proof of a formula the mathematician Simon Plouffe conjectured in 1992, and Lean accepted it. Left to Solve published it on Dec 2, 2026 and credits him.</p>
+      <p class="more"><a href="proofs.html">Proofs for all {{lean_problems}} problems</a> <a href="https://lefttosolve.com/p/oeis-a005685">Problem page</a></p>
+    </div>
+    <div class="ex-show">
+      <figure class="lean">
+        <figcaption>statements/oeis-a005685.lean</figcaption>
+        <pre><code><b>theorem</b> main :
+  PowerSeries.mk
+      (<b>fun</b> n =&gt; <b>if</b> 4 ≤ n <b>then</b> (a n : ℚ) <b>else</b> 0) *
+    ((X ^ 4 + X ^ 2 - 1) * (X ^ 2 - X + 1) *
+      (X ^ 2 + X - 1)) =
+  -X ^ 4 * (X ^ 7 + X ^ 6 + X ^ 5 + 2 * X ^ 4
+      - X ^ 3 + X ^ 2 - 1)</code></pre>
+        <p class="lean-ok">The statement of Plouffe's formula, as Lean checked it.</p>
+      </figure>
+    </div>
+  </article>
+
+  <article class="exhibit">
+    <div class="ex-text">
+      <h3>Billing that never double-charges</h3>
+      <p>He built pay-as-you-go billing for WyvernChat that counts every request exactly once, even when the network retries it. Customers are never charged twice and no usage goes unbilled.</p>
+      <p class="more"><a href="work.html#metering">Read the case</a></p>
+    </div>
+    <div class="ex-show">
+      <div class="meter" id="meter">
+        <div class="meter-row"><span>Requests made</span><b data-k="req">0</b></div>
+        <div class="meter-row"><span>Delivery attempts, with retries</span><b data-k="try">0</b></div>
+        <div class="meter-row total"><span>Times charged</span><b data-k="paid">0</b></div>
+        <div class="diff-act">
+          <button type="button" data-act="send">Send a request</button>
+          <button type="button" data-act="retry">Retry the last one</button>
+        </div>
+      </div>
+      <p class="fine">Retry as often as you like.</p>
+    </div>
+  </article>
+</section>
+
+<section class="sec" id="ways">
+  <header class="sec-head">
+    <h2>How he works <span class="jp" aria-hidden="true">流儀</span></h2>
+  </header>
+  <dl class="ways">
+    <div>
+      <dt>Directs AI agents and reviews their work</dt>
+      <dd>He directs AI coding agents and reviews everything they produce. A full mobile game was built this way in nine days.</dd>
+    </div>
+    <div>
+      <dt>Takes on hard problems</dt>
+      <dd>Five of his {{lean_problems}} math results are counterexamples, each one showing that a stated claim was false.</dd>
+    </div>
+    <div>
+      <dt>Heading toward AI safety</dt>
+      <dd>He wants to test how models and agents behave before people rely on them.</dd>
+    </div>
+  </dl>
+</section>
+
+<section class="sec" id="routes">
+  <header class="sec-head">
+    <h2>More <span class="jp" aria-hidden="true">道</span></h2>
+  </header>
+
+  <nav class="routes" aria-label="More pages">
+    <a class="route" href="work.html">
+      <img src="img/art/shower.jpg" width="900" height="1456" loading="lazy" alt="" style="object-position: 50% 88%">
+      <span class="route-for">Employment</span>
+      <strong>Work</strong>
+      <span>Two years of production work on an AI chat app and an AI model platform.</span>
+    </a>
+    <a class="route" href="games.html">
+      <img src="img/builds/graftwild/02.jpg" width="1280" height="800" loading="lazy" alt="">
+      <span class="route-for">Side projects</span>
+      <strong>Games</strong>
+      <span>Three browser and mobile games, with video.</span>
+    </a>
+    <a class="route" href="apps.html">
+      <img src="img/builds/writing/01.jpg" width="1280" height="800" loading="lazy" alt="">
+      <span class="route-for">Side projects</span>
+      <strong>Apps</strong>
+      <span>Writing apps with AI chat and long-term memory.</span>
+    </a>
+    <a class="route" href="tools.html">
+      <img src="img/builds/opencode/03-tile.jpg" width="480" height="580" loading="lazy" alt="" style="object-position: 0% 0%">
+      <span class="route-for">Developer tools</span>
+      <strong>Tools</strong>
+      <span>The tools he built to run AI coding agents.</span>
+    </a>
+    <a class="route" href="proofs.html">
+      <img src="img/art/storm.jpg" width="1400" height="929" loading="lazy" alt="" style="object-position: 72% 50%">
+      <span class="route-for">Mathematics</span>
+      <strong>Proofs</strong>
+      <span>Proofs for {{lean_problems}} math problems, verified by computer.</span>
+    </a>
+    <a class="route" href="story.html">
+      <img src="img/art/fireworks.jpg" width="900" height="1460" loading="lazy" alt="">
+      <span class="route-for">Background</span>
+      <strong>About</strong>
+      <span>How he got here, with a one-minute film.</span>
+    </a>
+  </nav>
+</section>

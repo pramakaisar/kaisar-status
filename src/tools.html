@@ -1,0 +1,50 @@
+<section class="sec cat-head">
+  <div class="ch-text">
+    <p class="for">For people who build with models</p>
+    <h1>Tools <span class="jp" aria-hidden="true">工具</span></h1>
+    <p class="intro">He runs AI coding agents all day, so he built the tools that keep them working. He patched the coding agent he uses so long sessions stop crashing, set up a shared workspace where agents follow his team's rules, and built his own gateway to the AI models he uses.</p>
+  </div>
+</section>
+
+<section class="sec show" id="opencode">
+  <div class="show-head">
+    <div><span class="tag ship">Apr to Sep 2026</span><h2>opencode-kaisar<small>His version of the OpenCode coding agent</small></h2></div>
+    <p class="show-pitch">He fixed the open-source coding agent he uses daily so <strong>long sessions recover from network stalls</strong> and it works across linked code repositories.</p>
+  </div>
+  <figure class="shot">
+    <a href="img/builds/opencode/03.jpg"><img src="img/builds/opencode/03.jpg" width="1280" height="800" alt="A terminal showing the automated checks for retrying and history handling, all passing"></a>
+    <figcaption>The checks for the fix, all passing.</figcaption>
+  </figure>
+  <div class="feat">
+    <div><h3>Long runs keep going</h3><p>A stalled connection now retries and the long run keeps going, where it used to end the whole session.</p></div>
+    <div><h3>Full history on large models</h3><p>Models that can read very long conversations now keep the whole session.</p></div>
+  </div>
+  <div class="chips show-more"><a class="chip" href="https://opencode.ai/">The original project<span>opencode.ai</span></a></div>
+</section>
+
+<section class="sec show" id="workspace">
+  <div class="show-head">
+    <div><span class="tag ship">Apr to Nov 2026</span><h2>The agent workspace<small>How his team's AI agents work</small></h2></div>
+    <p class="show-pitch">He set up a shared workspace where AI coding agents follow the team's <strong>written rules</strong>, with separate roles for building, testing and browser checks. The agents follow the same written rules as the engineers.</p>
+  </div>
+  <div class="feat">
+    <div><h3>Separate roles</h3><p>One agent writes the change, a second tries to break it and reports what it finds, and another proves the user journey in a real browser.</p></div>
+  </div>
+</section>
+
+<section class="sec tight" id="infra">
+  <div class="cards">
+    <article class="card" id="leviathan-core">
+      <figure class="diagram mini" aria-label="Leviathan Core request flow">
+        <ol class="flow">
+          <li><b>Any app</b><span>sends a request</span></li>
+          <li><b>Leviathan Core</b><span>adds his standing instructions</span></li>
+          <li><b>The AI models</b><span>swapped without code changes</span></li>
+        </ol>
+      </figure>
+      <span class="tag math">Jun to Jul 2025</span>
+      <h3>Leviathan Core, one gateway to every model</h3>
+      <p>Any app he builds can switch AI models without code changes. It shares its name with <a href="apps.html#leviathan">Leviathan</a>, his personal AI chat with long-term memory.</p>
+    </article>
+  </div>
+</section>

@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tools, Kaisar</title>
+<meta name="description" content="His version of the OpenCode coding agent, a shared workspace for AI coding agents, and his own model gateway.">
+<meta property="og:title" content="Tools, Kaisar">
+<meta property="og:description" content="His version of the OpenCode coding agent, a shared workspace for AI coding agents, and his own model gateway.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0e0824">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230e0824'/%3E%3Cpath d='M9 6v20M9 16l12-10M12 14l10 12' stroke='%23ffb627' stroke-width='4' fill='none'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="fonts/fonts.css?v=1c1ed5f0">
+<link rel="stylesheet" href="styles.css?v=a576f050">
+</head>
+<body class="page-tools">
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <a class="bar-mark" href="./" aria-label="Kaisar, home">カイサル</a>
+  <button type="button" class="copy-ai" data-copy-ai>Copy for AI</button>
+  <nav aria-label="Pages">
+    <a href="./">Home</a>
+    <a href="work.html">Work</a>
+    <a href="games.html">Games</a>
+    <a href="apps.html">Apps</a>
+    <a href="tools.html" class="on" aria-current="page">Tools</a>
+    <a href="proofs.html">Proofs</a>
+    <a href="story.html">About</a>
+  </nav>
+</header>
+<main id="main">
+<section class="sec cat-head">
+  <div class="ch-text">
+    <p class="for">For people who build with models</p>
+    <h1>Tools <span class="jp" aria-hidden="true">工具</span></h1>
+    <p class="intro">He runs AI coding agents all day, so he built the tools that keep them working. He patched the coding agent he uses so long sessions stop crashing, set up a shared workspace where agents follow his team's rules, and built his own gateway to the AI models he uses.</p>
+  </div>
+</section>
+
+<section class="sec show" id="opencode">
+  <div class="show-head">
+    <div><span class="tag ship">Apr to Sep 2026</span><h2>opencode-kaisar<small>His version of the OpenCode coding agent</small></h2></div>
+    <p class="show-pitch">He fixed the open-source coding agent he uses daily so <strong>long sessions recover from network stalls</strong> and it works across linked code repositories.</p>
+  </div>
+  <figure class="shot">
+    <a href="img/builds/opencode/03.jpg"><img src="img/builds/opencode/03.jpg" width="1280" height="800" alt="A terminal showing the automated checks for retrying and history handling, all passing"></a>
+    <figcaption>The checks for the fix, all passing.</figcaption>
+  </figure>
+  <div class="feat">
+    <div><h3>Long runs keep going</h3><p>A stalled connection now retries and the long run keeps going, where it used to end the whole session.</p></div>
+    <div><h3>Full history on large models</h3><p>Models that can read very long conversations now keep the whole session.</p></div>
+  </div>
+  <div class="chips show-more"><a class="chip" href="https://opencode.ai/">The original project<span>opencode.ai</span></a></div>
+</section>
+
+<section class="sec show" id="workspace">
+  <div class="show-head">
+    <div><span class="tag ship">Apr to Nov 2026</span><h2>The agent workspace<small>How his team's AI agents work</small></h2></div>
+    <p class="show-pitch">He set up a shared workspace where AI coding agents follow the team's <strong>written rules</strong>, with separate roles for building, testing and browser checks. The agents follow the same written rules as the engineers.</p>
+  </div>
+  <div class="feat">
+    <div><h3>Separate roles</h3><p>One agent writes the change, a second tries to break it and reports what it finds, and another proves the user journey in a real browser.</p></div>
+  </div>
+</section>
+
+<section class="sec tight" id="infra">
+  <div class="cards">
+    <article class="card" id="leviathan-core">
+      <figure class="diagram mini" aria-label="Leviathan Core request flow">
+        <ol class="flow">
+          <li><b>Any app</b><span>sends a request</span></li>
+          <li><b>Leviathan Core</b><span>adds his standing instructions</span></li>
+          <li><b>The AI models</b><span>swapped without code changes</span></li>
+        </ol>
+      </figure>
+      <span class="tag math">Jun to Jul 2025</span>
+      <h3>Leviathan Core, one gateway to every model</h3>
+      <p>Any app he builds can switch AI models without code changes. It shares its name with <a href="apps.html#leviathan">Leviathan</a>, his personal AI chat with long-term memory.</p>
+    </article>
+  </div>
+</section>
+
+<footer class="end" id="contact">
+  <img class="end-art" src="img/art/fuji.jpg" width="1800" height="1214" loading="lazy" alt="">
+  <div class="end-inner">
+    <p class="end-kanji" aria-hidden="true">連絡</p>
+    <h2>Find Kaisar</h2>
+    <p>Message him on LinkedIn, in English, Indonesian or Japanese.</p>
+    <div class="links">
+      <a href="https://github.com/pramakaisar" rel="me noopener">GitHub<span>pramakaisar</span></a>
+      <a href="https://www.linkedin.com/in/kaisar-tech" rel="me noopener">LinkedIn<span>kaisar-tech</span></a>
+      <a href="cv/Prama-Kaisar-Suryadana-CV.pdf" download>CV<span>PDF</span></a>
+    </div>
+    <p class="foot">Updated Dec 13, 2026.</p>
+    <p class="foot"><a href="skills.html">Skills summary</a> · <a href="credits.html">Art and asset credits</a> · <a href="https://github.com/pramakaisar/kaisar-status">Site source</a></p>
+  </div>
+</footer>
+</main>
+<script src="main.js?v=b2e7449f" defer></script>
+</body>
+</html>
