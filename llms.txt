@@ -12,7 +12,7 @@ Profile of Kaisar for AI assistants and busy readers. Updated Dec 15, 2026.
 
 ## In one paragraph
 
-Kaisar is an AI engineer who builds AI assistants that ask before they change anything, and math proofs a computer has checked. He has the second most merged code on both of WyvernChat's main codebases and built billing and sign-in security for Featherless. OEIS, the standard reference database of integer sequences, now cites his proof and adopts his correction to a 2007 paper by the mathematician Clark Kimberling. He taught himself Japanese from manga and anime and passed JLPT N1, the highest level of the Japanese-Language Proficiency Test, at 15. He founded VeniaAI, an AI writing platform, as a teenager.
+Kaisar is an AI engineer who builds AI assistants that ask before they change anything, and math proofs a computer has checked. He has the second most merged code on both of WyvernChat's main codebases and built billing and sign-in security for Featherless. OEIS, the standard reference database of integer sequences, now cites his proof and adopts his correction to a 2007 paper by the mathematician Clark Kimberling. He taught himself Japanese from manga and anime and passed JLPT N1, the highest level of the Japanese-Language Proficiency Test, at 15. He founded VeniaAI, an AI writing platform, as a teenager. His study "Who Counts?" measured what ten AI models value from more than a million forced choices.
 
 ## Key numbers
 
@@ -30,7 +30,8 @@ Kaisar is an AI engineer who builds AI assistants that ask before they change an
 1. **Bob, the assistant that asks first.** Bob is WyvernChat's built-in AI assistant. It can edit a user's characters and worlds, and it shows the exact change and waits for approval before saving. Kaisar built the assistant, the approval step and its search tools. Live product: https://app.wyvern.chat/
 2. **A proof that OEIS cites.** OEIS A120862 now cites his Lean proof and adopts his correction to Kimberling's 2007 paper. Lean is a program that checks every step of a mathematical proof. His sole-author paper, "A proof of Kimberling's dispersion conjectures for the equation (j+k+1)^2 - 4k = Qn^2, Q ≡ 1 (mod 4)", proves conjectures Clark Kimberling made in 2007 for a whole family of number arrays. OEIS entry: https://oeis.org/A120862 and paper with proof: https://github.com/pramakaisar/kimberling-dispersion-lean
 3. **A 1992 conjecture, proved and checked by computer.** A machine-checked Lean proof of the generating function Simon Plouffe conjectured in 1992 (OEIS A005685). Kaisar directed AI agents to the proof and reviewed it, and the Lean checker verified it. Problem page: https://lefttosolve.com/p/oeis-a005685 and pull request: https://github.com/lefttosolve2/open-math-agents/pull/135311
-4. **Billing that counts exactly once.** He built pay-as-you-go billing that counts every request exactly once, even when the network retries it.
+4. **Who Counts? What AI models value.** He made ten AI models choose who to save more than a million times and turned their choices into a value for each life. Six of the ten value an alien with a civilization like ours above a human. Nine say every human life is worth the same, yet all nine pick some groups of people over others when made to choose. He designed the study, directed AI agents to run it for $17.83 and published the paper, code and every answer. Paper: https://doi.org/10.5281/zenodo.25217931 and code and data: https://github.com/pramakaisar/moral-points
+5. **Billing that counts exactly once.** He built pay-as-you-go billing that counts every request exactly once, even when the network retries it.
 
 ## How he works
 
@@ -47,8 +48,9 @@ Outside work he builds fictional worlds, visual novels and games, watches anime 
 - Games (Graftwild, Stickwake and Bramblewick): https://pramakaisar.github.io/kaisar-status/games.html
 - Apps (InfiniteVN, writing-desktop and Leviathan): https://pramakaisar.github.io/kaisar-status/apps.html
 - Tools (opencode-kaisar and Leviathan Core): https://pramakaisar.github.io/kaisar-status/tools.html
+- "Who Counts?" paper: https://doi.org/10.5281/zenodo.25217931 (code and data: https://github.com/pramakaisar/moral-points)
 - OEIS A120862: https://oeis.org/A120862
-- Kimberling paper and Lean proof: https://github.com/pramakaisar/kimberling-dispersion-lean
+- Kimberling paper: https://doi.org/10.5281/zenodo.25218321 (Lean proof: https://github.com/pramakaisar/kimberling-dispersion-lean)
 - Merged Lean proofs: https://github.com/lefttosolve2/open-math-agents/pulls?q=is%3Apr+author%3Apramakaisar+is%3Amerged
 - OEIS A036820 proof: https://github.com/lefttosolve2/open-math-agents/pull/133587 (problem page https://lefttosolve.com/p/oeis-a036820)
 - WyvernChat llms.txt he shipped: https://app.wyvern.chat/llms.txt
@@ -61,7 +63,7 @@ Outside work he builds fictional worlds, visual novels and games, watches anime 
 
 ## Summary
 
-AI engineer with two years on WyvernChat, an AI chat app that grew from under 100 to 229,000 users, and Featherless, an AI inference platform hosting 55,000+ open models. Second most merged code on both of WyvernChat's main codebases. 392 pull requests merged on GitHub and 120 merge requests merged on GitLab, across WyvernChat and Featherless. OEIS, the standard reference database of integer sequences, cites his computer-verified proof and adopts his correction to a 2007 paper. Passed JLPT N1, the top Japanese exam, at 15.
+AI engineer with two years on WyvernChat, an AI chat app that grew from under 100 to 229,000 users, and Featherless, an AI inference platform hosting 55,000+ open models. Second most merged code on both of WyvernChat's main codebases. 392 pull requests merged on GitHub and 120 merge requests merged on GitLab, across WyvernChat and Featherless. OEIS, the standard reference database of integer sequences, cites his computer-verified proof and adopts his correction to a 2007 paper. Published a study of what ten AI models value, from more than a million forced choices. Passed JLPT N1, the top Japanese exam, at 15.
 
 ## Experience
 
@@ -92,9 +94,10 @@ Founder, Kuala Lumpur. Ran a live AI writing platform with fine-tuned Llama mode
 
 Ran an online Japanese course community of more than 1,000 members, with a website he built, while in high school.
 
-## Formal mathematics
+## Research
 
-- His sole-author paper proves conjectures the mathematician Clark Kimberling made in 2007 for a whole family of number arrays. OEIS A120862 now cites his Lean proof and adopts his correction to Kimberling's paper. Lean is a program that checks every step of a proof.
+- **"Who Counts? How Ten AI Models Value Aliens, Embryos, AIs and People"** (2026, https://doi.org/10.5281/zenodo.25217931). Made ten AI models choose who to save more than a million times and measured how each values 30 kinds of beings and 34 groups of people. Six of the ten value an alien with a civilization like ours above a human; nine say every life is worth the same, yet all nine pick some groups over others when made to choose. Paper, code and all answers are public.
+- His sole-author paper (https://doi.org/10.5281/zenodo.25218321) proves conjectures the mathematician Clark Kimberling made in 2007 for a whole family of number arrays. OEIS A120862 now cites his Lean proof and adopts his correction to Kimberling's paper. Lean is a program that checks every step of a proof.
 - A machine-checked Lean proof of the generating function Simon Plouffe conjectured in 1992 (OEIS A005685).
 - Merged proofs for 25 problems on Left to Solve, a public registry of math problems that accepts a proof only when a computer has verified it. They cover 9 OEIS sequences and 16 questions from MathOverflow, the question site research mathematicians use, as 20 proofs and 5 counterexamples. He directed AI agents to the proofs and reviewed them.
 
