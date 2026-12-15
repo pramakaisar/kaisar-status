@@ -78,7 +78,7 @@ AI engineer with two years on WyvernChat, an AI chat app that grew from under 10
 - Built free trials, coupons and plan changes on Stripe, and hardened sign-in security for every account.
 - Set up a shared workspace where AI coding agents follow the team's written rules, with building, testing and browser-check roles.
 
-### WyvernChat, Nov 2024 to Sep 2025
+### WyvernChat, Nov 2024 to Dec 2025
 
 *AI Engineer, remote. His work on VeniaAI got him noticed on Discord and hired at WyvernChat.*
 
