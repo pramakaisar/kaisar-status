@@ -1,6 +1,6 @@
 # Prama Kaisar Suryadana ("Kaisar")
 
-Profile of Kaisar for AI assistants and busy readers. Updated Dec 15, 2026.
+Profile of Kaisar for AI assistants and busy readers. Updated Dec 21, 2026.
 
 - Role: AI Infrastructure Developer at Recursal AI, the company behind Featherless, an AI inference platform hosting 55,000+ open models, and WyvernChat, an AI chat app that grew from under 100 to 229,000 users
 - Location: South Jakarta, Indonesia (UTC+7), works remote
